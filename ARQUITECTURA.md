@@ -92,7 +92,7 @@ Los números de las corridas previas a la vara no son comparables entre sí: A3 
 - **Bondi fantasma** = Σ P·(1 − y) / Σ P. **Bondi no anunciado** = Σ (1 − P)·y / Σ y. **Brier** de P (calibración por deciles como diagnóstico). Con P de 0 o 1 son las tasas clásicas, sobre todos los coches visibles en lugar de una lista de 5.
 - Estratos fijos: línea (macro: cada línea pesa igual) y multi-ramal contra un recorrido; tronco compartido / tramo exclusivo (parada antes o después de la divergencia); ramal del coche ya revelado por sus pings o no; parada a ≤ 2 km de la cabecera; banda de ETA. El caso «me lleva a mi destino» es el tramo exclusivo de cada ramal: no lleva métrica propia.
 - Intervalos: bootstrap por cluster línea → día → parada, pareado entre variantes.
-- Línea de base: v0 (`p` = 1/n entre compatibles con sentido conocido), sin medir todavía con esta vara (§11, ítem 3).
+- Línea de base (2026-12-03; `experiments/vara_capa1/INFORME.md`): v0 (`p` = 1/n entre compatibles con sentido conocido) contra el oráculo de ramal (recorrido ex post), 129 líneas × 4 días, ETA ≤ 15 min, micro [IC95]: bondi fantasma 13,4 % [11,8, 15,0] contra 7,7 % [6,7, 8,7]; bondi no anunciado 7,7 % [6,3, 9,2] contra 0,7 % [0,5, 0,9]; Brier 0,118 contra 0,069 (macro: fantasma 16,8 / 8,8 %, no anunciado 10,5 / 0,9 %). Del fantasma de v0, 47 % es ramal o sentido, 42 % no-ramal (ya pasó, viaje que se corta) y 11 % sin ex post. Fuera de V queda el 9,7 % de los pasos reales en ≤ 15 min.
 
 *Capa 2 — ETA.* La vara del modelo de arriba (banda de ETA real 3–7 min sobre `eval_seen` / `eval_heldout`), sin cambios.
 
@@ -253,7 +253,7 @@ Motivo del orden: el modelo está estancado en ~54–56 s de MAE y está en el p
 | 0b | **Reentrenamiento con recorridos que cambiaron** | datos | problema para ver, sin resolver |
 | 1 | Piso del ETA por coche (experimento «gemelos») | medición | cerrado 2026-11-27: el modelo está en el piso |
 | 2 | Prior de ramal por cabecera | medición | etapas 0–2b y E1 hechas; 5a/5a-bis superadas; se re-mide con la capa 1 |
-| 3 | Vara de la capa 1 y servicio de identificación v1 (P calibrada, Σ p ≤ 1) | asignación | **siguiente**: vara y línea de base v0 |
+| 3 | Vara de la capa 1 y servicio de identificación v1 (P calibrada, Σ p ≤ 1) | asignación | vara y línea de base v0 hechas 2026-12-03 (`experiments/vara_capa1/INFORME.md`); **siguiente**: servicio v1 |
 | 4 | Coche que ya pasó y sigue listado | asignación | medido con la vara superada; entra en la capa 1 (y = 0) |
 | 5 | Ritmo propio del coche | modelo | prioridad baja (margen ≤ ~2–7 s de MAE, resultado de 1) |
 | 6 | Corrección de hora con registros «Pasó» | producto | WIP del usuario; se revisa con ~100 pasos |

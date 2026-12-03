@@ -1,0 +1,19 @@
+conj,lineas,causa,grupo,descripcion,aporte micro (pp),% del no anunciado micro
+<=15,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"7.4 [6.0, 8.8]",95.7
+<=15,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.2]",2.2
+<=15,todas,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.2]",2.0
+<=15,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"10.1 [8.5, 11.9]",96.4
+<=15,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",1.9
+<=15,multi-ramal,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.3]",1.8
+<=15,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"1.4 [0.9, 1.9]",87.0
+<=15,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.1, 0.2]",6.9
+<=15,un recorrido,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.1 [0.0, 0.2]",6.1
+15-40,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"12.2 [10.1, 14.5]",98.5
+15-40,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.1, 0.2]",1.2
+15-40,todas,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.0 [0.0, 0.0]",0.3
+15-40,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"17.1 [14.5, 19.9]",98.7
+15-40,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",1.0
+15-40,multi-ramal,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.0 [0.0, 0.1]",0.2
+15-40,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"1.7 [1.2, 2.2]",94.2
+15-40,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.0, 0.1]",4.6
+15-40,un recorrido,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.0 [0.0, 0.0]",1.3
