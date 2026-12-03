@@ -28,7 +28,7 @@ CAB_M = 2000.0
 AVISO_BAJA = ["8", "21", "28", "29", "45", "55", "80", "95", "96", "98", "100", "118", "136", "145", "159", "160", "166",
               "180", "182", "188", "194", "197"]
 PEORES = AVISO_BAJA + ["164", "61", "88"]
-COLS = ["line", "day", "stop_id", "stop_class", "t", "vehicle", "in_v", "visible", "eta0", "tp", "unv_s", "past", "pA",
+COLS = ["line", "day", "stop_id", "stop_class", "t", "vehicle", "in_v", "visible", "eta0", "tp", "unv_s", "past", "age_s", "pA",
         "pD", "cab_m"]
 DIMS = ("todo", "banda", "parada", "cabecera", "revelado")
 FC = [c[0] for c in C.CAUSAS_FANTASMA]
@@ -53,9 +53,7 @@ def terminos_archivo(df: pd.DataFrame):
     y = M.verdad(df, C.H40, "excluir", "error")
     eta = df.eta0.to_numpy(float)
     inv = df.in_v.to_numpy(bool)
-    conj = np.full(len(df), "", dtype=object)
-    for nombre, lo, hi in C.CONJUNTOS:
-        conj[inv & (eta > lo if lo else eta >= lo) & (eta <= hi)] = nombre
+    conj = np.where(inv, C.asignar_conjunto(eta), "").astype(object)
     pA = df.pA.to_numpy(float)
     pDr = df.pD.to_numpy(float)
     pD = np.where(np.isnan(pDr), pA, pDr)
@@ -98,9 +96,11 @@ def terminos_archivo(df: pd.DataFrame):
     x["revelado"] = np.where(pA >= 1 - 1e-6, "revelado (pA=1)", "ambiguo (0<pA<1)")
     x["todo"] = "todo"
     x = x[k]
-    # pasos reales: todos los coches que cruzan firme en (t, t+15] / (t+15, t+40], esten o no en V
+    # pasos reales: todos los coches que cruzan firme en (t, t+40], esten o no en V. En V se asignan al conjunto por la ETA del
+    # coche en t; fuera de V (sin ETA) por el tiempo real de paso `tp`.
     tp = df.tp.to_numpy(float)
-    cr = np.where(tp <= 900, "<=15", np.where(tp <= C.H40, "15-40", ""))
+    cr = np.where(inv, conj, C.asignar_conjunto(tp))
+    cr = np.where(tp <= C.H40, cr, "").astype(object)
     pr = pd.DataFrame({"line": df.line.to_numpy(), "day": df.day.to_numpy(), "stop_id": df.stop_id.to_numpy(), "conj": cr,
                        "pasos": 1.0, "en_V": inv.astype(float),
                        "fuera_sin_ping": (~inv & ~df.visible.to_numpy(bool)).astype(float),
@@ -108,6 +108,14 @@ def terminos_archivo(df: pd.DataFrame):
                        "noan_A": np.where(inv, 1 - np.nan_to_num(pA), 1.0),
                        "noan_D": np.where(inv, 1 - np.nan_to_num(pD), 1.0)})
     pr = pr[cr != ""].groupby(["conj", "line", "day", "stop_id"]).sum()
+    # «ya paso»: masa pA * (1 - y) de los coches que ya cruzaron, por antiguedad del ping y por ETA del modelo
+    ya = pa0 * (1 - yy) * df.past.to_numpy(bool)
+    age = df.age_s.to_numpy(float)
+    ab = pd.cut(age, [-1, 60, 120, 180, 300, 450, 600, 1e9], labels=["0-1", "1-2", "2-3", "3-5", "5-7,5", "7,5-10", ">10"])
+    eb = np.select([eta <= 0, eta <= 120, eta <= 300, eta <= 900], ["0", "0-2", "2-5", "5-15"], "15-40")
+    yp = pd.concat([pd.DataFrame({"conj": conj, "dim": "antiguedad ping (min)", "bin": ab.astype(object), "masa": ya}),
+                    pd.DataFrame({"conj": conj, "dim": "ETA (min)", "bin": eb, "masa": ya})])
+    yp = yp[yp.conj != ""].groupby(["conj", "dim", "bin"]).masa.sum()
     cal = []
     for s, P in (("A", pA), ("D", pD)):
         for nombre, _, _ in C.CONJUNTOS:
@@ -115,15 +123,16 @@ def terminos_archivo(df: pd.DataFrame):
             b = np.minimum((P[m] * 10).astype(int), 9)
             cal.append(pd.DataFrame({"fuente": s, "conj": nombre, "bin": b, "n": 1.0, "sP": P[m], "sy": y[m]})
                        .groupby(["fuente", "conj", "bin"]).sum())
-    return x, pr, pd.concat(cal)
+    return x, pr, pd.concat(cal), yp
 
 
 def acumular():
     archivos = sorted(E1.glob("*.parquet"))
     tablas = {d: [] for d in DIMS}
-    pasos, cal = [], []
+    pasos, cal, yps = [], [], []
     for i, f in enumerate(archivos):
-        x, pr, c = terminos_archivo(filas(f))
+        x, pr, c, yp = terminos_archivo(filas(f))
+        yps.append(yp)
         num = [c_ for c_ in x.columns if "|" in c_]
         for d in DIMS:
             tablas[d].append(x.groupby(["conj", d, "line", "day", "stop_id"])[num].sum())
@@ -140,12 +149,38 @@ def acumular():
     pasos.to_parquet(DATA / "pasos.parquet")
     cal = pd.concat(cal).groupby(level=[0, 1, 2]).sum()
     cal.to_parquet(DATA / "calibracion.parquet")
+    pd.concat(yps).groupby(level=[0, 1, 2]).sum().to_frame().to_parquet(DATA / "ya_paso.parquet")
     return out, pasos, cal
 
 
 def cargar():
     return ({d: pd.read_parquet(DATA / f"sumas_{d}.parquet") for d in DIMS}, pd.read_parquet(DATA / "pasos.parquet"),
             pd.read_parquet(DATA / "calibracion.parquet"))
+
+
+def tabla_ya_paso(todo: pd.DataFrame) -> list[str]:
+    """«Ya paso» de la linea de base (<= 15 min) repartido entre la franja <2 y el conjunto 2-15, en puntos del fantasma
+    sobre la misma base (sum pA de las dos), y distribucion de la antiguedad del ping / del ETA de los que quedan."""
+    yp = pd.read_parquet(DATA / "ya_paso.parquet").masa
+    d = {c: float(todo.xs(c, level=0)["A_fantasma|d"].sum()) for c in ("<2", "2-15")}
+    base = sum(d.values())
+    ms = {c: float(todo.xs(c, level=0)["fc_ya_paso|n"].sum()) for c in d}
+    md = ["## «Ya paso» de la linea de base entre la franja <2 y el conjunto 2-15",
+          M.md(pd.DataFrame([{"conjunto": c, "sum pA (filas)": int(d[c]), "ya paso (masa)": int(ms[c]),
+                              "puntos sobre sum pA de <2 + 2-15": round(100 * ms[c] / base, 2),
+                              "% del ya paso": round(100 * ms[c] / sum(ms.values()), 1),
+                              "ya paso / sum pA del conjunto (%)": round(100 * ms[c] / d[c], 2)} for c in d]
+                           + [{"conjunto": "<2 + 2-15", "sum pA (filas)": int(base), "ya paso (masa)": int(sum(ms.values())),
+                               "puntos sobre sum pA de <2 + 2-15": round(100 * sum(ms.values()) / base, 2),
+                               "% del ya paso": 100.0, "ya paso / sum pA del conjunto (%)":
+                               round(100 * sum(ms.values()) / base, 2)}]).astype(str))]
+    for dim in ("antiguedad ping (min)", "ETA (min)"):
+        t = yp.xs(dim, level=1).unstack(0).fillna(0)
+        t = t[[c for c in ("<2", "2-15") if c in t.columns]]
+        t = (100 * t / t.sum()).round(1)
+        t.index.name = dim
+        md += [f"Distribucion del ya paso por {dim} (% de la masa de cada conjunto)", M.md(t.reset_index().astype(str))]
+    return md
 
 
 def sub(s: pd.DataFrame, conj: str, valor: str) -> pd.DataFrame:
@@ -216,9 +251,10 @@ def main():
                 r[f"{m} {src} micro"] = f(*C.micro_boot(boot, s, f"{src}_{m}"))
         rows.append(r)
     md += ["## Solo filas con recorrido ex post (Ak = v0, Dk = oraculo)", M.md(pd.DataFrame(rows).astype(str))]
-    # estratos (<=15 y 15-40)
+    md += tabla_ya_paso(todo)
+    # estratos (2-15 y 15-40)
     rows = []
-    for conj, _, _ in C.CONJUNTOS:
+    for conj, _, _ in C.CONJUNTOS[:2]:
         for d in ("banda", "parada", "cabecera", "revelado"):
             s0 = S[d]
             for v in sorted(s0.loc[conj].index.get_level_values(0).unique()):
@@ -278,8 +314,8 @@ def main():
     cal = cal[["fuente", "conj", "P", "n", "P_media", "y_media"]]
     cal.to_csv(OUT / "calibracion.csv", index=False)
     md += ["## Calibracion por deciles", M.md(cal.round(4).astype(str))]
-    # por linea (<=15)
-    s = sub(todo, "<=15", "todo")
+    # por linea (2-15)
+    s = sub(todo, "2-15", "todo")
     pl = pd.DataFrame({"line": boot.lineas})
     pl["multi"] = pl.line.isin(multi)
     pl["aviso_baja"] = pl.line.isin(AVISO_BAJA)
@@ -302,9 +338,9 @@ def main():
     cols = ["line", "n", "fantasma_A", "fantasma_D", "no_anunciado_A", "no_anunciado_D", "brier_A", "brier_D",
             "fantasma_ramal", "fantasma_no-ramal", "fantasma_sin ex post", "fc_ya_paso", "fc_espera", "fc_se_corta",
             "fc_despues_40", "fc_sin_cruce_firme"]
-    md += ["## Lineas con aviso de calidad baja + 164, 61, 88 (<=15 min, macro por parada dentro de la linea)",
+    md += ["## Lineas con aviso de calidad baja + 164, 61, 88 (2-15 min, macro por parada dentro de la linea)",
            M.md(pe[cols].round(3).astype(str))]
-    md += ["## 10 peores lineas por fantasma v0 (<=15 min)",
+    md += ["## 10 peores lineas por fantasma v0 (2-15 min)",
            M.md(pl.sort_values("fantasma_A", ascending=False)[cols].head(10).round(3).astype(str))]
     (OUT / "tablas.md").write_text("\n\n".join(md) + "\n", encoding="utf-8")
     (OUT / "meta.json").write_text(json.dumps({"B": a.B, "lineas": len(boot.lineas), "multi": len(multi),

@@ -13,8 +13,13 @@ import pandas as pd
 from experiments.servicio_recorrido.metricas_v2 import metricas as M
 
 H40 = 2400.0
-CONJUNTOS = (("<=15", 0.0, 900.0), ("15-40", 900.0, H40))
-BANDAS = (("0-3", 0.0, 180.0), ("3-7", 180.0, 420.0), ("7-15", 420.0, 900.0))
+# Conjuntos por ETA = ETA del modelo - antiguedad del ping, sin CABA_TS_OFFSET_S (columna `eta0` de replay_e1.py; el piso en 0
+# viene de la referencia: max(0, ETA del modelo - antiguedad)). Principal 2-15 min (120 s < ETA <= 900 s), 15-40 min aparte y
+# la franja «llegando» (0 <= ETA <= 120 s, incluye el ETA consumido), que se informa aparte y no entra en el fantasma ni en
+# el no anunciado titulares.
+H2 = 120.0
+CONJUNTOS = (("2-15", H2, 900.0), ("15-40", 900.0, H40), ("<2", 0.0, H2))
+BANDAS = (("2-3", H2, 180.0), ("3-7", 180.0, 420.0), ("7-15", 420.0, 900.0))
 
 # Causas de la masa de bondi fantasma, sum P * (1 - y), segun el oraculo (recorrido ex post del viaje en curso).
 CAUSAS_FANTASMA = (
@@ -35,6 +40,16 @@ CAUSAS_NO_ANUNCIADO = (
     ("oraculo_0", "no-ramal", "el recorrido ex post del ping no la sirve (pD = 0) y pasa igual"),
     ("sin_ex_post", "sin ex post", "sin recorrido ex post (pD NaN)"),
 )
+
+
+def asignar_conjunto(eta) -> np.ndarray:
+    """Nombre del conjunto (CONJUNTOS) de cada ETA en segundos; "" si es NaN, negativa o mayor a 40 min.
+    (0, 120] -> "<2" (el 0 incluido), (120, 900] -> "2-15", (900, 2400] -> "15-40"."""
+    eta = np.asarray(eta, float)
+    c = np.full(eta.shape, "", dtype=object)
+    for nombre, lo, hi in CONJUNTOS:
+        c[((eta > lo) if lo else (eta >= lo)) & (eta <= hi)] = nombre
+    return c
 
 
 def terminos(P, y, mask=None) -> dict:

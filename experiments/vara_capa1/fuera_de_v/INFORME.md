@@ -2,6 +2,8 @@
 
 Diagnóstico del 8,3 % de los pasos reales en (t, t + 15 min] que son de coches con ping vigente (≤ 10 min) fuera de V (ningún candidato del servicio tiene la parada por delante), sobre la línea de base de la capa 1 (`../INFORME.md`, commit 44ff5b8): 129 líneas × 4 días (2026-09-15, 09-16, 09-19, 10-04), 40 paradas por línea, instantes cada 10 min de 6 a 23 h. Modelo `path_v4_l1_s1_r20261126`, `red` 0.2.0.
 
+Las cifras de este informe son del conjunto ≤ 15 min anterior (paso real en (t, t + 15 min]); con el conjunto 2–15 min y la franja < 2 min vigentes, ver `../INFORME.md` y `salidas/conjunto_2_15.md`.
+
 ## Método
 
 - Filas: `data/ml/replay/metricas_v2/e1/` (`replay_e1.py`, guarda también los coches que cruzan la parada en 40 min sin estar en V). Paso real = cruce firme en (t, t + 15 min] (`tp` ≤ 900 s).

@@ -77,3 +77,8 @@ def test_micro_boot_da_la_tasa_agregada_y_un_intervalo_que_la_contiene():
     assert punto == pytest.approx(C.tasa(C.terminos(P, df.y)["fantasma"]))
     lo, hi = M.ic(draws)
     assert lo <= punto <= hi
+
+
+def test_cada_eta_cae_en_un_solo_conjunto_y_el_eta_consumido_va_a_la_franja_llegando():
+    eta = [0.0, 60.0, 120.0, 121.0, 900.0, 901.0, 2400.0, 2401.0, NAN, -5.0]
+    assert C.asignar_conjunto(eta).tolist() == ["<2", "<2", "<2", "2-15", "2-15", "15-40", "15-40", "", "", ""]
