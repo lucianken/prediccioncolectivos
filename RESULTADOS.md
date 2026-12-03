@@ -1,5 +1,7 @@
 # Resultados, registros de error y pendientes cerrados
 
+> **Vara de producto del titular superada (2026-12-03).** Las cifras de MAE del próximo coche, «sin aviso firme», la descomposición (a)–(f), los bondis fantasma / no anunciados de la lista de 5 y las decisiones tomadas con ellas (avisos de calidad, parche de CuandoSubo, coche que ya pasó, reglas del prior) describen la presentación de la app vieja, no la identificación ni el ETA. Vara vigente: ARQUITECTURA §5, «Vara por capas». Informes del replay archivados en `docs_old/vara_titular_2026-12/` (ver su README).
+
 Movido desde `ARQUITECTURA.md` (la sección Resultados Resultados completa, registros de error y de cambio, pendientes cerrados de §11) el 2026-11-27. El texto es el original; las referencias `§N` sin otra indicación son secciones de `ARQUITECTURA.md`; `§6.3`, `§6.4` y `§9` están ahora en `docs_old/ARQUITECTURA_historia.md`. Las subsecciones de Resultados están en el orden en que estaban en la sección Resultados (por tema y fecha mezclados).
 
 ## Índice
@@ -195,7 +197,7 @@ Entrada nueva por tramo de 250 m: cantidad de paradas del recorrido dentro del t
 
 ### Oráculo de ramal (2026-11-14)
 
-Replay de la vara de producto (§5, vara anterior a la corrección del 2026-11-16): 12 líneas habilitadas (26, 39, 42, 50, 92, 106, 107, 108, 124, 132, 151, 168), 40 paradas por línea (mitad tronco compartido, mitad tramo exclusivo), instantes cada 10 min de 6 a 23 h, 10 días del período de evaluación (15, 16, 17, 18, 19, 20 de sep. y 3, 4, 6, 8 de oct.; la línea 26 solo tiene datos 15–17 de sep.). Lógica de `geo_assign.py` y `path_reference.py` fijada en el commit e7479f7 (contrato 2.1); modelo `path_v2c_l1_s1`. Variantes: `base` (producción: ramal y sentido por historial + geometría), `solo sentido` (shapes restringidos al sentido del recorrido ex post) y `oráculo ramal` (shapes restringidos al recorrido ex post del viaje en curso; sin restricción si el coche no tiene viaje ex post). Informe y tablas completas: `data/ml/replay/ORACULO_RAMAL.md`.
+Replay de la vara de producto (§5, vara anterior a la corrección del 2026-11-16): 12 líneas habilitadas (26, 39, 42, 50, 92, 106, 107, 108, 124, 132, 151, 168), 40 paradas por línea (mitad tronco compartido, mitad tramo exclusivo), instantes cada 10 min de 6 a 23 h, 10 días del período de evaluación (15, 16, 17, 18, 19, 20 de sep. y 3, 4, 6, 8 de oct.; la línea 26 solo tiene datos 15–17 de sep.). Lógica de `geo_assign.py` y `path_reference.py` fijada en el commit e7479f7 (contrato 2.1); modelo `path_v2c_l1_s1`. Variantes: `base` (producción: ramal y sentido por historial + geometría), `solo sentido` (shapes restringidos al sentido del recorrido ex post) y `oráculo ramal` (shapes restringidos al recorrido ex post del viaje en curso; sin restricción si el coche no tiene viaje ex post). Informe y tablas completas: `docs_old/vara_titular_2026-12/replay/ORACULO_RAMAL.md`.
 
 Global (465.560 pares parada-instante). MAE del próximo coche en la banda 3–7 min (s); bondis fantasma; bondi no anunciado con coche en ≤10 min; sin aviso firme con coche en ≤10 min:
 
@@ -246,7 +248,7 @@ En las 12 líneas de producción, el llega después >60 s es 20,1 % (v3), 19,8 %
 
 **Líneas atípicas (seen, banda 3–7 min):** 61 (MAE 133,3 s, n = 82) y 88 (91,8 s, n = 180; start_unknown 79 %). No habilitadas en la app (decisión del usuario, §6.1).
 
-**Vara de producto de v3 (2026-11-15; `data/ml/replay/V3_PRODUCCION.md`).** Replay con pin nuevo (contrato 2.2), la corrección de hora de CABA y la vara anterior a la corrección de §5, mismos 10 días que el oráculo de ramal. 12 líneas de producción, v2c → v3, banda 3–7 min: MAE 107 → 107 s, llega antes >60 s 18,4 → 17,0 %, llega después >60 s 23,1 → 24,5 %; bondis fantasma 24,0 %, bondi no anunciado 17,0 % y sin aviso firme 13,7 % idénticos (no dependen del modelo). 34 líneas nuevas (v3): MAE 124 s agregado (mediana por línea 105 s); claramente peor que la mediana: 188 (455 s), 29, 197, 98, 194, 28, 7 y 180. Decisión del usuario (2026-11-16): siguen habilitadas en la app con aviso de calidad baja (`quality: "baja"` + `qualityNote` en `proyectoconsola/public/config/prediccion.json`, commit e487541; solo presentación, no cambia el cálculo). 61 y 88 (no habilitadas): 97 y 112 s, dentro de la dispersión; el MAE alto de la vara del modelo viene de muestras chicas.
+**Vara de producto de v3 (2026-11-15; `docs_old/vara_titular_2026-12/replay/V3_PRODUCCION.md`).** Replay con pin nuevo (contrato 2.2), la corrección de hora de CABA y la vara anterior a la corrección de §5, mismos 10 días que el oráculo de ramal. 12 líneas de producción, v2c → v3, banda 3–7 min: MAE 107 → 107 s, llega antes >60 s 18,4 → 17,0 %, llega después >60 s 23,1 → 24,5 %; bondis fantasma 24,0 %, bondi no anunciado 17,0 % y sin aviso firme 13,7 % idénticos (no dependen del modelo). 34 líneas nuevas (v3): MAE 124 s agregado (mediana por línea 105 s); claramente peor que la mediana: 188 (455 s), 29, 197, 98, 194, 28, 7 y 180. Decisión del usuario (2026-11-16): siguen habilitadas en la app con aviso de calidad baja (`quality: "baja"` + `qualityNote` en `proyectoconsola/public/config/prediccion.json`, commit e487541; solo presentación, no cambia el cálculo). 61 y 88 (no habilitadas): 97 y 112 s, dentro de la dispersión; el MAE alto de la vara del modelo viene de muestras chicas.
 
 **Validación del dataset v3** (4.732.764 viajes, 147.680.460 filas; ninguna línea sin filas). Líneas con `start_unknown` alto: 42 (41 %), 28 (35 %), 74 (77 %), 88 (79 %), 102 (56 %), 118 (49 %), 143 (98 %), 194 (59 %), 15 (48 %).
 
@@ -283,7 +285,7 @@ Pasar de 48 a 117 líneas de train mejora la generalización a líneas no vistas
 
 **Publicación:** decisión automática del lanzador (`decision.json`, `publish: true`), tarea delegada por el usuario el 2026-11-21. Commit 576aeb5 de proyectoconsola; `npm test` 113/113 (incluye la paridad) y `test/e2e/prediccion.spec.js` 60/60. Verificado el 2026-11-22: Vercel sirve `activeModel: path_v4_l1_s1` con 118 líneas habilitadas.
 
-**Vara de producto de v4 (2026-11-22; `data/ml/replay/V4_PRODUCCION.md`, crudos y scripts en `data/ml/replay/v4prod/`).** Replay `base`, regla `trailing_run`, vara vigente (§5), mismos 10 días que `V3_PRODUCCION.md`, 40 paradas por línea (la 154 tiene 18), 127 líneas (las 118 habilitadas y las 9 sin habilitar). v3 en las 46 líneas: las 12 viejas de `data/ml/replay/vara/run_base_xp`, las otras 34 corridas de nuevo; comparación pareada en los mismos (línea, día, parada, t), verdad idéntica. 6,0 h de pared en prioridad Idle con 8 núcleos.
+**Vara de producto de v4 (2026-11-22; `docs_old/vara_titular_2026-12/replay/V4_PRODUCCION.md`, crudos y scripts en `data/ml/replay/v4prod/`).** Replay `base`, regla `trailing_run`, vara vigente (§5), mismos 10 días que `V3_PRODUCCION.md`, 40 paradas por línea (la 154 tiene 18), 127 líneas (las 118 habilitadas y las 9 sin habilitar). v3 en las 46 líneas: las 12 viejas de `data/ml/replay/vara/run_base_xp`, las otras 34 corridas de nuevo; comparación pareada en los mismos (línea, día, parada, t), verdad idéntica. 6,0 h de pared en prioridad Idle con 8 núcleos.
 
 | 46 líneas habilitadas con v3 | v3 | v4 |
 |---|---|---|
@@ -312,7 +314,7 @@ v4 por grupo (promedio ponderado por n de la banda):
 
 ### Descomposición del error del próximo coche, v4 (2026-11-22)
 
-Replay de v4 (RESULTADOS.md «v4»), 126 líneas habilitadas, banda 3–7 min. Fuente: `data/ml/replay/v4prod/DESCOMPOSICION.md` (`data/ml/replay/porcoche/descomposicion.py`, `descomposicion_md.py`; por línea en `v4prod/descomposicion_lineas.csv`). Casos excluyentes por el estado del 1.º anunciado; suman el MAE.
+Replay de v4 (RESULTADOS.md «v4»), 126 líneas habilitadas, banda 3–7 min. Fuente: `docs_old/vara_titular_2026-12/replay/v4prod/DESCOMPOSICION.md` (`data/ml/replay/porcoche/descomposicion.py`, `descomposicion_md.py`; por línea en `v4prod/descomposicion_lineas.csv`). Casos excluyentes por el estado del 1.º anunciado; suman el MAE.
 
 | Vara | MAE |
 |---|---|
@@ -338,7 +340,7 @@ Replay de v4 (RESULTADOS.md «v4»), 126 líneas habilitadas, banda 3–7 min. F
 
 ### Primer arribo anunciado dentro de ±2 min y caso (d) (2026-11-27)
 
-Medido sobre el replay de v4 (`data/ml/replay/v4prod/v4/`, 126 líneas, 10 días, 40 paradas por línea, vara corregida; sin volver a predecir). Detalle y tabla por línea: `data/ml/replay/v4prod/DENTRO_2MIN.md`. Métrica nueva `metrics.within_tol`: % de instantes en que el primer arribo anunciado (`ann0_any_s`) cae dentro de ±tol del primer paso real de cualquier coche que sirve la parada (la verdad de `next_bus`, sin los instantes con paso previo no verificable), sobre los instantes con anuncio.
+Medido sobre el replay de v4 (`data/ml/replay/v4prod/v4/`, 126 líneas, 10 días, 40 paradas por línea, vara corregida; sin volver a predecir). Detalle y tabla por línea: `docs_old/vara_titular_2026-12/replay/v4prod/DENTRO_2MIN.md`. Métrica nueva `metrics.within_tol`: % de instantes en que el primer arribo anunciado (`ann0_any_s`) cae dentro de ±tol del primer paso real de cualquier coche que sirve la parada (la verdad de `next_bus`, sin los instantes con paso previo no verificable), sobre los instantes con anuncio.
 
 | Banda de ETA real | Grupo (shapes del export v4) | ±60 s | ±120 s | ±180 s |
 |---|---|---|---|---|
@@ -389,7 +391,7 @@ Modelo `path_v4_l1_s1`, eval congelado `data/ml/v4/eval/eval_seen.parquet` (MAE 
 
 ### Historial para "coche de adelante": 20 min contra 60 min o el día (2026-11-23): sin valor
 
-Replay `base`, `path_v4_l1_s1`, regla `trailing_run`, vara vigente (§5), 10 días de `V3_PRODUCCION.md`, 40 paradas por línea, subconjunto de 23 de las 126 líneas habilitadas estratificado por frecuencia (incluye las de muy baja frecuencia 62, 93, 136, 154, 163, 185; sin las de más de ~70 coches por día). Solo cambia la ventana de pings de los otros coches que usa `last_bus` (`time_since_last_bus_norm`, `last_bus_found`); la de sentido queda en 900 s. Fuente: `data/ml/replay/HISTORIAL_COCHE_ADELANTE.md` (`prediccion/replay/historial_ca.py`, flag `others_windows` de `core.evaluate_line`).
+Replay `base`, `path_v4_l1_s1`, regla `trailing_run`, vara vigente (§5), 10 días de `V3_PRODUCCION.md`, 40 paradas por línea, subconjunto de 23 de las 126 líneas habilitadas estratificado por frecuencia (incluye las de muy baja frecuencia 62, 93, 136, 154, 163, 185; sin las de más de ~70 coches por día). Solo cambia la ventana de pings de los otros coches que usa `last_bus` (`time_since_last_bus_norm`, `last_bus_found`); la de sentido queda en 900 s. Fuente: `docs_old/vara_titular_2026-12/replay/HISTORIAL_COCHE_ADELANTE.md` (`prediccion/replay/historial_ca.py`, flag `others_windows` de `core.evaluate_line`).
 
 | Ventana | MAE próximo coche 3–7 min | Llega antes > 60 s | Llega después > 60 s | MAE por coche | `last_bus_found` = 0 |
 |---|---|---|---|---|---|
@@ -404,7 +406,7 @@ Replay `base`, `path_v4_l1_s1`, regla `trailing_run`, vara vigente (§5), 10 dí
 
 ### Coche que ya pasó: bajarlo o sacarlo de la lista (2026-11-23)
 
-Recalculado sobre el replay de v4 (RESULTADOS.md «v4»; sin correr el modelo), 126 líneas, 10 días, vara vigente. P(ya pasó) = frecuencia empírica de `past` por ETA anunciado (10 bins) y edad del último ping (5 bins); 0 con ETA > 300 s; validación cruzada por días (2 pliegues de 5 días). P máxima observada 0,74. Variantes: «baja» (el coche pasa al final de la lista) y «saca». Fuente: `data/ml/replay/v4prod/YA_PASO.md` (scripts en `v4prod/yapaso/`).
+Recalculado sobre el replay de v4 (RESULTADOS.md «v4»; sin correr el modelo), 126 líneas, 10 días, vara vigente. P(ya pasó) = frecuencia empírica de `past` por ETA anunciado (10 bins) y edad del último ping (5 bins); 0 con ETA > 300 s; validación cruzada por días (2 pliegues de 5 días). P máxima observada 0,74. Variantes: «baja» (el coche pasa al final de la lista) y «saca». Fuente: `docs_old/vara_titular_2026-12/replay/v4prod/YA_PASO.md` (scripts en `v4prod/yapaso/`).
 
 | Variante | MAE próximo coche 3–7 min | MAE 0–3 min | MAE 0–15 min | Bondi no anunciado | Coches movidos (% que ya había pasado) |
 |---|---|---|---|---|---|
@@ -454,11 +456,11 @@ Banda de ETA real 3–7 min, v3full_s0 contra v3_s0. MAE (s) y % de casos en que
 
 Línea 88 (seen): 73,9 contra 89,3 s.
 
-**Lectura:** la ganancia en líneas vistas es ~1 s, apenas sobre el ruido entre semillas de v3 (≤ 0,4 s). La generalización a líneas no vistas empeora (control 3: +4,7 s; control 12: +1,7 s). Con 3,2× el costo de entrenamiento, v3full no reemplaza a v3 en producción. Referencia de producto: el replay (`data/ml/replay/V3_PRODUCCION.md`) mostró que las métricas de producto (bondis fantasma, bondi no anunciado) las domina la asignación, no el modelo.
+**Lectura:** la ganancia en líneas vistas es ~1 s, apenas sobre el ruido entre semillas de v3 (≤ 0,4 s). La generalización a líneas no vistas empeora (control 3: +4,7 s; control 12: +1,7 s). Con 3,2× el costo de entrenamiento, v3full no reemplaza a v3 en producción. Referencia de producto: el replay (`docs_old/vara_titular_2026-12/replay/V3_PRODUCCION.md`) mostró que las métricas de producto (bondis fantasma, bondi no anunciado) las domina la asignación, no el modelo.
 
 ### Causas de bondi no anunciado (2026-11-15)
 
-Replay `base` (regla de sentido anterior: ≥ 80 % de los pings de la ventana de 15 min a ≤ 45 m del shape), 6 días (15, 17, 19, 20 de sep., 4 y 6 de oct.), 12 líneas, 40 paradas por línea: 427.207 coches que pasan en ≤ 10 min, bondi no anunciado 16,4 %. Vara anterior a la corrección de §5. Fuente: `data/ml/replay/OMISIONES.md`.
+Replay `base` (regla de sentido anterior: ≥ 80 % de los pings de la ventana de 15 min a ≤ 45 m del shape), 6 días (15, 17, 19, 20 de sep., 4 y 6 de oct.), 12 líneas, 40 paradas por línea: 427.207 coches que pasan en ≤ 10 min, bondi no anunciado 16,4 %. Vara anterior a la corrección de §5. Fuente: `docs_old/vara_titular_2026-12/replay/OMISIONES.md`.
 
 | Causa (coche con ping vigente que pasa y no está listado) | % de las bondis no anunciados |
 |---|---|
@@ -474,7 +476,7 @@ Sin ping vigente: 0,93 % adicional de los que pasan. A + B + C (58,5 %) los atac
 
 ### Regla de sentido por racha final (2026-11-16)
 
-Barrido de `direction_from_history` en el replay `base`, modelo `path_v3_l1_s1`, 12 líneas, 10 días de `V3_PRODUCCION.md`; media de 10 días; diferencia pareada día por día. Vara anterior a la corrección de §5. Fuente: `data/ml/replay/BARRIDO_SENTIDO.md`. Regla adoptada (contrato 2.3, §4.5): racha final de pings consecutivos a ≤ 45 m, k = 2 pings mínimo, avance neto ≥ 40 m, fracción de avance ≥ 0,6; sin `MIN_NEAR_FRAC`.
+Barrido de `direction_from_history` en el replay `base`, modelo `path_v3_l1_s1`, 12 líneas, 10 días de `V3_PRODUCCION.md`; media de 10 días; diferencia pareada día por día. Vara anterior a la corrección de §5. Fuente: `docs_old/vara_titular_2026-12/replay/BARRIDO_SENTIDO.md`. Regla adoptada (contrato 2.3, §4.5): racha final de pings consecutivos a ≤ 45 m, k = 2 pings mínimo, avance neto ≥ 40 m, fracción de avance ≥ 0,6; sin `MIN_NEAR_FRAC`.
 
 | | ≥ 80 % de la ventana | racha final k = 2, 40 m |
 |---|---|---|
@@ -493,7 +495,7 @@ Barrido de `direction_from_history` en el replay `base`, modelo `path_v3_l1_s1`,
 
 ### Causas de bondis fantasma (2026-11-16)
 
-Replay `base`, modelo `path_v3_l1_s1`, regla de racha final, 12 líneas, 10 días, 1.933.795 coches listados; bondi fantasma = listado que no pasa en 40 min: 24,5 % (vara anterior). Fuente: `data/ml/replay/FALSAS_ALARMAS.md`. Clasificación jerárquica (una causa por caso):
+Replay `base`, modelo `path_v3_l1_s1`, regla de racha final, 12 líneas, 10 días, 1.933.795 coches listados; bondi fantasma = listado que no pasa en 40 min: 24,5 % (vara anterior). Fuente: `docs_old/vara_titular_2026-12/replay/FALSAS_ALARMAS.md`. Clasificación jerárquica (una causa por caso):
 
 | Causa | % de las bondis fantasma | % en ETA anunciado 3–7 min |
 |---|---|---|
@@ -512,7 +514,7 @@ Las causas X0, X1, X2 (salvo X2d), X3, X4 y P son artefactos de la vara anterior
 
 ### Parche de ramal de CuandoSubo en el replay (2026-11-16)
 
-Variante `cs` del replay: reproduce el parche de producción (§6.1) con el `route_id` grabado por coche, traducido con la copia de `ROUTE_AGENCY_MAP` del 2026-11-13, la única que resuelve los días del replay, y solo desde 2026-09-23. 6 días (23, 24, 25, 26 de sep., 2 y 3 de oct.), 11 líneas (la 26 sin datos esos días), modelo `path_v3_l1_s1`, vara corregida (§5). Fuente: `data/ml/replay/FILTRO_RAMAL_CS.md`.
+Variante `cs` del replay: reproduce el parche de producción (§6.1) con el `route_id` grabado por coche, traducido con la copia de `ROUTE_AGENCY_MAP` del 2026-11-13, la única que resuelve los días del replay, y solo desde 2026-09-23. 6 días (23, 24, 25, 26 de sep., 2 y 3 de oct.), 11 líneas (la 26 sin datos esos días), modelo `path_v3_l1_s1`, vara corregida (§5). Fuente: `docs_old/vara_titular_2026-12/replay/FILTRO_RAMAL_CS.md`.
 
 | | base | cs (parche) | oráculo de ramal |
 |---|---|---|---|
@@ -529,7 +531,7 @@ Variante `cs` del replay: reproduce el parche de producción (§6.1) con el `rou
 
 ### Error de ETA por coche contra «próximo coche» (2026-11-16)
 
-Replay `base`, modelo `path_v3_l1_s1`, regla `trailing_run`, vara vigente (§5), 10 días, 12 líneas, 1.481.138 coches listados con paso. Error por coche = ETA anunciado − tiempo real hasta el paso del mismo coche. Fuente: `data/ml/replay/ERROR_POR_COCHE.md` (`data/ml/replay/porcoche/calcula.py` y `genera_md.py`).
+Replay `base`, modelo `path_v3_l1_s1`, regla `trailing_run`, vara vigente (§5), 10 días, 12 líneas, 1.481.138 coches listados con paso. Error por coche = ETA anunciado − tiempo real hasta el paso del mismo coche. Fuente: `docs_old/vara_titular_2026-12/replay/ERROR_POR_COCHE.md` (`data/ml/replay/porcoche/calcula.py` y `genera_md.py`).
 
 Error por coche, banda de ETA real 3–7 min: MAE 54 s (P90 114 s; llega antes > 60 s 19,2 %, llega después > 60 s 15,5 %), igual a la vara del modelo (~55 s). Por grupo: «Viene» 54 s, «Puede venir» 57 s, «Sentido sin confirmar» 82 s. Por edad del ping: 0–30 s ~52 s, > 120 s ~109 s (3,7 % de los casos). Por horizonte: 0–3 min 33 s, 7–15 min 89 s.
 
@@ -547,7 +549,7 @@ Descomposición del MAE del próximo coche anunciado (97 s; 2,3 % de los instant
 
 ### Consistencia temporal del ETA (2026-11-17)
 
-Replay `base`, modelo `path_v3_l1_s1`, regla `trailing_run`, vara vigente (§5). Muestra aleatoria (semilla 20261116): 12 líneas, 12 días entre 2026-09-15 y 10-14 (4 de fin de semana), hasta 150 paradas por línea (1.488), ventana de 2 h por (línea, día) entre las 6 y las 21 h, consultas cada 60 s, lista de 5 coches como la app. 710 k secuencias (coche, parada); 1,37 M pasos entre consultas consecutivas con anuncio de 3–7 min. Fuente: `data/ml/replay/CONSISTENCIA_ETA.md` (`prediccion/replay/consistencia.py`, `consistencia_verdad.py`, `report_consistencia.py`).
+Replay `base`, modelo `path_v3_l1_s1`, regla `trailing_run`, vara vigente (§5). Muestra aleatoria (semilla 20261116): 12 líneas, 12 días entre 2026-09-15 y 10-14 (4 de fin de semana), hasta 150 paradas por línea (1.488), ventana de 2 h por (línea, día) entre las 6 y las 21 h, consultas cada 60 s, lista de 5 coches como la app. 710 k secuencias (coche, parada); 1,37 M pasos entre consultas consecutivas con anuncio de 3–7 min. Fuente: `docs_old/vara_titular_2026-12/replay/CONSISTENCIA_ETA.md` (`prediccion/replay/consistencia.py`, `consistencia_verdad.py`, `report_consistencia.py`).
 
 Cambio del anuncio entre consultas separadas 60 s (ideal −60 s), anuncio 3–7 min:
 
@@ -607,7 +609,7 @@ Definición (variante por el camino que le queda al coche: celdas que atraviesa 
 
 **Evaluación del usuario (2026-11-16):** no sirve para nada y no representa una mejora; es un ajuste fino irrelevante de producción. No se aplica (a = 0) y no se considera una vía de mejora del producto. Lo que mejora el producto es mejorar la predicción o la asignación de coches.
 
-Medido: Replay de producto (`prediccion/replay/`, variante `base`), modelo `path_v3_l1_s1`, regla de sentido racha final (`trailing_run`, §4.5), 12 líneas de producción, 10 días, 40 paradas por línea, instantes cada 10 min de 6 a 23 h. El factor es creciente: el orden de los coches y la lista anunciada no cambian; bondis fantasma y bondi no anunciado no dependen de `a`. Fuente: `data/ml/replay/FACTOR_ANUNCIO.md`.
+Medido: Replay de producto (`prediccion/replay/`, variante `base`), modelo `path_v3_l1_s1`, regla de sentido racha final (`trailing_run`, §4.5), 12 líneas de producción, 10 días, 40 paradas por línea, instantes cada 10 min de 6 a 23 h. El factor es creciente: el orden de los coches y la lista anunciada no cambian; bondis fantasma y bondi no anunciado no dependen de `a`. Fuente: `docs_old/vara_titular_2026-12/replay/FACTOR_ANUNCIO.md`.
 
 Banda de ETA real 3–7 min (media de 10 días; llega antes / después = error > 60 s respecto de lo anunciado):
 
@@ -627,7 +629,7 @@ Banda de ETA real 3–7 min (media de 10 días; llega antes / después = error >
 
 ### Regla de coche detenido (2026-11-16): descartada
 
-Medido: regla causal que marca un coche como `detenido` si en los últimos 5 min su racha final sobre el shape avanzó < 50 m. Replay de producto (`prediccion/replay/`, variante `base`), modelo `path_v3_l1_s1`, regla de sentido racha final (`trailing_run`, §4.5), 12 líneas de producción, 10 días, 40 paradas por línea, instantes cada 10 min de 6 a 23 h. Vara corregida (`prediccion/replay/metrics.py` con `corrected=True`). Fuente: `data/ml/replay/COCHE_DETENIDO.md`.
+Medido: regla causal que marca un coche como `detenido` si en los últimos 5 min su racha final sobre el shape avanzó < 50 m. Replay de producto (`prediccion/replay/`, variante `base`), modelo `path_v3_l1_s1`, regla de sentido racha final (`trailing_run`, §4.5), 12 líneas de producción, 10 días, 40 paradas por línea, instantes cada 10 min de 6 a 23 h. Vara corregida (`prediccion/replay/metrics.py` con `corrected=True`). Fuente: `docs_old/vara_titular_2026-12/replay/COCHE_DETENIDO.md`.
 
 Variantes (ventana 5 min, avance 50 m; diferencia pareada contra base, 10 días):
 - **(a) Descartar el coche:** bondis fantasma −0,7 pp, pero bondi no anunciado +0,5 pp (10 de 10 días). Del total marcado, 10,5 % pasa en ≤ 10 min y 44,5 % pasa en 40 min (cabecera que sale, pausa larga, semáforo, fila).
@@ -637,7 +639,7 @@ Decisión: **descartada por el usuario (2026-11-16).** Ganancia chica en el agre
 
 ### Recorridos nuevos en las líneas que más cambiaron (2026-11-27)
 
-Medición informativa tras poner en producción `path_v4_l1_s1_r20261126` (ARQUITECTURA §6.1; no frenó el deploy). Replay `base`, regla de sentido `trailing_run`, vara corregida, mismo diseño que `data/ml/replay/RECORRIDOS_NUEVOS_42.md` §4 (verdad con el bundle reexportado y los `line_shapes` del 2026-11-26; bundle viejo `path_v4_l1_s1` con las paradas nuevas resueltas como punto GPS/mapa a ≤ 45 m; instantes cada 10 min, 06–23 h; IC 95 % bootstrap por cluster parada × 30 min, 200 réplicas). Días 25, 26 y 27/11 (el 27 parcial); paradas: todas las nuevas (sin parada vieja a ≤ 25 m) más 40 de las demás. Instantes solo en horas con pings ≥ 25 % de la mediana horaria 08–20 h de la línea ese día (huecos de grabación). Script `experiments/recorridos_nuevos_lineas/` (`replay_lineas.py`, `metricas_lineas.py`; usa `core_head.py` de la prueba de la 42 porque `prediccion/replay/core.py` tenía cambios sin commitear de otro agente); salida `data/ml/replay/recorridos_nuevos_lineas/` (`metricas.txt`, `metricas.json`; `run/` no versionado).
+Medición informativa tras poner en producción `path_v4_l1_s1_r20261126` (ARQUITECTURA §6.1; no frenó el deploy). Replay `base`, regla de sentido `trailing_run`, vara corregida, mismo diseño que `docs_old/vara_titular_2026-12/replay/RECORRIDOS_NUEVOS_42.md` §4 (verdad con el bundle reexportado y los `line_shapes` del 2026-11-26; bundle viejo `path_v4_l1_s1` con las paradas nuevas resueltas como punto GPS/mapa a ≤ 45 m; instantes cada 10 min, 06–23 h; IC 95 % bootstrap por cluster parada × 30 min, 200 réplicas). Días 25, 26 y 27/11 (el 27 parcial); paradas: todas las nuevas (sin parada vieja a ≤ 25 m) más 40 de las demás. Instantes solo en horas con pings ≥ 25 % de la mediana horaria 08–20 h de la línea ese día (huecos de grabación). Script `experiments/recorridos_nuevos_lineas/` (`replay_lineas.py`, `metricas_lineas.py`; usa `core_head.py` de la prueba de la 42 porque `prediccion/replay/core.py` tenía cambios sin commitear de otro agente); salida `data/ml/replay/recorridos_nuevos_lineas/` (`metricas.txt`, `metricas.json`; `run/` no versionado).
 
 Todas las paradas medidas de cada línea (viejo → reexport):
 
