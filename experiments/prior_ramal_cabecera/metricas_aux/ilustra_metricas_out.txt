@@ -1,0 +1,29 @@
+linea-dias 120 instantes base 491928
+[1] base(first_any): MAE banda por REAL 3-7 = 143.1 s (n=120697); MAE banda por ANUNCIADO 3-7 (sin paso <=40min se cuenta como 2400-ann) = 161.9 s (n=122597), de los cuales sin paso en 40 min: 2.1 %; |err|>120 s: 21.0 % ; sesgo medio 115 s
+[1] ctrl_min: MAE banda por REAL 3-7 = 82.9 s (n=120697); MAE banda por ANUNCIADO 3-7 (sin paso <=40min se cuenta como 2400-ann) = 165.8 s (n=128862), de los cuales sin paso en 40 min: 2.0 %; |err|>120 s: 21.7 % ; sesgo medio 122 s
+[2] instantes donde el titular de base != menor ETA seguro+puede venir: 6.91 % de los instantes con anuncio; cuando difiere, el titular de base es en mediana 13.7 min mayor
+[3] min ETA de TODA la lista (5 coches, cualquier grupo), banda anunciada 3-7: n=130118, MAE=182.1 s (sin paso=2400), |err|>120 s: 22.8 %, la espera real es MENOR en >120 s: 3.3 %, MAYOR en >120 s: 19.6 %
+[4] frecuencia de que el coche listado SI pasa (o ya pasó), por grupo y ETA anunciada (min); 1-valor = 'fantasma':
+                          mean    size
+group       band                      
+provisional (-1, 3]   0.417115    5200
+            (3, 7]    0.467722    7389
+            (7, 15]   0.452219   16450
+            (15, 40]  0.307337   22311
+puede_venir (-1, 3]   0.525126   37690
+            (3, 7]    0.490888   88786
+            (7, 15]   0.455487  198952
+            (15, 40]  0.395826  347809
+seguro      (-1, 3]   0.939020  211184
+            (3, 7]    0.961588  216157
+            (7, 15]   0.953752  314995
+            (15, 40]  0.881303  355384
+    Brier si se asigna P=frecuencia del grupo (provisional): 0.237  vs Brier P=1 (lo que implica la lista): 0.612
+    Brier si se asigna P=frecuencia del grupo (puede_venir): 0.246  vs Brier P=1 (lo que implica la lista): 0.567
+    Brier si se asigna P=frecuencia del grupo (seguro): 0.066  vs Brier P=1 (lo que implica la lista): 0.071
+[5b] error por coche (solo los que pasan), banda ANUNCIADA 0-3 min: n=196594 MAE=61 s  P50=27 P90=85 sesgo=35
+[5b] error por coche (solo los que pasan), banda ANUNCIADA 3-7 min: n=254779 MAE=90 s  P50=47 P90=146 sesgo=46
+[5b] error por coche (solo los que pasan), banda ANUNCIADA 7-15 min: n=398486 MAE=109 s  P50=68 P90=204 sesgo=45
+[5b] error por coche (solo los que pasan), banda ANUNCIADA 15-40 min: n=457730 MAE=138 s  P50=101 P90=287 sesgo=41
+[5c] precision (1-fantasma) por linea: min 0.41, p10 0.56, mediana 0.73, p90 0.92, max 0.97 (n lineas=78)
+[5d] coches listados por instante: media 4.12 ; instantes con 5 listados: 68.5 %

@@ -45,8 +45,8 @@ class Tabs2:
         s.pg = (s.g + 1) / (s.g.sum() + K)
 
 
-def load_events():
-    fs = sorted(glob.glob(str(OUT / "eventos/*.eventos.parquet")))
+def load_events(out=None):
+    fs = sorted(glob.glob(str(Path(out or OUT) / "eventos/*.eventos.parquet")))
     x = pd.concat([pd.read_parquet(f) for f in fs], ignore_index=True)
     t = pd.to_datetime(x.det_ts, unit="s", utc=True).dt.tz_convert("America/Argentina/Buenos_Aires")
     x["hour"] = t.dt.hour
@@ -150,46 +150,62 @@ def reliability(P, y, nb=10):
     return d, float((abs(d.p - d.o) * d.n).sum() / d.n.sum())
 
 
+def run_group(a):
+    """Un grupo (linea|cabecera): techo + token (+ cadena) para cada D. Devuelve (gk, meta, res, fila de P) o None si se omite."""
+    gk, g, ram, cadena = a
+    K = len(ram); nt = K + 2
+    g = g.reset_index(drop=True); A = group_arrays(g, ram)
+    te = (A["day"] >= TEST[0]) & (A["day"] <= TEST[1]) & A["tgt"]
+    tr = (A["day"] >= TRAIN[0]) & (A["day"] <= TRAIN[1]) & A["tgt"]
+    if tr.sum() < 150 or te.sum() < 100:
+        return gk, None, int(tr.sum()), int(te.sum())
+    res = {}
+    pre, rec0 = hard_ctx(A, K, "techo", 0)
+    Tt, bt, wt = fit(A, K, pre, rec0, nt)
+    Ptecho, _ = predict_all(Tt, bt, wt, A, pre, rec0)
+    res[(gk, "techo", 0)] = Ptecho
+    for D in DGRID:
+        pv, rc = hard_ctx(A, K, "token", D)
+        Tk, bk, wk = fit(A, K, pv, rc, nt)
+        res[(gk, "token", D)] = predict_all(Tk, bk, wk, A, pv, rc)[0]
+        if cadena:
+            res[(gk, "cadena", D)] = chain(A, K, nt, Tt, bt, wt, D)
+    res[(gk, "freq", 0)] = np.tile(Tt.pg, (len(g), 1))
+    row = g[["day", "line", "cab", "vid", "det_ts", "reveal_ts", "reveal_ramal", "label", "label_start_unknown"]].copy()
+    for D in DGRID:
+        row[f"P_token_{D}"] = list(res[(gk, "token", D)].round(5))
+        if cadena:
+            row[f"P_cadena_{D}"] = list(res[(gk, "cadena", D)].round(5))
+    row["P_techo"] = list(Ptecho.round(5)); row["gkey"] = gk
+    return gk, dict(ramales=ram, ntr=int(tr.sum()), nte=int(te.sum()), A=A), res, row
+
+
 def main():
+    import argparse, pickle
+    from concurrent.futures import ProcessPoolExecutor
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--lines", default=",".join(EV.LINES), help="lista o 'etapa0'")
+    ap.add_argument("--out", default=str(OUT), help="carpeta con eventos/ y de salida")
+    ap.add_argument("--no-cadena", action="store_true", help="solo modo token (cadena es lenta)")
+    ap.add_argument("--workers", type=int, default=1)
+    a = ap.parse_args()
+    out = Path(a.out); lines = EV.resolve_lines(a.lines)
     t0 = time.time()
-    x = load_events()
-    GEO = {L: EV.LineGeo(L) for L in EV.LINES}
-    res = {}      # (gkey, modo, D) -> dict(P (n,K), idx)
-    allP = []
-    meta = {}
-    for gk, g in x.groupby("gkey", sort=False):
-        L, cab = gk.split("|", 1)
-        ram = GEO[L].cab[cab]["ramales"]; K = len(ram); nt = K + 2
-        g = g.reset_index(drop=True); A = group_arrays(g, ram)
-        te = (A["day"] >= TEST[0]) & (A["day"] <= TEST[1]) & A["tgt"]
-        tr = (A["day"] >= TRAIN[0]) & (A["day"] <= TRAIN[1]) & A["tgt"]
-        if tr.sum() < 150 or te.sum() < 100:
-            print("omitido", gk, int(tr.sum()), int(te.sum())); continue
-        meta[gk] = dict(ramales=ram, ntr=int(tr.sum()), nte=int(te.sum()))
-        pre, rec0 = hard_ctx(A, K, "techo", 0)
-        Tt, bt, wt = fit(A, K, pre, rec0, nt)
-        Ptecho, _ = predict_all(Tt, bt, wt, A, pre, rec0)
-        res[(gk, "techo", 0)] = dict(P=Ptecho)
-        for D in DGRID:
-            pv, rc = hard_ctx(A, K, "token", D)
-            Tk, bk, wk = fit(A, K, pv, rc, nt)
-            Ptok, _ = predict_all(Tk, bk, wk, A, pv, rc)
-            res[(gk, "token", D)] = dict(P=Ptok)
-            res[(gk, "cadena", D)] = dict(P=chain(A, K, nt, Tt, bt, wt, D))
-        res[(gk, "freq", 0)] = dict(P=np.tile(Tt.pg, (len(g), 1)))
-        meta[gk]["A"] = A
-        # tabla de P por evento (token y cadena) para el replay
-        row = g[["day", "line", "cab", "vid", "det_ts", "reveal_ts", "reveal_ramal", "label", "label_start_unknown"]].copy()
-        for D in DGRID:
-            row[f"P_token_{D}"] = list(res[(gk, "token", D)]["P"].round(5)); row[f"P_cadena_{D}"] = list(res[(gk, "cadena", D)]["P"].round(5))
-        row["P_techo"] = list(Ptecho.round(5)); row["gkey"] = gk
-        allP.append(row)
-        print(gk, "K", K, "ntr", int(tr.sum()), "nte", int(te.sum()), f"{time.time() - t0:.0f}s", flush=True)
-    pd.concat(allP, ignore_index=True).to_parquet(OUT / "P_eventos.parquet")
-    json.dump({k: dict(ramales=v["ramales"], ntr=v["ntr"], nte=v["nte"]) for k, v in meta.items()}, open(OUT / "meta.json", "w"), indent=1)
-    import pickle
-    pickle.dump({k: v["P"] for k, v in res.items()}, open(OUT / "res_P.pkl", "wb"))
-    pickle.dump({k: v["A"] for k, v in meta.items()}, open(OUT / "res_A.pkl", "wb"))
+    x = load_events(out)
+    x = x[x.line.isin(lines)]
+    GEO = {L: EV.LineGeo(L) for L in lines}
+    jobs = [(gk, g, GEO[gk.split("|", 1)[0]].cab[gk.split("|", 1)[1]]["ramales"], not a.no_cadena) for gk, g in x.groupby("gkey", sort=False)]
+    res, meta, allP = {}, {}, []
+    with ProcessPoolExecutor(a.workers) as ex:
+        for gk, m, r, row in ex.map(run_group, jobs):
+            if m is None:
+                print("omitido", gk, r, row); continue
+            meta[gk] = m; res.update({k: v for k, v in r.items()}); allP.append(row)
+            print(gk, "K", len(m["ramales"]), "ntr", m["ntr"], "nte", m["nte"], f"{time.time() - t0:.0f}s", flush=True)
+    pd.concat(allP, ignore_index=True).to_parquet(out / "P_eventos.parquet")
+    json.dump({k: dict(ramales=v["ramales"], ntr=v["ntr"], nte=v["nte"]) for k, v in meta.items()}, open(out / "meta.json", "w"), indent=1)
+    pickle.dump(res, open(out / "res_P.pkl", "wb"))
+    pickle.dump({k: v["A"] for k, v in meta.items()}, open(out / "res_A.pkl", "wb"))
     print("listo", f"{time.time() - t0:.0f}s")
 
 

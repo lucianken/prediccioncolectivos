@@ -3,7 +3,7 @@
 Por (dia, linea) de LINES: para cada cabecera multi-ramal (origen de shapes del export path_v4_l1_s1 con >= 2 ramales distintos)
 detecta las SALIDAS de los coches con pings, y para cada salida el instante en que el coche revela su ramal. Escribe
 {OUT}/{dia}.eventos.parquet. Correr desde 'prediccion colectivos' con Python313:
-  python experiments/prior_ramal_cabecera/causal/eventos.py --days a,b --workers 3
+  python experiments/prior_ramal_cabecera/causal/eventos.py --days a,b --workers 3 [--lines 39,168 | etapa0] [--out DIR]
 
 Definiciones (todo con pings <= t; ver INFORME.md, "Prior causal"):
   Cabecera C = origen del shape (nombre entre ':' y '->' en `name` del export); centro = media de los primeros puntos de sus shapes.
@@ -31,6 +31,14 @@ R_IN, R_OUT, FAR_M, GAP_MAX_S, LOOKBACK_S = 150.0, 250.0, 2500.0, 600.0, 1800.0
 REVEAL_WINDOW_S = 6000.0
 TOL_M, MARGIN_M = 45.0, 20.0
 M = 111_320.0
+
+
+def resolve_lines(spec: str):
+    """'39,168' -> lista; 'etapa0' -> lineas con cabecera multi-ramal de etapa0_lineas.csv (insumo de la etapa 1)."""
+    if spec == "etapa0":
+        d = pd.read_csv(HERE.parent / "etapa0_lineas.csv", dtype={"line": str})
+        return d[d.multi].line.tolist()
+    return [x for x in spec.split(",") if x]
 
 
 def origin_of(name: str) -> str:
@@ -163,10 +171,13 @@ def day_events(day: str, lines, data_dir: str, trips_dir: Path):
 
 
 def work(a):
-    day, lines, data_dir = a
-    f = OUT / f"{day}.eventos.parquet"
+    day, lines, data_dir, out = a
+    out = Path(out)
+    f = out / f"{day}.eventos.parquet"
     if f.exists():
         return day, 0, 0.0
+    if not (Path(data_dir) / f"{day}.ndjson.gz").exists():
+        return day, -1, 0.0
     try:
         import ctypes
         ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x00000040)
@@ -176,7 +187,7 @@ def work(a):
     for L in lines:
         GEO.setdefault(L, LineGeo(L))
     df = day_events(day, lines, data_dir, ROOT / "data/ml/v4/daily")
-    OUT.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     df.to_parquet(f)
     return day, len(df), time.time() - t0
 
@@ -188,10 +199,11 @@ if __name__ == "__main__":
     ap.add_argument("--from", dest="d0", default="2026-07-20")
     ap.add_argument("--to", dest="d1", default="2026-10-14")
     ap.add_argument("--lines", default=",".join(LINES))
+    ap.add_argument("--out", default=str(OUT), help="carpeta de salida de los {dia}.eventos.parquet")
     ap.add_argument("--data-dir", default="//192.168.0.18/buffer/grabaciones")
     a = ap.parse_args()
-    lines = a.lines.split(",")
+    lines = resolve_lines(a.lines)
     days = a.days.split(",") if a.days else sorted(Path(p).name[:10] for p in glob.glob(str(ROOT / "data/ml/v4/daily/*.trips.parquet")) if a.d0 <= Path(p).name[:10] <= a.d1)
     with ProcessPoolExecutor(a.workers) as ex:
-        for day, n, el in ex.map(work, [(d, lines, a.data_dir) for d in days]):
-            print(day, n, f"{el:.0f}s", flush=True)
+        for day, n, el in ex.map(work, [(d, lines, a.data_dir, a.out) for d in days]):
+            print(day, "sin grabacion" if n < 0 else n, f"{el:.0f}s", flush=True)

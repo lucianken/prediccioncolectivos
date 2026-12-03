@@ -1,0 +1,130 @@
+line,n_shapes,n_ramales,n_cabeceras,n_cab_multi,max_ramales_cab,nivel,multi,ovl_max,div_max_m,div_min_m,cabeceras_multi
+1,2,1,2,0,1,unico,False,,,,
+2,2,1,2,0,1,unico,False,,,,
+4,4,2,3,1,2,compartido,True,0.851,22905.0,22905.0,"Lomas del Mirador (2: 4B,4PM; ovl 0.85, div 22905 m, compartido)"
+7,4,2,3,1,2,compartido,True,0.859,16965.0,16965.0,"Retiro (2: 7A,7B; ovl 0.86, div 16965 m, compartido)"
+8,11,6,8,3,2,compartido,True,0.799,19925.0,12460.0,"Aeroparque (2: 8A,8G; ovl 0.62, div 12460 m, compartido); Aeropuerto de Ezeiza (2: 8A,8G; ovl 0.62, div 19925 m, compartido); Liniers (2: 8F,8SLJ; ovl 0.80, div 16100 m, compartido)"
+9,6,3,2,2,3,compartido,True,0.885,18025.0,5350.0,"Villa Caraza (3: 9-1,9-2,9-E; ovl 0.88, div 5350 m, compartido); Retiro (3: 9-1,9-2,9-E; ovl 0.87, div 18025 m, compartido)"
+10,2,1,2,0,1,unico,False,,,,
+12,4,2,2,2,2,compartido,True,0.988,13990.0,470.0,"Puente Pueyrredón (2: 12,12C; ovl 0.98, div 470 m, separable); Palermo (2: 12,12C; ovl 0.99, div 13990 m, compartido)"
+15,8,4,3,3,4,compartido,True,0.939,43815.0,6245.0,"Puente Alsina (4: 15B,15P,15SB,15SP; ovl 0.94, div 43815 m, compartido); Benavidez (2: 15B,15SB; ovl 0.90, div 10920 m, compartido); Pacheco (2: 15P,15SP; ovl 0.93, div 6245 m, compartido)"
+17,2,1,2,0,1,unico,False,,,,
+19,2,1,2,0,1,unico,False,,,,
+20,4,2,2,2,2,compartido,True,0.752,21745.0,2900.0,"Retiro (2: 20-1,20-3; ovl 0.74, div 21745 m, compartido); Cruce de Lomas (2: 20-1,20-3; ovl 0.75, div 2900 m, separable)"
+21,16,8,6,4,4,compartido,True,0.966,38115.0,19395.0,"Liniers (4: 21F,21LF,21LT,21VL; ovl 0.82, div 21570 m, compartido); Fábrica Ford (3: 21LF,21NF,21RF; ovl 0.97, div 38115 m, compartido); Tigre (3: 21LT,21NT,21RT; ovl 0.91, div 19395 m, compartido); La Noria (4: 21NF,21NT,21RF,21RT; ovl 0.95, div 32880 m, compartido)"
+22,2,1,2,0,1,unico,False,,,,
+24,4,2,2,2,2,compartido,True,0.85,27160.0,450.0,"Villa del Parque (2: 24-1,24-2; ovl 0.84, div 27160 m, compartido); Wilde (2: 24-1,24-2; ovl 0.85, div 450 m, separable)"
+25,2,1,2,0,1,unico,False,,,,
+26,2,1,2,0,1,unico,False,,,,
+28,18,9,7,4,5,compartido,True,0.996,24030.0,2235.0,"Ciudad Universitaria (4: 28CU,28R1,28R2,28S; ovl 0.96, div 24030 m, compartido); La Noria (5: 28CU,28R1,28R2,28RN,28S; ovl 1.00, div 21885 m, compartido); Barrio Hernández (2: 28FH,28RH; ovl 0.63, div 2235 m, separable); Retiro (4: 28FH,28RH,28RN,28xR; ovl 0.84, div 21605 m, compartido)"
+29,6,4,3,3,2,compartido,True,0.987,21750.0,19260.0,"Olivos (2: 29O,29OPC; ovl 0.99, div 21750 m, compartido); La Boca (2: 29O,29PS; ovl 0.74, div 19260 m, compartido); Parque Sarmiento (2: 29PPC,29PS; ovl 0.99, div 20930 m, compartido)"
+31,8,4,2,2,4,compartido,True,0.844,15715.0,12145.0,"9 de Abril (4: 31E11,31E21,31x11,31x21; ovl 0.84, div 12145 m, compartido); Once (4: 31E11,31E21,31x11,31x21; ovl 0.82, div 15715 m, compartido)"
+32,2,1,2,0,1,unico,False,,,,
+33,10,5,4,2,4,compartido,True,0.916,28255.0,14225.0,"Ciudad Universitaria (4: 33CB,33CD,33MB,33MD; ovl 0.92, div 28255 m, compartido); San José (4: 33CB,33CD,33MB,33MD; ovl 0.91, div 14225 m, compartido)"
+34,4,2,3,1,2,compartido,True,0.789,15050.0,15050.0,"Liniers (2: 34-B,34TB-C; ovl 0.79, div 15050 m, compartido)"
+37,5,3,2,2,3,compartido,True,0.984,21835.0,1075.0,"Remedios de Escalada (3: 37-1,37-3,37-4; ovl 0.98, div 21835 m, compartido); Ciudad Universitaria (2: 37-3,37-4; ovl 0.73, div 1075 m, separable)"
+39,6,3,2,2,3,compartido,True,0.923,15545.0,2755.0,"Barracas (3: 39A,39B,39C; ovl 0.92, div 15545 m, compartido); Chacarita (3: 39A,39B,39C; ovl 0.92, div 2755 m, separable)"
+41,2,1,2,0,1,unico,False,,,,
+42,6,3,3,2,3,compartido,True,0.958,23060.0,20185.0,"Ciudad Universitaria (2: 42A,42B; ovl 0.96, div 23060 m, compartido); Nueva Pompeya (3: 42A,42B,42C; ovl 0.93, div 20185 m, compartido)"
+44,2,1,2,0,1,unico,False,,,,
+45,4,2,3,1,2,compartido,True,0.684,7305.0,7305.0,"Remedios de Escalada (2: 45,45S; ovl 0.68, div 7305 m, compartido)"
+46,4,2,2,2,2,compartido,True,0.9,20630.0,7305.0,"La Boca (2: 46A,46I; ovl 0.90, div 7305 m, compartido); San Justo (2: 46A,46I; ovl 0.89, div 20630 m, compartido)"
+47,8,4,2,2,4,compartido,True,0.9,24610.0,18020.0,"Chacarita (4: 47C,47CO,47N,47NO; ovl 0.89, div 24610 m, compartido); Autódromo (4: 47C,47CO,47N,47NO; ovl 0.90, div 18020 m, compartido)"
+49,2,1,2,0,1,unico,False,,,,
+50,4,2,2,2,2,compartido,True,0.616,8990.0,5540.0,"Plaza del Correo (2: 50A,50C; ovl 0.62, div 8990 m, compartido); Eva Perón y General Paz (2: 50A,50C; ovl 0.59, div 5540 m, compartido)"
+51,4,2,3,1,2,compartido,True,0.577,36480.0,36480.0,"Constitución (2: 51EC,51ESV; ovl 0.58, div 36480 m, compartido)"
+53,4,2,3,0,1,unico,False,,,,
+55,4,2,2,2,2,compartido,True,0.947,27340.0,4645.0,"Villa Luzuriaga (2: 55R,55SJ; ovl 0.94, div 4645 m, separable); Barrancas de Belgrano (2: 55R,55SJ; ovl 0.95, div 27340 m, compartido)"
+56,2,1,2,0,1,unico,False,,,,
+57,25,13,10,5,6,compartido,True,1.0,103470.0,12380.0,"Once (4: 57DOL,57EOM,57GR,57N; ovl 1.00, div 29300 m, compartido); Moreno (6: 57EMo,57EOM,57EOMM,57PS,57xA,57xR; ovl 0.93, div 12380 m, compartido); Palermo (5: 57EMo,57EPC,57EPMe,57xBA,57xR; ovl 0.98, div 103470 m, compartido); Mercedes (3: 57EPMe,57xA,57xBA; ovl 1.00, div 81765 m, compartido); Puente Saavedra (2: 57PS,57PxA; ovl 0.32, div 15685 m, compartido)"
+59,10,5,3,2,5,compartido,True,0.999,25855.0,11870.0,"Barracas (5: 59-1,59-1A,59-2,59-2A,59PS; ovl 1.00, div 25855 m, compartido); Munro (4: 59-1,59-1A,59-2,59-2A; ovl 0.92, div 11870 m, compartido)"
+60,20,8,7,5,5,compartido,True,0.999,50540.0,18080.0,"Barracas (2: 60A,60G; ovl 0.98, div 33230 m, compartido); Escobar (5: 60C,60D,60E,60F,60R; ovl 0.98, div 31670 m, compartido); Plaza Italia (3: 60D,60E,60R; ovl 1.00, div 50540 m, compartido); Lisandro de la Torre (5: 60B,60C,60D,60E,60F; ovl 0.70, div 25310 m, compartido); Maschwitz (2: 60B,60E; ovl 0.69, div 18080 m, compartido)"
+61,2,2,2,0,1,unico,False,,,,
+62,2,2,1,1,2,separable,True,0.222,1395.0,1395.0,"Constitución (2: 62A,62B; ovl 0.22, div 1395 m, separable)"
+63,4,2,2,2,2,compartido,True,0.958,21425.0,4065.0,"Barrancas de Belgrano (2: 63P,63R; ovl 0.96, div 21425 m, compartido); Villa Madero (2: 63P,63R; ovl 0.95, div 4065 m, separable)"
+64,3,3,2,1,2,separable,True,0.953,2175.0,2175.0,"Barrancas de Belgrano (2: 64H,64M; ovl 0.95, div 2175 m, separable)"
+65,2,1,2,0,1,unico,False,,,,
+67,2,1,2,0,1,unico,False,,,,
+68,4,2,2,2,2,compartido,True,1.0,13150.0,12630.0,"Once (2: 68,68E; ovl 1.00, div 13150 m, compartido); Puente Saavedra (2: 68,68E; ovl 1.00, div 12630 m, compartido)"
+70,2,1,2,0,1,unico,False,,,,
+71,6,3,2,2,3,compartido,True,0.935,15430.0,14865.0,"Once (3: 71C,71M,71P; ovl 0.93, div 14865 m, compartido); Villa Adelina (3: 71C,71M,71P; ovl 0.93, div 15430 m, compartido)"
+74,2,1,2,0,1,unico,False,,,,
+76,2,1,2,0,1,unico,False,,,,
+78,4,2,3,1,2,compartido,True,0.639,13340.0,13340.0,"Chacarita (2: 78LH,78PM; ovl 0.64, div 13340 m, compartido)"
+79,2,1,2,0,1,unico,False,,,,
+80,5,3,3,2,2,compartido,True,0.935,20085.0,6305.0,"Barrancas de Belgrano (2: 80M,80P; ovl 0.93, div 20085 m, compartido); Barrio Sarmiento (2: 80M,80P; ovl 0.92, div 6305 m, compartido)"
+84,2,1,2,0,1,unico,False,,,,
+85,6,3,2,2,3,compartido,True,0.774,25735.0,7325.0,"Balneario Quilmes (3: 85A,85G,85I; ovl 0.77, div 7325 m, compartido); Ciudadela Norte (3: 85A,85G,85I; ovl 0.76, div 25735 m, compartido)"
+86,12,6,4,3,6,compartido,True,0.92,36475.0,28900.0,"La Boca (3: 86R21,86R3,86SLB; ovl 0.88, div 30400 m, compartido); Kilómetro 35 (6: 86R21,86R3,86S9J,86SLB,86SPJx21,86SPJx3; ovl 0.92, div 36475 m, compartido); Primera Junta (2: 86SPJx21,86SPJx3; ovl 0.87, div 28900 m, compartido)"
+87,4,2,4,0,1,unico,False,,,,
+88,6,3,4,2,2,compartido,True,0.86,108165.0,255.0,"Lobos (2: 88LxA,88LxR; ovl 0.86, div 108165 m, compartido); Once (2: 88LxA,88LxR; ovl 0.86, div 255 m, separable)"
+91,4,2,2,2,2,compartido,True,0.523,13430.0,3145.0,"Plaza de Mayo (2: 91,91S; ovl 0.51, div 3145 m, separable); San Alberto (2: 91,91S; ovl 0.52, div 13430 m, compartido)"
+92,4,2,4,0,1,unico,False,,,,
+93,4,2,2,2,2,compartido,True,0.968,31750.0,80.0,"Avellaneda (2: 93M,93S; ovl 0.97, div 31750 m, compartido); Munro (2: 93M,93S; ovl 0.96, div 80 m, separable)"
+95,4,2,2,2,2,compartido,True,0.915,11370.0,1195.0,"Avellaneda (2: 95-1,95-2; ovl 0.82, div 1195 m, separable); Colegiales (2: 95-1,95-2; ovl 0.92, div 11370 m, compartido)"
+96,21,10,9,6,8,compartido,True,1.0,37920.0,2015.0,"Rafael Castillo (2: 96AB,96D; ovl 0.14, div 4855 m, separable); Constitución (8: 96A,96AA,96AB,96AD,96AE,96B,96C,96D; ovl 0.87, div 37920 m, compartido); Barrio Esperanza (2: 96AD,96B; ovl 0.30, div 2015 m, separable); Liniers (2: 96E,96F; ovl 0.84, div 13425 m, compartido); Pontevedra (2: 96A,96AA; ovl 0.29, div 12370 m, compartido); Kilómetro 27 (2: 96AE,96F; ovl 1.00, div 21760 m, compartido)"
+97,2,1,2,0,1,unico,False,,,,
+98,14,7,4,4,7,compartido,True,0.931,23390.0,5105.0,"Once (7: 98-1,98-116,98-116R,98-116RN,98-2,98-3,98-5; ovl 0.93, div 23390 m, compartido); Quilmes (2: 98-1,98-2; ovl 0.91, div 8585 m, compartido); Wilde (3: 98-116,98-116R,98-116RN; ovl 0.92, div 6490 m, compartido); Villa España (2: 98-3,98-5; ovl 0.63, div 5105 m, compartido)"
+100,6,3,3,2,2,compartido,True,0.831,8255.0,5565.0,"Retiro (2: 100A,100B; ovl 0.65, div 8255 m, compartido); Lanús (2: 100A,100B; ovl 0.83, div 5565 m, compartido)"
+101,4,2,3,1,2,compartido,True,0.515,11200.0,11200.0,"Retiro (2: 101IB,101S; ovl 0.51, div 11200 m, compartido)"
+102,2,1,2,0,1,unico,False,,,,
+103,2,1,2,0,1,unico,False,,,,
+105,4,2,2,2,2,compartido,True,0.897,18915.0,45.0,"Caseros (2: 105G,105SL; ovl 0.90, div 45 m, separable); Plaza del Correo (2: 105G,105SL; ovl 0.89, div 18915 m, compartido)"
+106,4,2,3,1,2,separable,True,0.234,905.0,905.0,"Liniers (2: 106A,106B; ovl 0.23, div 905 m, separable)"
+107,3,2,2,1,2,separable,True,0.96,3375.0,3375.0,"Ciudad Universitaria (2: 107,107R; ovl 0.96, div 3375 m, separable)"
+108,2,1,2,0,1,unico,False,,,,
+109,2,1,2,0,1,unico,False,,,,
+110,4,2,2,2,2,compartido,True,0.705,15260.0,400.0,"Villa Martelli (2: 110-1,110-2; ovl 0.69, div 400 m, separable); Facultad de Derecho (2: 110-1,110-2; ovl 0.70, div 15260 m, compartido)"
+111,2,1,2,0,1,unico,False,,,,
+113,4,2,2,2,2,compartido,True,0.833,13855.0,8350.0,"Barrancas de Belgrano (2: 113AB,113BG; ovl 0.83, div 8350 m, compartido); San Justo (2: 113AB,113BG; ovl 0.83, div 13855 m, compartido)"
+114,6,3,4,2,2,compartido,True,1.0,45430.0,37545.0,"Barrancas de Belgrano (2: 114A,114B; ovl 1.00, div 45430 m, compartido); Puente La Noria (2: 114A,114B; ovl 1.00, div 37545 m, compartido)"
+115,4,4,4,0,1,unico,False,,,,
+117,4,2,2,2,2,compartido,True,0.96,32695.0,6935.0,"Santa Marta (2: 117,117B; ovl 0.96, div 6935 m, compartido); Estación Rivadavia (2: 117,117B; ovl 0.96, div 32695 m, compartido)"
+118,4,2,4,0,1,unico,False,,,,
+119,2,1,2,0,1,unico,False,,,,
+123,2,1,2,0,1,unico,False,,,,
+124,2,1,2,0,1,unico,False,,,,
+126,8,4,3,3,4,compartido,True,0.98,30305.0,10700.0,"Retiro (4: 126ET,126EV,126T,126V; ovl 0.98, div 30305 m, compartido); La Tablada (2: 126ET,126T; ovl 0.63, div 10700 m, compartido); Cementerio de Villegas (2: 126EV,126V; ovl 0.65, div 12695 m, compartido)"
+127,4,2,2,2,2,compartido,True,0.969,17125.0,14445.0,"Villa Hidalgo (2: 127VC,127VH; ovl 0.97, div 14445 m, compartido); San Cristóbal (2: 127VC,127VH; ovl 0.96, div 17125 m, compartido)"
+128,2,1,2,0,1,unico,False,,,,
+129,8,4,3,3,4,compartido,True,0.93,65350.0,34905.0,"Once (2: 129AO,129CO; ovl 0.58, div 34905 m, compartido); La Plata (4: 129AO,129AR,129CO,129CR; ovl 0.93, div 65350 m, compartido); Retiro (2: 129AR,129CR; ovl 0.59, div 36790 m, compartido)"
+130,5,3,2,2,3,compartido,True,0.959,16505.0,14175.0,"La Boca (2: 130M,130P; ovl 0.53, div 16505 m, compartido); Boulogne (3: 130M,130MGP,130P; ovl 0.96, div 14175 m, compartido)"
+132,6,3,3,2,3,compartido,True,0.987,17165.0,12455.0,"Cementerio de Flores (3: 132C,132F,132ME; ovl 0.99, div 17165 m, compartido); Retiro (2: 132C,132F; ovl 0.87, div 12455 m, compartido)"
+133,2,1,2,0,1,unico,False,,,,
+134,2,1,2,0,1,unico,False,,,,
+135,2,1,2,0,1,unico,False,,,,
+136,4,2,4,0,1,unico,False,,,,
+140,2,1,2,0,1,unico,False,,,,
+143,4,2,4,0,1,unico,False,,,,
+145,6,3,3,2,3,compartido,True,0.83,16995.0,8995.0,"Plaza Italia (3: 145C,145L,145P; ovl 0.83, div 16995 m, compartido); Villa Albertina (2: 145L,145P; ovl 0.83, div 8995 m, compartido)"
+146,2,1,2,0,1,unico,False,,,,
+150,4,2,2,2,2,compartido,True,0.967,10810.0,10095.0,"Lugano 1 y 2 (2: 150HA,150S; ovl 0.97, div 10095 m, compartido); Retiro (2: 150HA,150S; ovl 0.92, div 10810 m, compartido)"
+151,4,2,3,1,2,compartido,True,1.0,18250.0,18250.0,"Puente Saavedra (2: 151B21,151C; ovl 1.00, div 18250 m, compartido)"
+152,4,2,2,2,2,compartido,True,0.546,7940.0,7045.0,"Olivos (2: 152,152S; ovl 0.52, div 7045 m, compartido); La Boca (2: 152,152S; ovl 0.55, div 7940 m, compartido)"
+153,2,1,2,0,1,unico,False,,,,
+154,2,1,2,0,1,unico,False,,,,
+158,2,1,2,0,1,unico,False,,,,
+159,2,1,2,0,1,unico,False,,,,
+160,10,5,4,3,4,compartido,True,0.945,49495.0,47340.0,"Ciudad Universitaria (4: 160AA,160AG,160GA,160GG; ovl 0.92, div 47340 m, compartido); Don Orione (2: 160AA,160AG; ovl 0.94, div 49495 m, compartido); Claypole (3: 160GA,160GG,160R; ovl 0.94, div 47495 m, compartido)"
+161,4,2,2,2,2,compartido,True,0.368,9395.0,0.0,"Liniers (2: 161F,161M; ovl 0.34, div 0 m, separable); Palermo (2: 161F,161M; ovl 0.37, div 9395 m, compartido)"
+163,4,2,2,2,2,compartido,True,0.522,10320.0,9630.0,"Primera Junta (2: 163,163S; ovl 0.52, div 9630 m, compartido); San Miguel (2: 163,163S; ovl 0.50, div 10320 m, compartido)"
+164,10,5,6,3,3,compartido,True,1.0,45775.0,390.0,"Rotonda El Vapor (3: 164A,164Afs,164C; ovl 1.00, div 45775 m, compartido); Once (2: 164Afs,164S; ovl 0.25, div 390 m, separable); Pompeya (2: 164B,164C; ovl 0.50, div 14955 m, compartido)"
+166,4,2,4,0,1,unico,False,,,,
+168,4,2,3,1,2,compartido,True,0.923,14485.0,14485.0,"La Boca (2: 168,168C; ovl 0.92, div 14485 m, compartido)"
+169,6,3,4,2,2,compartido,True,0.534,6210.0,5640.0,"Congreso y Cabildo (2: 169A,169C; ovl 0.52, div 5640 m, compartido); Remedios de Escalada (2: 169A,169C; ovl 0.53, div 6210 m, compartido)"
+172,4,2,2,2,2,compartido,True,0.838,18070.0,4485.0,"Atalaya (2: 172IB,172M; ovl 0.80, div 4485 m, separable); Caballito (2: 172IB,172M; ovl 0.84, div 18070 m, compartido)"
+174,6,3,3,2,3,compartido,True,0.895,11745.0,2625.0,"Liniers (3: 174H,174RC,174S; ovl 0.89, div 11745 m, compartido); Rafael Castillo (2: 174RC,174S; ovl 0.89, div 2625 m, separable)"
+176,12,6,5,3,6,compartido,True,0.973,51980.0,16470.0,"Chacarita (6: 176E,176ET,176F,176FE,176P,176V; ovl 0.97, div 51980 m, compartido); Escobar (2: 176E,176ET; ovl 0.93, div 16470 m, compartido); Fonavi (2: 176F,176FE; ovl 0.97, div 18530 m, compartido)"
+177,2,1,2,0,1,unico,False,,,,
+178,8,4,2,2,4,compartido,True,0.922,23110.0,19595.0,"Nueva Pompeya (4: 178-B,178-CR,178-CV,178-G; ovl 0.92, div 23110 m, compartido); Zeballos (4: 178-B,178-CR,178-CV,178-G; ovl 0.90, div 19595 m, compartido)"
+179,6,3,4,1,3,compartido,True,0.71,7805.0,7805.0,"Nueva Pompeya (3: 179-1,179-2,179-3; ovl 0.71, div 7805 m, compartido)"
+180,14,7,5,3,6,compartido,True,0.994,29455.0,10725.0,"Kilómetro 29 (6: 180A,180L,180SA,180SL,180SSA,180x155n; ovl 0.99, div 29455 m, compartido); Caballito (4: 180L,180SA,180SL,180SSA; ovl 0.71, div 21670 m, compartido); Puerto Madero (2: 180A,180x155n; ovl 0.98, div 10725 m, compartido)"
+181,4,2,2,2,2,compartido,True,0.902,16550.0,8265.0,"Ramos Mejía (2: 181LM,181P; ovl 0.90, div 8265 m, compartido); Boedo (2: 181LM,181P; ovl 0.90, div 16550 m, compartido)"
+182,8,4,6,2,2,compartido,True,0.754,6620.0,0.0,"Liniers (2: 182A,182C; ovl 0.75, div 6620 m, compartido); El Palomar (2: 182C,182RPxM; ovl 0.00, div 0 m, separable)"
+184,2,1,2,0,1,unico,False,,,,
+185,6,3,4,1,2,compartido,True,0.627,12090.0,12090.0,"Kilómetro 27 (2: 185B,185V; ovl 0.63, div 12090 m, compartido)"
+188,8,4,3,2,4,compartido,True,0.883,16180.0,11010.0,"Plaza Italia (3: 188-1,188-2,188E; ovl 0.61, div 16180 m, compartido); Cruce de Lomas (4: 188-1,188-2,188-3,188E; ovl 0.88, div 11010 m, compartido)"
+193,2,1,2,0,1,unico,False,,,,
+194,6,3,3,2,3,compartido,True,0.989,39950.0,10695.0,"Once (3: 194C,194E,194S; ovl 0.99, div 39950 m, compartido); Zárate (2: 194C,194E; ovl 0.93, div 10695 m, compartido)"
+195,4,2,2,2,2,compartido,True,0.567,33445.0,140.0,"Retiro (2: 195C,195S; ovl 0.57, div 33445 m, compartido); La Plata (2: 195C,195S; ovl 0.57, div 140 m, separable)"
+197,16,8,7,4,5,compartido,True,1.0,41535.0,27965.0,"Once (3: 197A,197B,197F; ovl 0.75, div 27965 m, compartido); Rotonda de Apargatas (2: 197C,197D; ovl 0.89, div 33065 m, compartido); Retiro (5: 197C,197D,197E,197G,197H; ovl 1.00, div 41535 m, compartido); Rotonda de Alpargatas (3: 197F,197G,197H; ovl 0.90, div 38690 m, compartido)"

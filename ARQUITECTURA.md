@@ -94,7 +94,7 @@ Los números de las corridas previas a la vara no son comparables entre sí: A3 
 - Intervalos: bootstrap por cluster línea → día → parada, pareado entre variantes.
 - Línea de base: v0 (`p` = 1/n entre compatibles con sentido conocido), sin medir todavía con esta vara (§11, ítem 3).
 
-*Capa 2 — ETA.* La vara del modelo de arriba (banda de ETA real 3–7 min sobre `eval_seen` / `eval_heldout`) sin cambios. En el replay, sobre los coches que pasan: por banda de **ETA anunciado** (0–3, 3–7, 7–15 min), **% que llega antes de lo anunciado > 60 s** (titular), MAE y sesgo.
+*Capa 2 — ETA.* La vara del modelo de arriba (banda de ETA real 3–7 min sobre `eval_seen` / `eval_heldout`), sin cambios.
 
 *Capa 3 — Presentación (la app).* Con el código real de `bondi/packages/core` en un replay del laboratorio, tomando las capas 1 y 2 como entrada: para cada bondi que pasa en ≤ 10 min, distancia al tiempo anunciado más cercano (tope 10 min); para cada tiempo anunciado ≤ 15 min, distancia al paso real más cercano; bondi fantasma y no anunciado de la lista mostrada. No se usa para juzgar identificación ni ETA.
 

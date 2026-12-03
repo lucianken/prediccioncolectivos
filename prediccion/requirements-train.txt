@@ -14,4 +14,4 @@ psutil>=5.9.0
 # fijado por tag. Para cambiar una regla: se cambia en bondi/red, nuevo tag red-vX.Y.Z, y se sube el tag acá.
 # Sin el extra `referencia` a propósito: onnxruntime ya está arriba (en esta PC lo da onnxruntime-gpu 1.26.0, que
 # comparte el módulo `onnxruntime`; con el extra, pip instala además el onnxruntime de CPU encima).
-red[proyeccion] @ git+https://github.com/lucianken/bondi@red-v0.1.0#subdirectory=red/python
+red[proyeccion] @ git+https://github.com/lucianken/bondi@red-v0.2.0#subdirectory=red/python

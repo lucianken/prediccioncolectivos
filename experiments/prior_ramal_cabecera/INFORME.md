@@ -1,5 +1,7 @@
 # Prior de ramal por cabecera (2026-11-27)
 
+> Vigente: etapas 0, 1, 2, 2b, prior causal y Métricas v2 E0–E2 (miden ramal o P por coche). Superadas: 5a y 5a-bis. Vara vigente: ARQUITECTURA §5, «Vara por capas». Planes anteriores archivados en `docs_old/vara_titular_2026-12/prior_ramal/`.
+
 Pregunta: el ramal del próximo coche que sale de una cabecera, ¿es predecible con información de tiempo real a nivel línea/cabecera (no por coche)? Medición; no se entrenó ningún modelo del pipeline ni se tocó la app.
 
 ## Método
@@ -239,3 +241,385 @@ Agregado por D (acc / logloss; freq 0.472 / 0.991, techo 0.670 / 0.753):
 - El detector de salidas pierde ~8 % de los despachos ex post (85: 40 %) y no hay verdad independiente (CuandoSubo) para estas líneas.
 - La revelación usa shapes de la cabecera: asume que el coche acaba de salir de ella. Los umbrales del detector (150/250 m, 30 min) no se ajustaron por línea.
 - El contexto de los previos usa la hora de revelación con los pings de la grabación (30 s de intervalo); en producción sería la misma señal con el historial de 20 min de la app.
+
+## Etapa 2 (2026-12-01)
+
+Pregunta: ¿cuánto sube el techo (contexto con ramal ex post conocido) al darle más contexto al prior de cabecera? Script `etapa2.py` (usa `prior.py` sin cambios; salidas `etapa2_grupos.csv`, `etapa2_lineas.csv`, `etapa2_curvas.csv`, `etapa2_out.txt`; agregación en `etapa2_analisis.py`). Alcance: las 29 líneas con cabecera multi-ramal de las 48 (62 cabeceras, 226 731 despachos de test). Las 129 no se corrieron (no hace falta para el veredicto; queda pendiente). Train 2026-07-20→09-14, test 09-15→10-14; hiperparámetros por validación cruzada por bloques de días (6 bloques) como antes.
+
+Método: producto de expertos (hora×día, secuencia, cuotas) con pesos ajustados fuera de bolsa, igual que `cq`. El experto de secuencia nuevo es una regresión softmax con one-hot de los L lags previos + interacción lag1×lag2 (L2 por CV), para poder llegar a 12 lags. Un despacho previo solo cuenta si salió a ≤ W del actual. Cuotas = conteos de ramales en la ventana W (todos los despachos de W; la base son los últimos 6 en 90 min). La referencia con n-gramas del `cq` original sale 0,701 / 0,678.
+
+Agregado (acc / logloss; freq = 0,579 / 0,847):
+
+| L (W = 90 min) | 1 | 2 | 3 | 4 | 6 | 8 | 12 |
+|---|---|---|---|---|---|---|---|
+| modelo completo | 0,676 / 0,711 | 0,693 / 0,690 | 0,698 / 0,682 | 0,700 / 0,680 | 0,703 / 0,676 | 0,703 / 0,676 | 0,704 / 0,675 |
+| solo secuencia | 0,651 / 0,767 | 0,668 / 0,743 | 0,677 / 0,731 | 0,681 / 0,725 | 0,687 / 0,715 | 0,689 / 0,711 | 0,690 / 0,707 |
+
+| Ventana W | 30 min | 90 min | 3 h | 6 h | 24 h |
+|---|---|---|---|---|---|
+| secuencia L=3 (cuotas base) | 0,698 / 0,682 | 0,698 / 0,682 | 0,697 / 0,683 | 0,697 / 0,684 | 0,697 / 0,684 |
+| secuencia L=12 (cuotas base) | 0,702 / 0,676 | 0,704 / 0,675 | 0,704 / 0,675 | 0,702 / 0,676 | 0,702 / 0,676 |
+| cuotas en W (secuencia L=3, 90 min) | 0,698 / 0,683 | 0,697 / 0,685 | 0,696 / 0,687 | 0,696 / 0,688 | 0,696 / 0,688 |
+| ambos en W, L=3 | 0,699 / 0,682 | 0,697 / 0,685 | 0,695 / 0,687 | 0,694 / 0,689 | 0,694 / 0,689 |
+| ambos en W, L=12 | 0,702 / 0,676 | 0,704 / 0,676 | 0,703 / 0,676 | 0,701 / 0,679 | 0,700 / 0,680 |
+
+Hora × día (L=3, 90 min): estática 0,698 / 0,682; por día de la semana 0,697 / 0,686; con los 1 / 2 / 4 días previos del mismo tipo sobre la estática 0,699 / 0,681, 0,699 / 0,681 y 0,700 / 0,680. Con contexto largo (L=12, 24 h): estática 0,700 / 0,680; r4 0,702 / 0,677.
+
+Contexto mínimo para el 95 % de la ganancia máxima de logloss sobre freq (máx. 0,171 en el eje L): L = 3 en el agregado del modelo completo (L = 8 si se mide solo el experto de secuencia). Por línea (28 con ganancia): L = 2 en 9, L = 3 en 4, L = 4 en 6, L = 6 en 6, L = 8 en 1, L = 12 en 1, L = 1 en 1. En ventana el mínimo es 30 min en el agregado y en 19 a 28 de 29 líneas según el eje (las diferencias entre 30 min y 3 h son < 0,001). Detalle por línea y eje en `etapa2_lineas.csv`.
+
+Por línea, 24 h (L=12, cuotas 24 h) contra la base de 90 min (L=3, últimos 6): el logloss mejora ≥ 0,005 en 10 de 29 líneas (hasta 0,031 en la 4, 0,016 en la 98, 0,013 en la 64) y empeora ≥ 0,005 en 2 (21 y 34); agregado 0,680 contra 0,682. Casi toda esa mejora viene de pasar de L = 3 a L = 12, no de la ventana: con L=12, 90 min da 0,6754 y 24 h 0,6762.
+
+Veredicto: ventana larga no; alcanza 90 min (incluso 30 min). Las cuotas en 6 h o 24 h empeoran el logloss (0,682 → 0,688) porque diluyen la señal reciente. El techo extra por más contexto es chico: de L = 3 a L = 12 el modelo completo suma +0,006 de acc y −0,007 de logloss (sobre una ganancia total de 0,12 y 0,17 contra freq); casi todo el valor está en los primeros 2–4 despachos. Para el prior causal (etapa 3) conviene L = 3–4 y 90 min; más lags solo ayudan en pocas líneas y, en causal, exigen que cada previo ya esté revelado, que es lo escaso. Salvedad: el experto de secuencia por regresión no es idéntico a los n-gramas del original.
+
+## Etapa 2b (2026-12-01): granularidad temporal del prior (etiquetas ex post)
+
+Script `etapa2b.py` (+ `etapa2b_analisis.py`); salidas `etapa2b_grupos.csv`, `etapa2b_lineas.csv`, `etapa2b_celdas.csv`, `etapa2b_deriva.csv`, `etapa2b_out.txt`. Mismas 62 cabeceras de 29 líneas y mismo corte. Expertos nuevos: mezcla de ramales de los últimos 7 / 14 / 28 / 56 días o con decaimiento exponencial (vida media 7 / 14 / 28 días) sin hora; hora × día de la semana (tabla de train); hora × mismo día de las k = 1 / 2 / 4 semanas previas sobre la hora × tipo (retroceso). Todos causales (solo días < d). Se sumaron al `cq` por producto de expertos. Origen móvil: freq, hora × día y cq reajustados cada día de test con todo lo sabido hasta d − 1 (hiperparámetros y pesos del corte fijo).
+
+Agregado (n = 226 731):
+
+| Modelo | acc | logloss | mejora sobre freq | sobre cq |
+|---|---|---|---|---|
+| freq (tabla fija de train) | 0,579 | 0,8466 | 0 | |
+| freq con origen móvil | 0,580 | 0,8464 | +0,0002 | |
+| mejor mezcla temporal (W56) | 0,580 | 0,8462 | +0,0004 | |
+| hora × tipo (a) | 0,598 | 0,7936 | +0,053 | |
+| a con origen móvil | 0,599 | 0,7919 | +0,055 | |
+| hora × día de la semana | 0,598 | 0,7943 | +0,052 | |
+| hora × mismo día, 2 semanas previas | 0,599 | 0,7932 | +0,053 | |
+| cq | 0,703 | 0,6775 | +0,169 | 0 |
+| cq con origen móvil | 0,705 | 0,6728 | +0,174 | +0,0048 |
+| cq + mezcla (W56, E14 o E28) | 0,703 | 0,6758 | +0,171 | +0,0017 |
+| cq + día de la semana | 0,703 | 0,6776 | +0,169 | −0,0001 |
+| cq + mismo día de semanas previas | 0,703 | 0,6771 | +0,169 | +0,0004 |
+
+1. Día específico: el día de la semana no le gana al tipo de día (hábil / sábado / domingo): −0,0007 contra hora × tipo y −0,0001 sobre cq. «Mismo día de las semanas previas» da +0,0002 a +0,0004 sobre `a` y +0,0004 sobre cq. Observaciones por celda en train (mediana entre cabeceras, 46 días ≈ 6,5 semanas): 36 despachos por celda (día de la semana, hora) contra 28 por (tipo, hora), cuartiles 27–51 y 22–41; el 11 % de las celdas por día de la semana tiene < 10 despachos (10 % las de tipo). Por línea el día de la semana rinde algo solo en la 7 (+0,0115 contra `a`), 46 (+0,003) y 197 (+0,003).
+2. Frecuencia de la mezcla por ventana: ninguna ventana (7–56 días, exponencial) le gana a la tabla fija en el agregado (±0,0007 de logloss); 1 línea de 29 con ≥ 0,01 (la 88, +0,03) y ninguna con ≥ 0,03 fuera de ella. La mezcla por cabecera es estable; la excepción es 88 Once (TV train–test 0,132; 88LxA 58 % en train y 71 % en test; salto el 21-09). Sumada a cq da +0,0017 agregado; la mejor adición por línea sube ≥ 0,01 en 3 de 29 (4: +0,016, 169: +0,012, 7: +0,014).
+3. Origen móvil: lo único que rinde en 2b: +0,0048 de logloss y +0,0025 de acc sobre cq, mejora ≥ 0,005 en 10 de 29 líneas y no empeora ninguna en ≥ 0,005. Es la actualización continua de las tablas (hora × día y n-gramas) lo que ayuda, no una mezcla reciente. En la 88 la mejora es 0,111 (0,7285 → 0,6176): el corte fijo derivó. La 151 (el caso citado de deriva, A 20 % en train y 12–13 % en test) no está en estas 48 líneas y no se midió aquí.
+4. Feriados: el único feriado de test es el 12-10 (4 225 despachos, 1,9 %). Un tipo de día propio, con la tabla de un solo feriado de train (17-08) y retroceso al domingo, mejora hora × día ese día de 0,6594 a 0,6540 (acc 0,643 → 0,648) y no mueve el agregado (+0,0000). Con 2 feriados en 3 meses no hay datos para un tipo propio; tratarlo como domingo alcanza. Saltos de mezcla (cambio de medias diarias con ≥ 7 días a cada lado): ≥ 0,10 en 6 de 62 cabeceras, ≥ 0,20 en 1; TV train→test ≥ 0,05 solo en 88 Once. Detalle en `etapa2b_deriva.csv`.
+
+Tabla por línea de qué granularidad rinde más: `etapa2b_lineas.csv` (mejor mezcla: W56 en 9 líneas, W14 en 6, W7 en 6; mejor día previo: 4 semanas en 11, 2 en 10; casi todas con ganancia < 0,01). Veredicto: la granularidad temporal fina no rinde; mezcla por ventana, día de la semana y feriado propio se descartan. Lo único consistente es el origen móvil (+0,005 de logloss sobre cq), que en producción equivale a recalcular las tablas cada día o semana. Pendiente: las 129 líneas y las 8 originales (151, 168).
+
+---
+
+## Etapa 1 (2026-12-01)
+
+Prior causal extendido a las 78 líneas con cabecera multi-ramal de la etapa 0 (`etapa0_lineas.csv`; 129 líneas del export `path_v4_l1_s1`: 51 `unico`, 4 `separable`, 74 `compartido`). Medición; no se entrenó nada del pipeline ni se tocó la app.
+
+### Qué se corrió
+- Código: `causal/eventos.py`, `modelo.py`, `evalua.py` ahora reciben `--lines` (lista o `etapa0`) y `--out`; sin argumentos hacen lo de antes (14 líneas, mismas carpetas). `modelo.py` suma `--workers` (por cabecera) y `--no-cadena`. Nuevo `causal/resumen_etapa1.py`. Reglas de red: `geo_assign`/`label_map` importadas de `red` 0.2.0, sin copias.
+- Mismos días y parámetros que la sección anterior: train 2026-07-20 → 09-14, test 09-15 → 10-14, D = 0, 120, 300, 600, 1200, 2400 s, modo `token` (`cadena` no se corrió: lenta y no ganaba). Salidas: `data/ml/replay/prior/etapa1/` (eventos, `P_eventos.parquet`, `res_*.pkl`), `causal/evalua_out_etapa1.txt`, `causal/evalua_lineas_etapa1.csv`, `causal/etapa1_resumen.csv` / `.txt`.
+- Datos: solo hay grabación para 71 de los días del período (los mismos de la corrida de 14 líneas; faltan 07-25 a 07-27 y otros). Las 78 líneas tienen datos. 162 cabeceras evaluadas (se omiten dos cabeceras de la 164, Once y Rotonda El Vapor, por < 150 salidas de train o < 100 de test); 576778 salidas de test con etiqueta ex post. Las 14 líneas de la sección anterior dan las mismas cifras.
+- Nivel de la etapa 0: divergencia = distancia a lo largo del shape hasta el primer tramo de ≥ 100 m a > 45 m del otro ramal; `separable` = el peor par diverge a ≤ 5 km, `compartido` = más. Solo 106, 62, 64 y 107 son `separable`; el resto diverge a 6–108 km (mediana 18 km).
+
+### Resultado agregado (78 líneas, ponderado por salidas de test; acc / logloss)
+
+| D (s) | freq | techo | causal token | % del techo recuperado (logloss / acc) | revelación del propio coche a det + D | líneas con causal ≥ 0,05 mejor que freq (logloss) | ≥ 0,10 |
+|---|---|---|---|---|---|---|---|
+| 0 | 0.596 / 0.794 | 0.717 / 0.630 | 0.635 / 0.723 | 43 % / 33 % | 5 % | **44 de 78** | 20 |
+| 120 | 0.596 / 0.794 | 0.717 / 0.630 | 0.639 / 0.719 | 46 % / 36 % | 8 % | **44 de 78** | 22 |
+| 300 | 0.596 / 0.794 | 0.717 / 0.630 | 0.645 / 0.713 | 49 % / 40 % | 13 % | **48 de 78** | 23 |
+| 600 | 0.596 / 0.794 | 0.717 / 0.630 | 0.651 / 0.705 | 54 % / 45 % | 17 % | **48 de 78** | 27 |
+| 1200 | 0.596 / 0.794 | 0.717 / 0.630 | 0.659 / 0.695 | 60 % / 52 % | 26 % | **52 de 78** | 33 |
+| 2400 | 0.596 / 0.794 | 0.717 / 0.630 | 0.676 / 0.678 | 71 % / 66 % | 41 % | **59 de 78** | 40 |
+
+El techo (ex post) le gana a freq por ≥ 0,05 de logloss en 65 de las 78 líneas: en las otras 13 no hay problema que resolver (un ramal domina la cabecera; 68, 88, 151 y 163 son degeneradas: el ex post ve un solo ramal o el techo pierde contra freq). De esas 65, el causal le gana por ≥ 0,05 en 48 a D = 300 s (mediana de recuperación del techo 0,58).
+Por nivel (D = 300): `separable` 2 de 4 (106 y 107; 62 y 64 casi no tienen problema: freq ya 0,80 y 0,86); `compartido` 46 de 74. Por cantidad de ramales de la cabecera mayor: 2 ramales 20 de 45, 3 ramales 8 de 13, 4 o más 20 de 20 (donde hay más para ganar).
+Con D = 2400 s el causal le gana a freq en 59 líneas: las 11 que se suman respecto de D = 300 (50, 51, 78, 85, 100, 101, 113, 150, 164, 179, 185) son de ramal que se revela tarde (troncal compartida larga); para ellas el prior causal solo sirve para coches ya avanzados, no recién salidos.
+La revelación del propio coche es lenta: solo 12 % de las salidas tiene el ramal revelado a 5 min y 41 % a 40 min (D = 2400 s); 70 % se revela alguna vez en la ventana de 100 min. Con revelación ≥ 50 % a 5 min: 24, 105, 95, 106, 62, 161, 64 y la 88 (degenerada). 8 líneas no revelan casi nunca (< 30 %: 31, 33, 47, 15, 59, 160, 114, 68).
+
+### Tabla por línea (D = 300 s; acc / logloss; n = salidas de test; rec = fracción de la ganancia de logloss del techo recuperada; rev = % de coches con ramal propio revelado a 5 min / alguna vez)
+
+| Línea | nivel | ramales | n | freq | techo | causal | rec logloss | Δll causal vs freq | rev 5 min / alguna vez |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | compartido | 2 | 3152 | 0.572 / 0.683 | 0.812 / 0.452 | 0.554 / 0.666 | 0.07 | +0.017 | 0 % / 95 % |
+| 7 | compartido | 2 | 2276 | 0.654 / 0.645 | 0.688 / 0.591 | 0.656 / 0.612 | 0.60 | +0.033 | 0 % / 97 % |
+| 8 | compartido | 2 | 4150 | 0.664 / 0.635 | 0.711 / 0.552 | 0.678 / 0.582 | 0.63 | +0.052 | 0 % / 92 % |
+| 9 | compartido | 3 | 8550 | 0.529 / 0.813 | 0.769 / 0.540 | 0.647 / 0.673 | 0.51 | +0.139 | 10 % / 57 % |
+| 12 | compartido | 2 | 16193 | 0.894 / 0.338 | 0.894 / 0.270 | 0.894 / 0.278 | 0.87 | +0.060 | 37 % / 57 % |
+| 15 | compartido | 4 | 4834 | 0.835 / 0.570 | 0.838 / 0.488 | 0.838 / 0.509 | 0.75 | +0.061 | 0 % / 10 % |
+| 20 | compartido | 2 | 4751 | 0.594 / 0.673 | 0.781 / 0.488 | 0.712 / 0.542 | 0.71 | +0.130 | 47 % / 93 % |
+| 21 | compartido | 4 | 18434 | 0.394 / 1.199 | 0.502 / 1.059 | 0.420 / 1.113 | 0.61 | +0.085 | 4 % / 81 % |
+| 24 | compartido | 2 | 9541 | 0.527 / 0.692 | 0.813 / 0.444 | 0.696 / 0.537 | 0.62 | +0.155 | 50 % / 81 % |
+| 28 | compartido | 5 | 15710 | 0.432 / 1.203 | 0.504 / 1.037 | 0.477 / 1.063 | 0.84 | +0.140 | 24 % / 80 % |
+| 29 | compartido | 2 | 9135 | 0.798 / 0.486 | 0.813 / 0.385 | 0.799 / 0.448 | 0.37 | +0.038 | 0 % / 93 % |
+| 31 | compartido | 4 | 12895 | 0.471 / 1.286 | 0.537 / 1.077 | 0.479 / 1.135 | 0.72 | +0.151 | 0 % / 0 % |
+| 33 | compartido | 4 | 6828 | 0.360 / 1.301 | 0.662 / 0.885 | 0.388 / 1.249 | 0.12 | +0.051 | 0 % / 0 % |
+| 34 | compartido | 2 | 9113 | 0.807 / 0.490 | 0.818 / 0.460 | 0.811 / 0.475 | 0.50 | +0.015 | 0 % / 37 % |
+| 37 | compartido | 3 | 9077 | 0.755 / 0.640 | 0.778 / 0.485 | 0.768 / 0.606 | 0.22 | +0.034 | 20 % / 76 % |
+| 39 | compartido | 3 | 14425 | 0.370 / 1.093 | 0.702 / 0.716 | 0.540 / 0.905 | 0.50 | +0.188 | 11 % / 83 % |
+| 42 | compartido | 3 | 5337 | 0.493 / 0.940 | 0.589 / 0.831 | 0.561 / 0.837 | 0.94 | +0.103 | 19 % / 54 % |
+| 45 | compartido | 2 | 5113 | 0.624 / 0.663 | 0.730 / 0.492 | 0.647 / 0.531 | 0.77 | +0.132 | 0 % / 99 % |
+| 46 | compartido | 2 | 4132 | 0.532 / 0.691 | 0.713 / 0.562 | 0.584 / 0.665 | 0.20 | +0.026 | 0 % / 97 % |
+| 47 | compartido | 4 | 5503 | 0.548 / 1.073 | 0.689 / 0.771 | 0.570 / 1.013 | 0.20 | +0.060 | 0 % / 0 % |
+| 50 | compartido | 2 | 8843 | 0.714 / 0.599 | 0.744 / 0.506 | 0.711 / 0.572 | 0.29 | +0.027 | 0 % / 98 % |
+| 51 | compartido | 2 | 1059 | 0.512 / 0.693 | 0.810 / 0.417 | 0.573 / 0.657 | 0.13 | +0.037 | 0 % / 95 % |
+| 55 | compartido | 2 | 5375 | 0.575 / 0.676 | 0.654 / 0.601 | 0.655 / 0.603 | 0.97 | +0.073 | 2 % / 80 % |
+| 57 | compartido | 6 | 2833 | 0.472 / 1.075 | 0.581 / 0.960 | 0.552 / 0.974 | 0.88 | +0.101 | 0 % / 92 % |
+| 59 | compartido | 5 | 13420 | 0.471 / 1.003 | 0.741 / 0.671 | 0.471 / 0.903 | 0.30 | +0.100 | 0 % / 10 % |
+| 60 | compartido | 5 | 28151 | 0.479 / 1.217 | 0.512 / 1.101 | 0.488 / 1.160 | 0.49 | +0.056 | 4 % / 43 % |
+| 62 | separable | 2 | 2703 | 0.798 / 0.505 | 0.793 / 0.452 | 0.790 / 0.435 | 1.30 | +0.070 | 91 % / 99 % |
+| 63 | compartido | 2 | 7541 | 0.525 / 0.692 | 0.787 / 0.458 | 0.701 / 0.502 | 0.81 | +0.190 | 1 % / 82 % |
+| 64 | separable | 2 | 5180 | 0.855 / 0.414 | 0.854 / 0.387 | 0.853 / 0.378 | 1.33 | +0.037 | 54 % / 98 % |
+| 68 | compartido | 2 | 20019 | 1.000 / 0.000 | 1.000 / 0.000 | 1.000 / 0.000 | — | +0.000 | 0 % / 0 % |
+| 71 | compartido | 3 | 10590 | 0.489 / 1.031 | 0.695 / 0.730 | 0.534 / 0.972 | 0.20 | +0.060 | 1 % / 65 % |
+| 78 | compartido | 2 | 4618 | 0.528 / 0.692 | 0.783 / 0.514 | 0.535 / 0.681 | 0.06 | +0.010 | 0 % / 94 % |
+| 80 | compartido | 2 | 8783 | 0.510 / 0.693 | 0.737 / 0.531 | 0.621 / 0.619 | 0.45 | +0.074 | 0 % / 84 % |
+| 85 | compartido | 3 | 5031 | 0.542 / 0.998 | 0.682 / 0.725 | 0.555 / 0.959 | 0.14 | +0.039 | 0 % / 60 % |
+| 86 | compartido | 6 | 3944 | 0.414 / 1.295 | 0.542 / 1.037 | 0.513 / 1.075 | 0.85 | +0.220 | 0 % / 69 % |
+| 88 | compartido | 2 | 1585 | 0.709 / 0.641 | 0.597 / 0.707 | 0.591 / 0.702 | — | -0.061 | 100 % / 100 % |
+| 91 | compartido | 2 | 3771 | 0.883 / 0.332 | 0.925 / 0.144 | 0.922 / 0.154 | 0.95 | +0.178 | 0 % / 80 % |
+| 93 | compartido | 2 | 2801 | 0.630 / 0.638 | 0.741 / 0.513 | 0.744 / 0.515 | 0.98 | +0.123 | 44 % / 59 % |
+| 95 | compartido | 2 | 8411 | 0.574 / 0.680 | 0.814 / 0.450 | 0.692 / 0.571 | 0.47 | +0.108 | 56 % / 98 % |
+| 96 | compartido | 8 | 7569 | 0.605 / 0.933 | 0.708 / 0.731 | 0.637 / 0.809 | 0.61 | +0.124 | 7 % / 82 % |
+| 98 | compartido | 7 | 18144 | 0.431 / 1.263 | 0.578 / 1.042 | 0.487 / 1.183 | 0.36 | +0.080 | 0 % / 96 % |
+| 100 | compartido | 2 | 7260 | 0.671 / 0.633 | 0.747 / 0.509 | 0.700 / 0.597 | 0.29 | +0.036 | 0 % / 73 % |
+| 101 | compartido | 2 | 5021 | 0.642 / 0.652 | 0.726 / 0.522 | 0.663 / 0.629 | 0.18 | +0.023 | 0 % / 98 % |
+| 105 | compartido | 2 | 8870 | 0.510 / 0.693 | 0.836 / 0.448 | 0.698 / 0.552 | 0.58 | +0.141 | 51 % / 97 % |
+| 106 | separable | 2 | 10040 | 0.609 / 0.669 | 0.700 / 0.578 | 0.711 / 0.573 | 1.06 | +0.096 | 99 % / 100 % |
+| 107 | separable | 2 | 3168 | 0.693 / 0.618 | 0.692 / 0.595 | 0.684 / 0.577 | 1.74 | +0.041 | 48 % / 85 % |
+| 110 | compartido | 2 | 8576 | 0.508 / 0.693 | 0.841 / 0.404 | 0.650 / 0.602 | 0.32 | +0.091 | 46 % / 99 % |
+| 113 | compartido | 2 | 7050 | 0.630 / 0.659 | 0.813 / 0.466 | 0.666 / 0.621 | 0.19 | +0.037 | 0 % / 94 % |
+| 114 | compartido | 2 | 4296 | 0.939 / 0.226 | 0.939 / 0.197 | 0.939 / 0.198 | 0.96 | +0.028 | 0 % / 6 % |
+| 117 | compartido | 2 | 5759 | 0.740 / 0.563 | 0.750 / 0.520 | 0.745 / 0.525 | 0.89 | +0.038 | 0 % / 70 % |
+| 126 | compartido | 4 | 9620 | 0.753 / 0.539 | 0.804 / 0.438 | 0.758 / 0.465 | 0.73 | +0.074 | 0 % / 57 % |
+| 127 | compartido | 2 | 5070 | 0.645 / 0.652 | 0.741 / 0.529 | 0.687 / 0.600 | 0.42 | +0.053 | 0 % / 90 % |
+| 129 | compartido | 4 | 5742 | 0.596 / 0.865 | 0.689 / 0.665 | 0.639 / 0.735 | 0.65 | +0.130 | 0 % / 49 % |
+| 130 | compartido | 3 | 7702 | 0.623 / 0.804 | 0.667 / 0.635 | 0.642 / 0.696 | 0.64 | +0.108 | 16 % / 97 % |
+| 132 | compartido | 3 | 16789 | 0.550 / 0.775 | 0.701 / 0.629 | 0.635 / 0.680 | 0.65 | +0.096 | 27 % / 73 % |
+| 145 | compartido | 3 | 3242 | 0.535 / 0.930 | 0.621 / 0.786 | 0.595 / 0.817 | 0.79 | +0.114 | 0 % / 88 % |
+| 150 | compartido | 2 | 5844 | 0.676 / 0.631 | 0.692 / 0.586 | 0.687 / 0.617 | 0.30 | +0.014 | 0 % / 90 % |
+| 151 | compartido | 2 | 5313 | 0.873 / 0.398 | 0.873 / 0.395 | 0.873 / 0.400 | -0.72 | -0.002 | 0 % / 84 % |
+| 152 | compartido | 2 | 17856 | 0.976 / 0.109 | 0.976 / 0.066 | 0.976 / 0.068 | 0.96 | +0.042 | 0 % / 99 % |
+| 160 | compartido | 4 | 4025 | 0.701 / 0.818 | 0.702 / 0.748 | 0.709 / 0.765 | 0.76 | +0.053 | 0 % / 5 % |
+| 161 | compartido | 2 | 3713 | 0.675 / 0.573 | 0.767 / 0.467 | 0.710 / 0.507 | 0.63 | +0.067 | 50 % / 99 % |
+| 163 | compartido | 2 | 701 | 0.989 / 0.068 | 0.989 / 0.236 | 0.989 / 0.236 | — | -0.169 | 0 % / 96 % |
+| 164 | compartido | 3 | 1122 | 0.488 / 0.693 | 0.681 / 0.590 | 0.529 / 0.696 | -0.03 | -0.003 | 0 % / 76 % |
+| 168 | compartido | 2 | 3760 | 0.545 / 0.689 | 0.668 / 0.608 | 0.608 / 0.639 | 0.62 | +0.050 | 0 % / 96 % |
+| 169 | compartido | 2 | 6973 | 0.510 / 0.694 | 0.709 / 0.568 | 0.622 / 0.637 | 0.45 | +0.057 | 0 % / 85 % |
+| 172 | compartido | 2 | 7218 | 0.507 / 0.693 | 0.770 / 0.513 | 0.640 / 0.600 | 0.52 | +0.093 | 0 % / 88 % |
+| 174 | compartido | 3 | 7357 | 0.531 / 0.869 | 0.670 / 0.695 | 0.613 / 0.785 | 0.48 | +0.084 | 8 % / 92 % |
+| 176 | compartido | 6 | 6051 | 0.512 / 0.960 | 0.583 / 0.877 | 0.552 / 0.906 | 0.65 | +0.054 | 0 % / 66 % |
+| 178 | compartido | 4 | 8438 | 0.364 / 1.320 | 0.686 / 0.768 | 0.455 / 1.139 | 0.33 | +0.181 | 1 % / 67 % |
+| 179 | compartido | 3 | 3681 | 0.434 / 1.040 | 0.628 / 0.806 | 0.462 / 1.013 | 0.12 | +0.027 | 0 % / 99 % |
+| 180 | compartido | 6 | 11482 | 0.325 / 1.447 | 0.475 / 1.169 | 0.387 / 1.285 | 0.58 | +0.161 | 0 % / 37 % |
+| 181 | compartido | 2 | 6299 | 0.507 / 0.693 | 0.856 / 0.402 | 0.628 / 0.635 | 0.20 | +0.058 | 0 % / 97 % |
+| 182 | compartido | 2 | 2977 | 0.874 / 0.364 | 0.877 / 0.329 | 0.876 / 0.328 | 1.01 | +0.036 | 17 % / 72 % |
+| 185 | compartido | 2 | 1723 | 0.636 / 0.656 | 0.757 / 0.477 | 0.667 / 0.626 | 0.17 | +0.030 | 0 % / 98 % |
+| 188 | compartido | 4 | 8421 | 0.423 / 1.226 | 0.554 / 0.992 | 0.518 / 1.068 | 0.68 | +0.158 | 29 % / 87 % |
+| 194 | compartido | 3 | 3552 | 0.621 / 0.811 | 0.667 / 0.726 | 0.624 / 0.781 | 0.36 | +0.030 | 0 % / 94 % |
+| 195 | compartido | 2 | 7364 | 0.607 / 0.672 | 0.624 / 0.640 | 0.613 / 0.636 | 1.12 | +0.036 | 45 % / 99 % |
+| 197 | compartido | 5 | 5183 | 0.538 / 1.008 | 0.626 / 0.847 | 0.554 / 0.893 | 0.71 | +0.114 | 6 % / 78 % |
+
+Tablas completas por D, ambiguo (propio coche aún sin revelar), calibración y revelación: `causal/evalua_out_etapa1.txt`; por línea y D: `causal/etapa1_resumen.csv`.
+
+### Salvedades
+- Las líneas 68, 88, 151, 163 y 12/152/114/34/182 (un ramal domina la cabecera) no aportan señal: freq ya es casi el techo.
+- 8 líneas casi no revelan ramal (31, 33, 47, 15, 59, 160, 114, 68): su prior causal es hora × día y secuencia de fichas desconocidas. Ahí el techo es inalcanzable con pings.
+- Sin verdad independiente (CuandoSubo) para estas líneas; la etiqueta ex post tiene error en cabeceras con shapes casi iguales. El detector de salidas y los umbrales (150/250 m, 30 min) no se ajustaron por línea; en la etapa 0 el nivel se calcula con la geometría del export, no con lo que se ve en pings.
+- Solo modo `token`; falta `cadena` en las líneas nuevas (en las 14 anteriores era peor o igual).
+
+### Veredicto
+**Sigue:** a D = 300 s el prior causal le gana a freq por ≥ 0,05 de logloss en 48 de las 78 líneas con cabecera multi-ramal (59 a D = 2400 s), recuperando ~49 % de la ganancia de logloss del techo (acc 0.596 → 0.645, techo 0.717); el cuello es la revelación tardía del propio coche (12 % a 5 min), no el prior.
+
+---
+
+## Etapa 5a (2026-12-01)
+
+> **Superada (2026-12-03).** Se midió con la vara de producto del titular (ARQUITECTURA §5, «Vara de producto del titular»): reglas i / ii / iii, `ctrl_min`, criterios C1–C5 y umbrales convierten P en grupos y orden de la lista; sus cifras describen la lista, no la identificación. No se usa para decidir.
+
+Pregunta: ¿el prior causal de cabecera baja el error real del replay (vara de producto) contra la regla v0 (`p` = 1/n) cuando entra por el enchufe de `red`? Medición; no se entrenó nada, no se tocó `prior.py` ni los scripts de esta carpeta ni `requirements`.
+
+### Qué se hizo
+- `experiments/servicio_recorrido/prior.py`: `PriorCabecera` (enchufe `IdentificadorRamal`; reusa `PriorCtx` de `prediccion/replay/prior_ramal.py`, P causal por salida de `data/ml/replay/prior/etapa1/` (78 líneas), modo `token`, D por la grilla del modelo, contexto L = 3 y cuotas de 6 en 90 min ya incorporados en las tablas). Tests de comportamiento (`test_prior.py`, 5 pasan): pesos solo de los candidatos del coche, suman > 0, coche sin salida vigente (o con salida vieja/futura, o sin candidatos de esa cabecera) queda fuera y `repartir` le deja 1/n.
+- `python -m red.grabacion` (red 0.2.0, paquete `path_v4_l1_s1_r20261126`, `LABEL_LINE_MAP.json`, `--cada 600` = los instantes del replay, `--procesos 2`) con `PriorCabecera` y con `ReglaV0`, 2026-09-15 en las 78 líneas con cabecera multi-ramal de la etapa 0 y 09-16, 09-19 (sábado), 10-04 (domingo) en las 14 líneas del replay de v4. Salidas: `data/ml/replay/recorrido/{día}_{prior,v0}[_b].parquet`.
+- Replay: `experiments/servicio_recorrido/replay_recorrido.py` corre `core.evaluate_line` (la `base` de la app de hoy) y, sobre las mismas predicciones, las reglas i/ii/iii de `prior_ramal.list_for` (la variante `prior` que ya existía; no se cambió). Solo cambia de dónde sale P(pasa por la parada): suma de las `p` de los candidatos de `red` del coche (lote en t) que sirven la parada, para los coches de «puede venir». Variantes: `prior_token_{i,ii,iii}`, control `v0_token_{i,ii,iii}` (mismas reglas con 1/n) y `ctrl_min` (regla iii sin P). Vara corregida, 40 paradas por línea, instantes cada 10 min de 6 a 23 h, shapes y paradas de `proyectoconsola/data/line_shapes` actuales. Crudos: `data/ml/replay/recorrido/run/` (120 línea-días). Tablas: `analisis_5a.py` → `docs_old/vara_titular_2026-12/servicio_recorrido/5a_out_78_dia1.md`, `5a_out_14x4.md`, `5a_por_linea_*.csv` (por línea: n, tasas, diferencia pareada con IC95).
+- Intervalos: bootstrap por cluster (línea, día, parada), 1000 remuestreos. «Bondi fantasma» = coche listado con ETA ≤ 40 min que no pasa; «no anunciado» = coche con ping vigente que pasa en ≤ 10 min y no está entre los 5 mostrados; MAE del próximo coche en la banda 3–7 min (hora común).
+- Control de línea sin cambio: en 26, 92 y 108 (ramal único) la `p` del prior es idéntica a v0 (diferencia máxima 0,000 en 09-15). Las otras 48 líneas de ramal único no se corrieron. 78/129 líneas medidas con 1 día; 14 con 4 días. Los 6 shapes de la 132/47 que ya no existen en el paquete se omiten. Los compatibles de `base` que no están entre los candidatos de `red`: 0,04 %.
+
+### Resultado agregado (diferencia prior − v0 con la misma regla; [IC95])
+
+| Alcance | Regla | dMAE 3–7 (s) | d fantasma (pp) | d no anunciado (pp) |
+|---|---|---|---|---|
+| 78 líneas × 1 día (09-15) | i (baja al final si P < 0,2) | +3,2 [+1,4, +5,4] | −0,77 [−0,90, −0,63] | +0,05 [−0,00, +0,09] |
+| | ii (i y P ≥ 0,8 pasa a «viene») | **−9,9 [−17,0, −3,6]** | **−1,15 [−1,32, −0,97]** | **−0,64 [−0,95, −0,32]** |
+| | iii (primer arribo con P ≥ 0,5) | +13,0 [+8,6, +17,6] | 0 | 0 |
+| 14 líneas × 4 días | i | −0,2 [−1,0, +0,8] | −0,35 [−0,45, −0,25] | +0,04 [+0,01, +0,08] |
+| | ii | **−11,4 [−17,3, −5,5]** | **−0,50 [−0,63, −0,38]** | **−0,49 [−0,80, −0,21]** |
+| | iii | +1,0 [−5,1, +6,8] | 0 | 0 |
+
+Tasas absolutas, 78 líneas × 09-15 (n = 79 962 instantes en la banda; 1 203 383 coches listados evaluados; 465 527 coches que pasan en ≤ 10 min con ping vigente): `base` MAE 145,7 s, fantasma 26,41 %, no anunciado 12,16 %, sin aviso firme 15,2 %; `v0_ii` 143,3 / 26,15 / 12,12; **`prior_ii` 133,2 / 25,00 / 11,48 / sin aviso firme 12,1 %**; `v0_iii` 96,4; `prior_iii` 109,7; `ctrl_min` (iii sin P) 83,7. En 14 × 4: `base` 143,5 / 27,23 / 10,18; `prior_ii` 129,4 / 26,64 / 9,63; `v0_iii` 103,7; `prior_iii` 104,6; `ctrl_min` 82,7.
+En casos (regla ii, 78 líneas, 09-15): fantasmas 313 865 → 297 413 (−16 452, −5,2 %); no anunciados 56 423 → 53 463 (−2 960, −5,2 %).
+
+- La regla iii (la que más baja el MAE contra `base`, −35 s) no es mérito del prior: el control `ctrl_min` (anunciar el menor ETA entre «viene» y «puede venir», sin P) baja más (83,7 s) y el prior con la regla iii es igual o peor que 1/n. Contra v0 solo la regla ii mejora las tres métricas.
+- Efecto absoluto chico: −1,2 pp de fantasma (−4,5 % relativo), −0,6 pp de no anunciado (−5 %), −10 s de MAE (−7 %), más «sin aviso firme» 15,2 → 12,1 %. Estable por día en 14 × 4 (fantasma baja en los 4 días; MAE de −6 a −18 s; domingo el mayor).
+
+### Distribución por línea (regla ii, prior − v0; «significativo» = IC95 no incluye 0)
+
+| | mejora | sin cambio | empeora |
+|---|---|---|---|
+| 78 líneas × 1 día: bondi fantasma | 46 | 30 | 2 |
+| no anunciado | 11 | 51 | 16 |
+| MAE del próximo coche | 11 | 53 | 14 |
+| 14 líneas × 4 días: bondi fantasma | 8 | 5 | 1 |
+| no anunciado | 5 | 4 | 5 |
+| MAE | 5 | 5 | 4 |
+
+En las 78 (1 día): 32 líneas mejoran algo sin empeorar nada significativo, 22 son neutras, 24 empeoran alguna métrica. Mayores mejoras: 80 (no anunciado 27,6 → 7,6 %, MAE −273 s), 29 (27,8 → 7,7 %, −213 s), 60 (−5,5 pp), 98 (−4,5 pp, −62 s), 174, 9, 91. Mayores empeoramientos: 57 (no anunciado 9,4 → 13,7 %, +4,3 pp; MAE +69 s), 96 (+2,8 pp), 188 (+2,4 pp; baja el MAE −80 s), 126 (+2,1), 4 (+1,7 pp; MAE +82 s), 95, 15, 37 (MAE +58 s aunque fantasma −7,4 pp). Entre las 14 de 4 días: mejoran 98 (no anunciado −3,9 pp, MAE −91 s), 9 (−2,6 pp, −27 s), 180 (−1,3 pp, pero MAE +61 s), 106; empeoran 188 (+1,5 pp), 42 (+0,5), 39 (+0,3), 181 (+0,5), 110, 20 ≈ 0; 132 y 33 sin efecto. Tabla completa por línea y regla con n, casos, tasas e IC: `5a_por_linea_78_dia1.csv`, `5a_por_linea_14x4.csv` y las salidas `.md`.
+- El orden por ganancia de logloss de la etapa 1 casi no predice la ganancia en el replay (correlación con el cambio de no anunciado 0,03; con el de fantasma −0,24; con el MAE 0,04): el prior sirve donde la identificación del ramal importa para la parada muestreada, no por su logloss global.
+
+### Salvedades
+- La mayor parte de las 78 líneas con un solo día (09-15, martes); 14 con 4 días. 51 líneas de ramal único sin medir (control en 3: idénticas). La verdad usa viajes ex post; el prior viene de `P_eventos` precalculados con el día entero (detector de salidas y revelación con pings ≤ t, pero sin las restricciones de la app en línea: no hay historial de 2 h ni memoria propia).
+- Las P de eventos se calcularon con los shapes de `path_v4_l1_s1` y el replay usa `path_v4_l1_s1_r20261126` (difiere solo en la 47 y la 132; 106 y 42 cambiaron geometría).
+- Los umbrales 0,2 / 0,8 / 0,5 de las reglas no se ajustaron en esta etapa.
+- Costo: `red.grabacion` ~1,3 s por lote para 14 líneas (7 s para 78); la identificación con el prior agrega una consulta por coche.
+
+### Veredicto
+**Promover a 5b: sí, acotado a la regla ii (reordenar y subir a «viene») y por líneas**: con 1/n como control baja a la vez los bondis fantasma (−1,2 pp, 46 de 78 líneas sin empeorar), los no anunciados (−0,6 pp) y el MAE (−10 s) en el agregado, pero empeora los no anunciados en 16 de 78 líneas y la regla iii no gana nada contra el control sin P; en 5b conviene medir el prior en línea (sin `P_eventos` del día entero), más días en las 78 y una lista de líneas donde se activa.
+
+
+## Etapa 5a-bis (2026-12-01)
+
+> **Superada (2026-12-03).** Se midió con la vara de producto del titular (ARQUITECTURA §5, «Vara de producto del titular»): reglas i / ii / iii, `ctrl_min`, criterios C1–C5 y umbrales convierten P en grupos y orden de la lista; sus cifras describen la lista, no la identificación. No se usa para decidir.
+
+Pregunta: ¿el prior le gana a lo mejor que ya existe (`ctrl_min`, regla iii sin P), en qué líneas y con qué criterio de activación? Medición; no se tocó `prior.py`, `replay_recorrido.py`, `analisis_5a.py` ni nada de esta carpeta salvo esta sección. Código nuevo en `experiments/servicio_recorrido/`: `replay_recorrido_bis.py` (mismo replay y misma `p` de `red.grabacion`, más variantes: `ctrl_min_tok01/02/05`, `ctrl_min_v02/v05`, `pthr_{L}_{H}` con L en 10/20/30 y H en 60/80/90), `clusters_bis.py` (tabla por variante-línea-día-parada), `analisis_5a_bis.py` (tablas), `extras_5a_bis.py`. Salidas: `5a_bis_out.md`, `5a_bis_extras.md`, `5a_bis_por_linea.csv`; crudos en `data/ml/replay/recorrido/run_bis/` y `cl/bis.parquet`. Se reprodujo 5a exacto en 09-15 (base 145,7 s, fantasma 26,41 %, prior_ii 133,2 s).
+
+Datos: las 78 líneas × 4 días del test: 09-15 (martes), 09-16 (miércoles), 09-19 (sábado), 10-04 (domingo) = 312 línea-días, 40 paradas por línea, instantes cada 10 min de 6 a 23 h, `red` 0.2.0, paquete `path_v4_l1_s1_r20261126`. Las P de eventos de esos días ya estaban en `data/ml/replay/prior/etapa1`. Intervalos: bootstrap por cluster (línea, día, parada), 1000 remuestreos.
+
+### 1. Por qué ctrl_min tiene otro MAE
+No es otro denominador: las variantes se evalúan sobre el mismo conjunto, 285 005 instantes con anuncio de 291 881 en la banda 3–7 min (4 días; 78 463 de 79 962 en 09-15), y todas anuncian en los mismos instantes. Es error real menor. `ctrl_min` solo cambia qué coche se anuncia como primer arribo (el de menor ETA entre «viene» y «puede venir», en vez del primer «viene»): difiere de base en 6,3 % de los instantes y ahí el MAE baja de 1028 s a 115 s (en el 93,7 % restante es idéntico, 80,3 s). La lista (fantasma, no anunciado) no cambia.
+
+Mismo conjunto, 78 líneas × 4 días (n = 285 005 instantes de banda; 4 180 375 coches listados evaluados; 1 417 485 coches que pasan en ≤ 10 min con ping vigente):
+
+| variante | MAE 3–7 (s) | fantasma % | no anunciado % |
+|---|---|---|---|
+| base (app de hoy) | 139,8 | 27,70 | 11,21 |
+| v0_token_ii | 137,1 | 27,44 | 11,17 |
+| prior_ii | 122,9 | 26,44 | 10,63 |
+| ctrl_min | **82,5** | 27,70 | 11,21 |
+| prior_iii | 104,5 | 27,70 | 11,21 |
+
+Por día (09-15 / 09-16 / 09-19 / 10-04): MAE ctrl_min 83,7 / 90,0 / 78,0 / 76,3 contra base 145,7 / 148,0 / 133,5 / 128,5; fantasma prior_ii − base −1,40 / −1,35 / −1,23 / −0,96 pp; no anunciado −0,68 / −0,58 / −0,55 / −0,41 pp (todos con IC95 < 0, también sábado y domingo). Tablas por día con n por variante en `5a_bis_out.md`.
+
+Diferencias (4 días): prior_ii − v0_ii: MAE −14,2 s [−18,0, −10,4], fantasma −1,00 pp [−1,08, −0,92], no anunciado −0,54 pp [−0,70, −0,38]. prior_ii − base: −16,9 s [−21,0, −12,5], −1,26 pp [−1,35, −1,18], −0,58 pp [−0,76, −0,42]. ctrl_min − base: −57,3 s [−62,7, −52,1], 0, 0. prior_iii − ctrl_min: **+22,0 s** [+20,2, +23,8].
+
+- El prior NO mejora el primer arribo: ctrl_min gana por 40 s a prior_ii y por 22 s a prior_iii. Usar P para sacar coches del mínimo empeora de forma monótona: umbral 0,1 +1,7 s, 0,2 +4,3 s, 0,5 +22,1 s contra ctrl_min; con 1/n: 0,2 +1,7 s, 0,5 +12,0 s. Un coche de «puede venir» con P baja igual suele ser el primero que llega: conviene anunciarlo.
+- El MAE de prior_ii (122,9) mejora sobre base sobre todo porque promueve coches a «viene», que luego fijan el anuncio; con la regla de ctrl_min el candidato mínimo ya incluye a todos esos coches, así que combinar lista de la regla ii con anuncio de ctrl_min da el MAE de ctrl_min (el prior no suma ahí; esta combinación no se corrió como variante, es por construcción). Lo que el prior sí aporta es la lista: fantasma −1,26 pp (−4,5 % relativo) y no anunciado −0,58 pp (−5 %) contra base/ctrl_min, que no se obtienen sin P (v0_ii da −0,26 y −0,05 pp).
+
+### 3. Criterio de activación por línea (fijado en unos días, validado en otros)
+Se compara cada línea en prior_ii vs base en los días de selección; se activa según el criterio; en los días de validación las líneas activadas usan prior_ii y las otras base. Tres particiones: primeros 2 días → últimos 2; al revés; alternados.
+
+Referencia: prior_ii activado en las 78 líneas, validación [09-19, 10-04]: MAE −22,1 s, fantasma −1,11 pp, no anunciado −0,49 pp; en [09-15, 09-16]: −12,6 s, −1,38 pp, −0,63 pp. Pero en validación empeoran significativamente (IC95 > 0) el no anunciado en 16 a 25 de 78 líneas (fantasma en 2–3) y el MAE en 19–22 (`5a_bis_extras.md`).
+
+Mix − base en validación [09-19, 10-04] (selección [09-15, 09-16]):
+
+| criterio (selección) | líneas activas | dMAE s / dFA pp / dNoAnun pp | activas que empeoran sig. / por punto |
+|---|---|---|---|
+| C1 dFA<0 y dNoAnun≤0 | 25 | −21,2 / −0,47 / −0,55 | 5 / 5 |
+| C2 dFA<0 y dNoAnun≤+0,3 pp | 39 | −20,2 / −0,59 / −0,55 | 14 / 12 |
+| C3 dFA<0, dNoAnun≤0, dMAE≤0 | 19 | −21,7 / −0,40 / −0,55 | **2 / 4** |
+| C4 dFA IC95<0 y dNoAnun≤0 | 21 | −21,2 / −0,46 / −0,55 | 5 / 4 |
+| C5 C1 y dMAE≤+10 s | 24 | −21,4 / −0,47 / −0,55 | 4 / 5 |
+
+Con las otras particiones, C3: al revés 17 líneas activas, −13,3 s / −0,45 pp / −0,85 pp, 2 empeoran sig. (5 por punto); alternados 19 líneas, −18,2 s / −0,40 pp / −0,73 pp, 0 empeoran sig. (3 por punto). C2 (más permisivo) empeora en 21–22 líneas.
+- C3 mejora las tres métricas (IC95 < 0) en las tres particiones con casi ninguna línea activa que empeore; el costo es el fantasma: −0,40 a −0,45 pp contra −1,11 a −1,38 pp de activar todas (el no anunciado mejora igual o más: −0,55 a −0,85 contra −0,49 a −0,63). Las líneas que C3 elige son estables: 12 de 17–19 coinciden entre mitades (9, 21, 29, 60, 80, 98, 117, 161, 169, 172, 174, 197); con los 4 días C3 activa 20 líneas (agregado dentro de la muestra, optimista: −17,3 s, −0,4 pp, −0,8 pp).
+- Con 2 días de selección por línea el criterio es ruidoso (C3 deja 0–2 activas que empeoran de forma significativa en 2 días de validación); nada garantiza que no aparezcan en otros días.
+
+### 4. Umbrales de la regla ii
+Grilla L (baja al final si P < L) 0,1/0,2/0,3 × H (sube a «viene» si P ≥ H) 0,6/0,8/0,9. Objetivo = dFA + dNoAnun (pp contra base); el MAE no entra porque un H más bajo promueve más coches a «viene» y baja el MAE por mecánica de anuncio, no por mérito del prior. Elegida en selección → validación, contra el umbral de hoy (0,2/0,8):
+- [09-15, 09-16] → [09-19, 10-04]: elige 0,3/0,6; validación fantasma −1,20 pp, no anunciado −0,63 pp (hoy −1,11 y −0,49): −0,09 pp [−0,16, −0,03] y −0,14 pp [−0,25, −0,03] adicionales.
+- al revés: elige 0,2/0,6; −1,42 y −1,08 pp (hoy −1,38 y −0,63): fantasma −0,04 pp [−0,10, +0,01], no anunciado −0,45 pp [−0,60, −0,32].
+- alternados: elige 0,3/0,6; −1,44 y −0,82 pp (hoy −1,19 y −0,53): −0,25 y −0,30 pp adicionales (IC95 < 0).
+En la grilla H = 0,6 gana siempre y L = 0,2–0,3: mejora marginal pero consistente sobre 0,2/0,8 (0,1–0,4 pp). Salvedades: 0,3 y 0,6 están en el borde de la grilla (el óptimo podría estar más allá; no se exploró); con H = 0,6 suben las líneas con no anunciado peor (22–33 de 78 en validación de a 2 días contra 16–25 con 0,8), así que no se combina bien con activar en todas y exigiría reelegir la activación.
+
+### Salvedades
+- Cuatro días por línea (dos de selección, dos de validación): el criterio por línea es ruidoso y en la partición «primeros → últimos» sábado y domingo caen ambos en validación. Un solo mes de test; la verdad usa viajes ex post y las P de eventos son del día completo (no es el servicio en línea). 51 líneas de ramal único sin medir.
+- Las variantes nuevas se evaluaron sobre las mismas predicciones y la misma `p`; solo cambia la presentación de la lista.
+
+### Veredicto
+**El prior no mejora el primer arribo (ctrl_min, sin P, gana por 22–40 s), pero sí la lista contra lo mejor disponible: fantasma −1,26 pp y no anunciado −0,58 pp (IC95 < 0 en los 4 días, sábado y domingo incluidos) con la regla ii, combinada con el anuncio de ctrl_min; activarlo en todas las líneas empeora el no anunciado en 16–25 de 78, y el criterio C3 (en los días de selección baja fantasma sin subir no anunciado ni MAE vs base) activa ~19 líneas y mejora las tres métricas en validación con 0–2 activas que empeoran, aunque con menos ganancia de fantasma (−0,4 pp); los umbrales 0,3/0,6 mejoran apenas sobre 0,2/0,8.**
+
+## Métricas v2: E0–E2 (2026-12-02)
+
+Plan: `PLAN_METRICAS.md` (secciones B, D, E). Código nuevo en `experiments/servicio_recorrido/metricas_v2/` (`metricas.py`, `fuentes.py`, `e0.py`, `replay_e1.py`, `e1_analisis.py`, `verdad39.py`, `lanzar_e1.ps1`, `test_metricas.py`); tablas completas en `metricas_v2/salidas/`; crudos en `data/ml/replay/metricas_v2/`. No se entrenó nada ni se modificó código existente. `red` 0.2.0, paquete `path_v4_l1_s1_r20261126`, ningún día posterior a 2026-11-10.
+
+Decisiones aplicadas: H = 40 min (20 de control); el que ya cruzó cuenta como y = 0; macro por línea con todas las paradas iguales (sin ponderar por uso); δ = 60 / 120 / 300 s / ∞; conjunto principal V = todos los coches visibles que tienen la parada por delante (y también los 5 de hoy). Intervalos: bootstrap por cluster línea → día → parada, 1000 remuestreos, pareado.
+
+### E0: métricas nuevas sobre lo existente
+
+Consistencia (δ = ∞, micro): **cierra exacto**, e igual a `prediccion.replay.metrics` sobre la misma muestra.
+
+| muestra | fantasma % (esperado) | no anunciado % (esperado) |
+|---|---|---|
+| 5a, 78 líneas × 09-15, base | 26,41 (26,41) | 12,16 (12,16) |
+| 5a, v0_token_ii / prior_token_ii | 26,15 / 25,00 (ídem; casos 313 865 / 297 413) | 12,12 / 11,48 (ídem; 56 423 / 53 463) |
+| 5a-bis, 78 × 4, base / prior_ii / v0_ii | 27,70 / 26,44 / 27,44 (ídem) | 11,21 / 10,63 / 11,17 (ídem) |
+| v4 prod, 12 líneas viejas pareadas con v3 | 17,08 (17,1) | 9,53 (9,5) |
+
+- v4 prod `base`, macro, 127 líneas × 10 días (A = listados): Prec(∞) 79,1 % y Prec(120 s) 57,6 %; Cob(∞) 90,9 % y Cob(120 s) 82,1 %. Un solo ramal (50): Prec(∞) 90,1 %; multi-ramal (77): 72,0 %. Cabeceras (paradas a ≤ 2 km del inicio): Cob(∞) 61,8 % contra 93,3 % en el resto.
+- Con macro y paradas iguales, la regla ii del prior (5a-bis, 78 × 4) mueve Prec(∞) +0,57 pp [+0,35; +0,83] y Cob(∞) +0,15 pp [−0,39; +0,79]: la mejora de no anunciado que se veía en micro no se sostiene.
+- M2, M3, Chamfer, calibración por grupo y banda y tablas por línea: `salidas/e0_tablas.md`. En `run_bis` no se calculó Chamfer (solo guarda pasos ≤ 10 min de los no listados). En `v4prod` y 5a las métricas son sobre los listados (no hay V).
+
+### E1: P(pasa por la parada) para todos los coches visibles
+
+Replay `base` sin tocar `core.py` (envuelve `truth_at` y `build_list`): en 39 × 09-15 las 19 544 filas listadas son idénticas a las de 5a (ETA, paso, ya pasó, no verificable). Costo: 90 s la primera línea-día; 14 × 4 en ~35 min con 2 procesos; 129 líneas × 4 días (09-15, 09-16, 09-19, 10-04) en unas 3–4 h de cómputo con 3.
+
+Fuentes: A = 1/n; B = frecuencia por grupo × banda de ETA; C = prior causal crudo; D = oráculo de ramal ex post; E = λ·C + (1 − λ)·A con λ por línea encogido (global ≈ 0,51); Acal / Ccal / Dcal = calibración isotónica por grupo × banda. B, E y las calibradas se ajustan en los otros 3 días. Antes de ver resultados se fijó E como prior principal para (i) y (iii), y (ii) con Prec / Cob ponderadas por p (la lista «todos» es la misma para cualquier fuente).
+
+Brier macro, 78 líneas multi-ramal (las 77 con ≥ 3 recorridos):
+
+| fuente | Brier | logloss |
+|---|---|---|
+| A 1/n | 0,1717 [0,161; 0,181] | 0,748 |
+| B frecuencia de grupo | 0,1677 | 0,503 |
+| C prior crudo | 0,1753 | 0,872 |
+| E prior mezclado | 0,1651 [0,155; 0,174] | 0,734 |
+| D oráculo | 0,0998 | 0,670 |
+| Acal (1/n calibrado, sin prior) | 0,1606 | 0,487 |
+| Ccal (prior calibrado) | 0,1542 | 0,474 |
+| Dcal | 0,0831 | 0,289 |
+
+Criterio D.3:
+
+| | 78 líneas (principal; 77 con ≥ 3) | 129 líneas (85 con ≥ 3) |
+|---|---|---|
+| (i) brecha A → D cerrada por E | **9,1 % [6,1; 13,0]** | 8,6 % [5,6; 12,3] (las 129 juntas: 8,2 %) |
+| brecha cerrada por C crudo | −5,0 % [−13,2; 2,0] | −4,7 % |
+| calibradas (Ccal contra Acal, techo Dcal) | 8,2 % [4,3; 12,3] | 7,8 % |
+| Acal solo (sin prior) | 15,4 % [11,0; 19,8] | 16,2 % |
+| (ii) ΔPrec(120) / ΔCob(120), E − A, ponderadas | +0,76 pp [0,52; 1,04] / +1,03 pp [0,72; 1,45]: cumple | +0,69 / +0,94: cumple |
+| (iii) líneas que empeoran > 0,01 de Brier con E | 0 de 78 (22 mejoran > 0,01): cumple | 0 de 129 |
+
+Las 51 líneas de un solo ramal dan E = A exacto (no hay prior); solo diluyen el macro.
+
+**Veredicto según el criterio fijado: se descarta** (brecha < 10 %). Es por poco: el IC cruza el 10 % y queda lejos del 25 %, así que «sigue» está descartado; la duda es solo entre descartar y la zona intermedia. En las 14 líneas × 4 días daba 5,7 % [0,9; 12,2].
+
+Lo que explica el resultado:
+- El prior tiene información (Ccal le gana a Acal por 0,0063 de Brier) pero crudo está mal calibrado: pone p ≈ 0,01 a 335 mil casos que pasan el 20 % de las veces; con C crudo 21 de 78 líneas empeoran > 0,01.
+- Calibrar solo el 1/n, sin prior, cierra más brecha que el prior sin calibrar (Acal 15 % contra E 9 %). Sin calibrar, el grupo «viene» recibe p = 1 y pasa el 87 %.
+- Cabeceras (229 paradas): E empeora, brecha −22 % [−44; −8]; resto +11 %. Brier A 0,199 contra 0,169 en el resto.
+- Coches que ya revelaron su ramal: el prior lo ignora (C 0,212 contra A 0,181; E +0,007, el IC cruza 0).
+- Tramo exclusivo: brecha 12 %; tronco compartido: −1 %. Divergencia a 2–5 km: 17 %.
+- Coche que ya pasó: 1,2 % de V; todas las fuentes sin calibrar le dan p ≈ 0,96 y vuelve a pasar el 0,3 %.
+
+M3 (129 líneas, macro, sin ponderar): todos los visibles Prec(∞) 76,4 %, Prec(120) 53,1 %, Cob(∞) 93,2 %, Cob(120) 84,3 %, Chamfer anunciado → paso 143 s y paso → anunciado 68 s; los 5 de hoy 79,3 / 57,5 / 91,1 / 82,6 %, 140 / 73 s. El 6,8 % de los pasos ≤ 10 min de coches visibles no está en V (la asignación no les ve la parada por delante) y el 0,9 % de los pasos es de coches sin ping vigente. M2 por banda de ETA anunciada (78 líneas, todos los visibles, MAE macro): 0–3 min 52 s, 3–7 82 s, 7–15 120 s, 15–40 163 s. Estratos y cabeceras: `salidas/e1_resultados_78.md` y `e1_resultados_todas.md`; por línea `e1_por_linea_*.csv`.
+
+### E2: robustez de la verdad (78 líneas, las 77 con ≥ 3 recorridos)
+
+| escenario | brecha E | E − A (Brier) | líneas E peor > 0,01 |
+|---|---|---|---|
+| base | 9,1 % [6,1; 13,0] | −0,0066 | 0 de 78 |
+| no verificable = 1 / = 0 | 9,1 / 9,2 % | −0,0066 / −0,0063 | 0 / 0 |
+| H = 20 min | 11,1 % [7,8; 14,9] | −0,0063 | 0 |
+| solo paradas de tramo exclusivo | 12,1 % [8,6; 16,8] | −0,0163 | 1 de 73 |
+| sin los que ya pasaron | 9,0 % | −0,0066 | 0 |
+
+Ningún signo cambia (E mejora a A en todas; C crudo no le gana en ninguna; ΔPrec y ΔCob ponderadas positivas). Pero la categoría sí es sensible: con H = 20 o solo tramo exclusivo el punto cae en 10–25 %.
+
+Línea 39 con la verdad de numeración CuandoSubo (`verdad_39/`, viajes `usable`; D/E/F como A/B/C): cambia el recorrido de 94 de 2 436 viajes usables (09-15 solo 48 % usable; la mayoría de los mapas de estos días son inferidos). Resultado casi idéntico: Brier A 0,1836 → 0,1851, E 0,1829 → 0,1844, brecha E 0,6 % [−2,5; 3,2] con las dos verdades; en la 39 este prior no mejora P en la parada.
+
+### Salvedades y sin medir
+- Cuatro días de un mismo período (15-09 a 04-10). P de eventos de 5a (día entero, no el servicio en línea). Verdad ex post salvo la variante de la 39.
+- El oráculo crudo es 0/1: arrastra errores que no son de ramal; por eso se informa también la versión calibrada.
+- Prec / Cob ponderadas dependen de la escala de p: una fuente calibrada (Ccal, B) baja la Cob ponderada ~5 pp sin omitir ningún coche. Sirven para comparar E o C contra A, no las calibradas.
+- No se investigó por qué el prior empeora en cabeceras. No se midieron B.4 (distribución de espera), intervalos de ETA (fuera por decisión), calibración logística por línea ni corrección por multiplicidad por línea.
+- Hold-out (> 2026-11-10) sin usar. E3–E5 no se corrieron.

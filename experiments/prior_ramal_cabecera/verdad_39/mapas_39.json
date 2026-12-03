@@ -1,0 +1,236 @@
+{
+ "418": {
+  "mapa": {
+   "418": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "419": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "420": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "421": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "422": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "423": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo",
+   "424": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "425": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "426": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "427": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "428": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "429": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "1329": {
+  "mapa": {
+   "1329": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "1330": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "1331": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "1332": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "1333": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "1334": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo",
+   "1335": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1336": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1337": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1338": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1339": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1340": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras"
+  },
+  "fuente": "foto",
+  "commit": "a0591c7"
+ },
+ "1932": {
+  "mapa": {
+   "1932": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1933": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "1934": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1935": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "1936": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1937": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "1938": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1939": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "1940": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1941": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "1942": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1943": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "foto",
+  "commit": "8b313f3"
+ },
+ "1947": {
+  "mapa": {
+   "1947": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1948": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "1949": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1950": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "1951": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1952": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "1953": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1954": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "1955": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1956": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "1957": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1958": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "foto",
+  "commit": "84d3a82"
+ },
+ "1970": {
+  "mapa": {
+   "1970": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1971": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "1972": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1973": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "1974": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1975": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "1976": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1977": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "1978": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1979": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "1980": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1981": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "1973": {
+  "mapa": {
+   "1973": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1974": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "1975": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1976": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "1977": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1978": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "1979": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1980": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "1981": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1982": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "1983": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1984": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "1989": {
+  "mapa": {
+   "1989": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1990": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "1991": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1992": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "1993": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "1994": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "1995": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "1996": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "1997": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "1998": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "1999": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2000": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "foto",
+  "commit": "75cd601"
+ },
+ "2005": {
+  "mapa": {
+   "2005": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2006": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "2007": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2008": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "2009": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2010": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "2011": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2012": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "2013": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2014": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "2015": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2016": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "2021": {
+  "mapa": {
+   "2021": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2022": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "2023": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2024": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "2025": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2026": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "2027": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2028": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "2029": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2030": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "2031": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2032": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "2027": {
+  "mapa": {
+   "2027": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2028": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "2029": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2030": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "2031": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2032": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "2033": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2034": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "2035": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2036": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "2037": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2038": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "foto",
+  "commit": "6969ccd"
+ },
+ "2035": {
+  "mapa": {
+   "2035": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2036": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "2037": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2038": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "2039": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2040": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "2041": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2042": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "2043": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2044": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "2045": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2046": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "2274": {
+  "mapa": {
+   "2274": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2275": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "2276": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2277": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "2278": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2279": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "2280": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2281": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "2282": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2283": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "2284": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2285": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ },
+ "2304": {
+  "mapa": {
+   "2304": "JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2305": "JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia",
+   "2306": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2307": "JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales",
+   "2308": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2309": "JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano",
+   "2310": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia",
+   "2311": "JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia",
+   "2312": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales",
+   "2313": "JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales",
+   "2314": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras",
+   "2315": "JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo"
+  },
+  "fuente": "inferido",
+  "commit": ""
+ }
+}

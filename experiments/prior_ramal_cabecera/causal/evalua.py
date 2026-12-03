@@ -12,12 +12,19 @@ sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent))
 from prior import TEST   # noqa: E402
 from modelo import reliability, DGRID   # noqa: E402
 
-OUT = ROOT / "data/ml/replay/prior"
+import argparse
+ap = argparse.ArgumentParser()
+ap.add_argument("--out", default=str(ROOT / "data/ml/replay/prior"), help="carpeta con res_P.pkl, res_A.pkl, meta.json (salida de modelo.py)")
+ap.add_argument("--tag", default="", help="sufijo de evalua_out{tag}.txt / evalua_lineas{tag}.csv (por defecto, los de las 14 lineas)")
+args = ap.parse_args()
+OUT = Path(args.out)
 P = pickle.load(open(OUT / "res_P.pkl", "rb")); A = pickle.load(open(OUT / "res_A.pkl", "rb"))
 meta = json.load(open(OUT / "meta.json"))
 out = []; w = lambda *a: out.append(" ".join(str(i) for i in a))
-LINES = ["39", "168", "132", "106", "42", "33", "110", "181", "9", "20", "85", "180", "98", "188"]
-cols = [("freq", 0), ("techo", 0)] + [(m, d) for d in (0, 300, 1200) for m in ("token", "cadena")]
+LINES = sorted({gk.split("|")[0] for gk in meta}, key=lambda x: int(x))
+CAD = any(k[1] == "cadena" for k in P)
+MODS = ("token", "cadena") if CAD else ("token",)
+cols = [("freq", 0), ("techo", 0)] + [(m, d) for d in DGRID for m in MODS]
 
 
 def sel(gk, D, sub):
@@ -46,7 +53,7 @@ def stats(sub, D):
 
 res_all = []
 for sub in ("todos", "ambiguo"):
-    for D in (0, 300, 1200):
+    for D in DGRID:
         d = stats(sub, D)
         if sub == "ambiguo" or D == 0:
             pass
@@ -54,11 +61,11 @@ for sub in ("todos", "ambiguo"):
         g["acc"] = g.c / g.n; g["logloss"] = g.ll / g.n; g["sub"] = sub; g["D"] = D
         res_all.append(g)
 R = pd.concat(res_all)
-R.to_csv(HERE / "evalua_lineas.csv", index=False)
+R.to_csv(HERE / f"evalua_lineas{args.tag}.csv", index=False)
 for sub in ("todos", "ambiguo"):
-    for D in (0, 300, 1200):
+    for D in DGRID:
         r = R[(R["sub"] == sub) & (R.D == D)]
-        mods = ["freq", "techo", f"token@{D}", f"cadena@{D}"]
+        mods = ["freq", "techo"] + [f"{m}@{D}" for m in MODS]
         w(f"\n## sub={sub} D={D}s (acc / logloss); n = eventos de test")
         w("linea | n | " + " | ".join(mods))
         for L in LINES:
@@ -69,7 +76,7 @@ for sub in ("todos", "ambiguo"):
         z = r.groupby("modelo").agg(n=("n", "sum"), c=("c", "sum"), ll=("ll", "sum"))
         w("TODAS | " + str(int(z.n.iloc[0])) + " | " + " | ".join(f"{z.loc[m, 'c'] / z.loc[m, 'n']:.3f} / {z.loc[m, 'll'] / z.loc[m, 'n']:.3f}" for m in mods))
 # calibracion y resolucion (todas las cabeceras), D=300
-for m in ("techo", "token@300", "cadena@300"):
+for m in ("techo", "token@300") + (("cadena@300",) if CAD else ()):
     Ps, ys, ps_max, ok = [], [], [], []
     for gk in meta:
         mm, d = (m.split("@") + ["0"])[:2]
@@ -99,5 +106,5 @@ for D in DGRID:
     c[f"rev{D}_pct"] = 100 * c[f"rev{D}"] / c.n
 w("\n## Revelacion propia (test): % de salidas con ramal revelado alguna vez / a det+D, y acuerdo con la etiqueta ex post")
 w(c[["n", "rev_pct", "acuerdo_pct"] + [f"rev{D}_pct" for D in DGRID]].round(1).to_string())
-open(HERE / "evalua_out.txt", "w", encoding="utf8").write("\n".join(out))
+open(HERE / f"evalua_out{args.tag}.txt", "w", encoding="utf8").write("\n".join(out))
 print("\n".join(out))
