@@ -1,8 +1,9 @@
 """Linea de base de la capa 1 (ARQUITECTURA §5): v0 (pA) contra el oraculo de ramal (pD) sobre las filas de `replay_e1.py`.
 
-Entrada: data/ml/replay/metricas_v2/e1/{dia}_{linea}.parquet y data/ml/vara_capa1/enr/ (`enriquecer.py`).
-Salida: experiments/vara_capa1/salidas/ (tablas.md, por_linea.csv, causas_por_linea.csv) y sumas por cluster en
-data/ml/vara_capa1/.
+Entrada (por defecto G1): data/ml/replay/metricas_v2/e1_g1/{dia}_{linea}.parquet (`--e1`) y data/ml/vara_capa1_g1/enr/
+(`--enr`, de `enriquecer.py`).
+Salida: experiments/vara_capa1/salidas/ (`--out`: tablas.md, por_linea.csv, ...; meta.json copia la geometria del meta de
+`--e1`) y sumas por cluster en data/ml/vara_capa1_g1/ (`--data`).
   python -m experiments.vara_capa1.correr [--B 1000]
 """
 from __future__ import annotations
@@ -19,9 +20,9 @@ from experiments.servicio_recorrido.metricas_v2 import metricas as M
 from experiments.vara_capa1 import capa1 as C
 
 ROOT = Path(__file__).resolve().parents[2]
-E1 = ROOT / "data/ml/replay/metricas_v2/e1"
-ENR = ROOT / "data/ml/vara_capa1/enr"
-DATA = ROOT / "data/ml/vara_capa1"
+E1 = ROOT / "data/ml/replay/metricas_v2/e1_g1"
+DATA = ROOT / "data/ml/vara_capa1_g1"
+ENR = DATA / "enr"
 OUT = Path(__file__).resolve().parent / "salidas"
 ETAPA0 = ROOT / "experiments/prior_ramal_cabecera/etapa0_lineas.csv"
 CAB_M = 2000.0
@@ -198,8 +199,14 @@ def num(punto, draws):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--B", type=int, default=1000)
-    ap.add_argument("--reusar", action="store_true", help="no recalcular las sumas (data/ml/vara_capa1/sumas_*.parquet)")
+    ap.add_argument("--reusar", action="store_true", help="no recalcular las sumas (<data>/sumas_*.parquet)")
+    ap.add_argument("--e1", default=str(E1))
+    ap.add_argument("--enr", default=str(ENR))
+    ap.add_argument("--data", default=str(DATA))
+    ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
+    global E1, ENR, DATA, OUT
+    E1, ENR, DATA, OUT = Path(a.e1), Path(a.enr), Path(a.data), Path(a.out)
     S, P, CAL = cargar() if a.reusar else acumular()
     OUT.mkdir(exist_ok=True)
     todo = S["todo"]
@@ -343,8 +350,11 @@ def main():
     md += ["## 10 peores lineas por fantasma v0 (2-15 min)",
            M.md(pl.sort_values("fantasma_A", ascending=False)[cols].head(10).round(3).astype(str))]
     (OUT / "tablas.md").write_text("\n\n".join(md) + "\n", encoding="utf-8")
+    me1 = E1 / "meta.json"
+    geo = json.loads(me1.read_text(encoding="utf-8")).get("invocaciones", [{}])[-1].get("geometria") if me1.exists() else None
     (OUT / "meta.json").write_text(json.dumps({"B": a.B, "lineas": len(boot.lineas), "multi": len(multi),
-                                               "unicas": len(set(boot.lineas) & unicas)}, indent=1), encoding="utf-8")
+                                               "unicas": len(set(boot.lineas) & unicas), "e1": str(E1), "enr": str(ENR),
+                                               "geometria": geo}, indent=1, ensure_ascii=False), encoding="utf-8")
     print("listo", flush=True)
 
 

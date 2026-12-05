@@ -1,18 +1,34 @@
-# E1: 14 lineas x 4 dias y despues las 64 restantes (14 con 2 procesos, dejando uno para E0; 64 y despues las de un solo ramal con 3; keep_awake). Salta lo ya hecho.
+# Capa 1 con G1 (prediccion/replay/geometria.py), en cadena: espera la grabacion de red.grabacion (pC) en $Grab, E1 de
+# las 129 lineas x 4 dias (replay_e1), enriquecer y fuera_de_v/diagnostico. Salta lo ya hecho; keep_awake sobre este proceso.
+# Uso (desde `prediccion colectivos`): powershell -File experiments\servicio_recorrido\metricas_v2\lanzar_e1.ps1
+param(
+    [string]$Grab = "data\ml\replay\recorrido_g1",
+    [string]$E1 = "data\ml\replay\metricas_v2\e1_g1",
+    [string]$Data = "data\ml\vara_capa1_g1",
+    [int]$Workers = 3
+)
 $PY = "C:\Users\LK\AppData\Local\Programs\Python\Python313\python.exe"
-$ROOT = "C:\Users\LK\Documents\Dondeestaelbondi\prediccion colectivos"
-Set-Location $ROOT
+Set-Location "C:\Users\LK\Documents\Dondeestaelbondi\prediccion colectivos"
 $env:PYTHONPATH = "."
 $env:PYTHONIOENCODING = "utf-8"
 $DAYS = "2026-09-15,2026-09-16,2026-09-19,2026-10-04"
-$L14 = "39,168,132,106,42,33,110,181,9,20,85,180,98,188"
+New-Item -ItemType Directory -Force $E1, $Data | Out-Null
+$k = Start-Process $PY -ArgumentList "prediccion/scripts/keep_awake.py", $PID -WindowStyle Hidden -PassThru -RedirectStandardOutput "$Data\keep_awake.log"
+foreach ($d in ($DAYS -split ",")) {
+    while (-not ((Test-Path "$Grab\${d}_prior.parquet") -and (Test-Path "$Grab\${d}_v0.parquet"))) { Start-Sleep 60 }
+}
 $L78 = (Get-Content "experiments\servicio_recorrido\lineas_78_por_ganancia.txt" -Raw).Trim()
-$L64 = (($L78 -split ",") | Where-Object { ($L14 -split ",") -notcontains $_ }) -join ","
 $U = ((Import-Csv "experiments\prior_ramal_cabecera\etapa0_lineas.csv") | Where-Object { $_.nivel -eq "unico" } | ForEach-Object { $_.line }) -join ","
-$log = "data\ml\replay\metricas_v2"
-$k =Start-Process $PY -ArgumentList "prediccion/scripts/keep_awake.py", $PID -WindowStyle Hidden -PassThru
-foreach ($tanda in @(@("14", $L14, "4", "2"), @("64", $L64, "9", "3"), @("unicas", $U, "9", "3"))) {
-    $p = Start-Process $PY -ArgumentList "-u", "-m", "experiments.servicio_recorrido.metricas_v2.replay_e1", "--days", $DAYS, "--lines", $tanda[1], "--chunks", $tanda[2], "--workers", $tanda[3] -WindowStyle Hidden -PassThru -RedirectStandardOutput "$log\e1_$($tanda[0]).log" -RedirectStandardError "$log\e1_$($tanda[0]).err"
+$TODAS = "$L78,$U"
+function Correr($nombre, $args_) {
+    $p = Start-Process $PY -ArgumentList $args_ -WindowStyle Hidden -PassThru -RedirectStandardOutput "$Data\$nombre.log" -RedirectStandardError "$Data\$nombre.err"
+    $null = $p.Handle
     $p.PriorityClass = "BelowNormal"
     $p.WaitForExit()
+    Write-Output "$nombre codigo $($p.ExitCode) $(Get-Date -Format s)"
 }
+Write-Output "inicio E1 $(Get-Date -Format s)"
+Correr "e1" @("-u", "-m", "experiments.servicio_recorrido.metricas_v2.replay_e1", "--days", $DAYS, "--lines", $TODAS, "--chunks", "12", "--workers", $Workers, "--out", $E1, "--grab", $Grab)
+Correr "enr" @("-u", "-m", "experiments.vara_capa1.enriquecer", "--days", $DAYS, "--e1", $E1, "--out", "$Data\enr", "--workers", "6")
+Correr "fuera_de_v" @("-u", "-m", "experiments.vara_capa1.fuera_de_v.diagnostico", "--days", $DAYS, "--e1", $E1, "--out", "$Data\fuera_de_v", "--workers", "6")
+Write-Output "listo $(Get-Date -Format s)"

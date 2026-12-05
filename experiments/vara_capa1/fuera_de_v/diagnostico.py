@@ -1,10 +1,11 @@
 """Parte 1: clasifica los pasos reales en (t, t + 15 min] de coches con ping vigente que no estan en V (`clasificar.py`).
 
-Entrada: filas de `replay_e1.py` (data/ml/replay/metricas_v2/e1/{dia}_{linea}.parquet; guardan tambien los coches que
+Entrada: filas de `replay_e1.py` (`--e1`, por defecto data/ml/replay/metricas_v2/e1_g1/{dia}_{linea}.parquet; guardan tambien los coches que
 cruzan la parada en 40 min y no estan en V). Para cada paso fuera de V con ping vigente reconstruye el estado del servicio en
 t con la misma entrada que el replay (ultimo ping <= t e historial de `core.HISTORY_S`, `red.recorrido.recorrido_coche`) y
-los viajes ex post del coche (`run.load_day`). Salida por (dia, linea): data/ml/vara_capa1/fuera_de_v/{dia}_{linea}.parquet,
-una fila por paso real <= 15 min (en V, sin ping vigente o fuera con ping: categoria y datos).
+los viajes ex post del coche (`run.load_day`). Salida por (dia, linea): `--out` (por defecto
+data/ml/vara_capa1_g1/fuera_de_v/{dia}_{linea}.parquet), una fila por paso real <= 15 min (en V, sin ping vigente o fuera con
+ping: categoria y datos). Geometria: la de la corrida de `--e1` (por defecto G1; `--model`, `--shapes-dir`).
   python -m experiments.vara_capa1.fuera_de_v.diagnostico --days 2026-09-15 --lines 39 --workers 1
 """
 from __future__ import annotations
@@ -20,12 +21,12 @@ import pandas as pd
 
 from experiments.vara_capa1.enriquecer import E1, MODEL, SHAPES, QUIETO_M, QUIETO_MAX_S, QUIETO_MIN_S, _dist_m
 from experiments.vara_capa1.fuera_de_v import clasificar as K
-from prediccion.replay import core, run
+from prediccion.replay import core, geometria, run
 from red import path_reference as PR
 from red import recorrido as REC
 
 ROOT = Path(__file__).resolve().parents[3]
-OUT = ROOT / "data/ml/vara_capa1/fuera_de_v"
+OUT = ROOT / "data/ml/vara_capa1_g1/fuera_de_v"
 H15 = 900.0
 DIAS_OK_HASTA = "2026-11-10"
 COLS = ["line", "day", "stop_id", "t", "vehicle", "in_v", "visible", "tp", "cab_m"]
@@ -110,19 +111,19 @@ def diagnosticar_linea(df: pd.DataFrame, vehicles: list, bundle, line: str, stop
 
 
 def tarea(a):
-    day, lines, out = a
-    out = Path(out)
-    todo = [ln for ln in lines if not (out / f"{day}_{ln}.parquet").exists() and (E1 / f"{day}_{ln}.parquet").exists()]
+    day, lines, out, e1, model, shapes = a
+    out, e1 = Path(out), Path(e1)
+    todo = [ln for ln in lines if not (out / f"{day}_{ln}.parquet").exists() and (e1 / f"{day}_{ln}.parquet").exists()]
     if not todo:
         return day, lines, 0.0
     t0 = time.time()
-    bundle = PR.load_bundle(MODEL)
-    per_line = run.load_day(day, set(todo), "Z:/grabaciones", str(ROOT / "LABEL_LINE_MAP.json"), str(SHAPES))
+    bundle = PR.load_bundle(str(model))
+    per_line = run.load_day(day, set(todo), "Z:/grabaciones", str(ROOT / "LABEL_LINE_MAP.json"), str(shapes))
     print(f"{day}: lectura {time.time()-t0:.0f}s ({len(todo)} lineas)", flush=True)
     for ln in todo:
         t1 = time.time()
-        df = pd.read_parquet(E1 / f"{day}_{ln}.parquet", columns=COLS)
-        stops = {s.id: s for s in core.prepare_stops(bundle, ln, str(SHAPES), 40)}
+        df = pd.read_parquet(e1 / f"{day}_{ln}.parquet", columns=COLS)
+        stops = {s.id: s for s in core.prepare_stops(bundle, ln, str(shapes), 40)}
         with core.memoized():
             e = diagnosticar_linea(df, list(per_line.get(ln, {}).values()), bundle, ln, stops)
             core.MEMO.clear()
@@ -139,14 +140,21 @@ def main():
     ap.add_argument("--lines", default="", help="lista separada por comas; vacio = todas las de e1")
     ap.add_argument("--chunks", type=int, default=8)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--e1", default=str(E1))
+    ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--model", default=str(MODEL))
+    ap.add_argument("--shapes-dir", default="", help="line_shapes; por defecto G1")
     a = ap.parse_args()
     days = a.days.split(",")
     assert all(d <= DIAS_OK_HASTA for d in days), "dias posteriores a 2026-11-10 reservados (hold-out)"
-    OUT.mkdir(parents=True, exist_ok=True)
-    lines = a.lines.split(",") if a.lines else sorted({f.stem.split("_")[1] for f in E1.glob("*.parquet")},
+    shapes = a.shapes_dir or str(geometria.g1_dir())
+    run.write_run_meta(a.out, {"fecha": time.strftime("%Y-%m-%dT%H:%M:%S"), "e1": a.e1, "days": days, "lines": a.lines,
+                               "geometria": geometria.meta(a.model, shapes)})
+    e1 = Path(a.e1)
+    lines = a.lines.split(",") if a.lines else sorted({f.stem.split("_")[1] for f in e1.glob("*.parquet")},
                                                       key=lambda x: (len(x), x))
     k = min(a.chunks, len(lines))
-    tareas = [(d, lines[i::k], str(OUT)) for d in days for i in range(k)]
+    tareas = [(d, lines[i::k], a.out, a.e1, a.model, shapes) for d in days for i in range(k)]
     t0 = time.time()
     if a.workers == 1:
         for x in tareas:

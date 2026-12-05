@@ -1,4 +1,4 @@
-"""Compara pA de `replay_e1.py` con la p de v0 grabada por `red.grabacion` (data/ml/replay/recorrido/{dia}_v0*.parquet).
+"""Compara pA de `replay_e1.py` con la p de v0 grabada por `red.grabacion` (por defecto G1: data/ml/replay/recorrido_g1/{dia}_v0*.parquet).
 
 Para cada fila de V (coche, parada, t) junta los candidatos de v0 del lote t del mismo coche y calcula
   P_lista    = suma de p de los candidatos que tienen la parada en su lista (definicion de ARQUITECTURA §5),
@@ -13,26 +13,30 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from prediccion.replay import core
+from prediccion.replay import core, geometria
 from red import path_reference as PR
 
 ROOT = Path(__file__).resolve().parents[2]
-E1 = ROOT / "data/ml/replay/metricas_v2/e1"
-GRAB = ROOT / "data/ml/replay/recorrido"
-MODEL = ROOT / "data/ml/export/path_v4_l1_s1_r20261126"
-SHAPES = ROOT.parent / "proyectoconsola/data/line_shapes"
+E1 = ROOT / "data/ml/replay/metricas_v2/e1_g1"
+GRAB = ROOT / "data/ml/replay/recorrido_g1"
+MODEL = geometria.G1_EXPORT
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--day", default="2026-09-15")
     ap.add_argument("--line", default="39")
+    ap.add_argument("--e1", default=str(E1))
+    ap.add_argument("--grab", default=str(GRAB))
+    ap.add_argument("--model", default=str(MODEL))
+    ap.add_argument("--shapes-dir", default="", help="line_shapes; por defecto G1")
     a = ap.parse_args()
-    df = pd.read_parquet(E1 / f"{a.day}_{a.line}.parquet")
+    E1_, GRAB_, SHAPES = Path(a.e1), Path(a.grab), a.shapes_dir or str(geometria.g1_dir())
+    df = pd.read_parquet(E1_ / f"{a.day}_{a.line}.parquet")
     df = df[df.in_v].copy()
-    g = pd.concat([pd.read_parquet(f, filters=[("line", "=", a.line)]) for f in sorted(GRAB.glob(f"{a.day}_v0*.parquet"))])
+    g = pd.concat([pd.read_parquet(f, filters=[("line", "=", a.line)]) for f in sorted(GRAB_.glob(f"{a.day}_v0*.parquet"))])
     g = g[g.p.notna()]
-    bundle = PR.load_bundle(MODEL)
+    bundle = PR.load_bundle(a.model)
     stops = {s.id: s for s in core.prepare_stops(bundle, a.line, str(SHAPES), 40)}
     cand = {(int(t), str(v)): list(zip(x.shape_id, x.p, x.d_m)) for (t, v), x in g.groupby(["lote_ts", "id"])}
     pl, pad, nc = [], [], []

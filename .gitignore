@@ -84,3 +84,5 @@ data/ml/export/path_v4_l1_s1_shapes20261126/
 # Logs de corridas de experimentos
 experiments/**/*.out
 experiments/**/*.err
+# Recorridos extraídos de un commit de proyectoconsola (prediccion/replay/geometria.py; se regeneran con git archive)
+data/ml/recorridos/

@@ -1,5 +1,6 @@
 """Segunda ronda (v3): mismo metodo que load.py/prior.py/analisis.py sobre las 36 lineas nuevas de train de v3 + 12 de control.
-Correr desde 'prediccion colectivos': python experiments/prior_ramal_cabecera/ronda2.py   (Python313).
+Correr desde 'prediccion colectivos': python experiments/prior_ramal_cabecera/ronda2.py [--shapes-dir <line_shapes>]  (Python313).
+Ramal y origen de cada viaje salen de los recorridos G1 por defecto (la geometria de los dias de v4/daily).
 Salidas: trips48.parquet, result48.pkl, ronda2_out.txt, ronda2_lineas.csv, ronda2_cs.csv"""
 import json, glob, re, pickle, sys
 from pathlib import Path
@@ -10,7 +11,18 @@ from prior import ll, run_group, TRAIN, TEST
 L = json.load(open(ROOT / 'data/ml/v3/lines.json'))
 NEW, CTRL = L['new_lines'], L['heldout']; LINES = NEW + CTRL
 ORIG = ['39', '42', '50', '106', '107', '132', '151', '168']; assert not set(LINES) & set(ORIG)
-SH = ROOT.parent / 'proyectoconsola/data/line_shapes'
+def _shapes_dir():
+    """Recorridos para nombrar ramal y cabecera de los viajes de data/ml/v4/daily: `--shapes-dir <carpeta>`; por defecto G1
+    (proyectoconsola 89bdc9c, la geometria con que se segmentaron esos dias; prediccion/replay/geometria.py)."""
+    if '--shapes-dir' in sys.argv:
+        return Path(sys.argv[sys.argv.index('--shapes-dir') + 1])
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from prediccion.replay import geometria
+    return geometria.g1_dir()
+
+
+SH = _shapes_dir()
 
 
 def shape_table():

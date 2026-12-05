@@ -11,6 +11,9 @@ Fuentes de p (P de pasar por la parada) persistidas:
       renormalizada sobre los candidatos; sin dato = pA.
   pD  oraculo de ramal: 1 si el recorrido ex post del viaje en curso sirve la parada y la tiene por delante, 0 si no;
       NaN sin viaje ex post.
+Geometria: por defecto G1 (`prediccion/replay/geometria.py`: recorridos de proyectoconsola 89bdc9c y export
+`path_v4_l1_s1`), la vigente para dias <= 2026-11-24; `--model`, `--shapes-dir` y `--grab` (salidas de red.grabacion para pC)
+la cambian. El meta.json de la salida registra recorridos (ruta, commit, sha256) y export.
 Uso (desde `prediccion colectivos`, PYTHONPATH=.):
   python -m experiments.servicio_recorrido.metricas_v2.replay_e1 --days 2026-09-15 --lines 39 --workers 1
 """
@@ -26,13 +29,14 @@ import numpy as np
 import pandas as pd
 
 from experiments.servicio_recorrido import replay_recorrido as R
-from prediccion.replay import core, prior_ramal, run
+from prediccion.replay import core, geometria, prior_ramal, run
 from red import path_reference as PR
 
 ROOT = Path(__file__).resolve().parents[3]
-OUT = ROOT / "data/ml/replay/metricas_v2/e1"
-MODEL = ROOT / "data/ml/export/path_v4_l1_s1_r20261126"
-SHAPES = ROOT.parent / "proyectoconsola/data/line_shapes"
+OUT = ROOT / "data/ml/replay/metricas_v2/e1_g1"
+MODEL = geometria.G1_EXPORT
+SHAPES = geometria.G1_DIR
+GRAB = ROOT / "data/ml/replay/recorrido_g1"
 PRIOR_DIR = ROOT / "data/ml/replay/prior/etapa1"
 DIV_STEP_M, DIV_PERP_M, DIV_RUN_M = 50.0, 45.0, 100.0
 HOLDOUT_DESDE = "2026-11-10"
@@ -173,9 +177,9 @@ def correr_linea(bundle, line, vehicles, stops, instants, day, prior_p=None, pct
     return df
 
 
-def cargar_prior(day: str, line: str) -> dict | None:
-    """p por candidato escrita por red.grabacion con PriorCabecera (etapas 5a / 5a-bis); None si la linea no se grabo."""
-    fs = sorted(R.GRAB.glob(f"{day}_prior*.parquet"))
+def cargar_prior(day: str, line: str, grab=GRAB) -> dict | None:
+    """p por candidato escrita por red.grabacion con PriorCabecera en `grab`; None si la linea no se grabo."""
+    fs = sorted(Path(grab).glob(f"{day}_prior*.parquet"))
     if not fs:
         return None
     f = pd.concat([pd.read_parquet(x, columns=["lote_ts", "id", "line", "shape_id", "p"], filters=[("line", "=", line)])
@@ -187,14 +191,14 @@ def cargar_prior(day: str, line: str) -> dict | None:
 
 
 def tarea(a):
-    day, lines, out = a
+    day, lines, out, model, shapes, grab = a
     out = Path(out)
     todo = [ln for ln in lines if not (out / f"{day}_{ln}.parquet").exists()]
     if not todo:
         return day, lines, 0.0
     t0 = time.time()
-    bundle = PR.load_bundle(MODEL)
-    per_line = run.load_day(day, set(todo), "Z:/grabaciones", str(ROOT / "LABEL_LINE_MAP.json"), str(SHAPES))
+    bundle = PR.load_bundle(str(model))
+    per_line = run.load_day(day, set(todo), "Z:/grabaciones", str(ROOT / "LABEL_LINE_MAP.json"), str(shapes))
     print(f"{day}: lectura {time.time()-t0:.0f}s ({len(todo)} lineas)", flush=True)
     insts = core.instants_for_day(day, step_min=10)
     for ln in todo:
@@ -202,8 +206,8 @@ def tarea(a):
         vs = list(per_line.get(ln, {}).values())
         if not vs:
             continue
-        stops = core.prepare_stops(bundle, ln, str(SHAPES), 40)
-        prior_p = cargar_prior(day, ln)
+        stops = core.prepare_stops(bundle, ln, str(shapes), 40)
+        prior_p = cargar_prior(day, ln, grab)
         pctx = prior_ramal.PriorCtx.load(day, ln, bundle.lines[ln], PRIOR_DIR) if prior_p else None
         with core.memoized():
             df = correr_linea(bundle, ln, vs, stops, insts, day, prior_p, pctx)
@@ -223,15 +227,20 @@ def main():
     ap.add_argument("--chunks", type=int, default=6)
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--model", default=str(MODEL), help="export (paquete) del modelo; por defecto G1")
+    ap.add_argument("--shapes-dir", default="", help="line_shapes; por defecto G1 (se extrae del commit si falta)")
+    ap.add_argument("--grab", default=str(GRAB), help="salidas de red.grabacion con PriorCabecera (pC)")
     a = ap.parse_args()
     days = a.days.split(",")
     assert all(d <= HOLDOUT_DESDE for d in days), "dias posteriores a 2026-11-10 reservados (hold-out)"
+    shapes = a.shapes_dir or str(geometria.g1_dir())
     Path(a.out).mkdir(parents=True, exist_ok=True)
-    run.write_run_meta(a.out, {"fecha": time.strftime("%Y-%m-%dT%H:%M:%S"), "model": str(MODEL), "days": days,
-                               "lines": a.lines, "shapes_dir": str(SHAPES), "etapa": "E1"})
+    run.write_run_meta(a.out, {"fecha": time.strftime("%Y-%m-%dT%H:%M:%S"), "model": a.model, "days": days,
+                               "lines": a.lines, "shapes_dir": shapes, "grab": a.grab, "etapa": "E1",
+                               "geometria": geometria.meta(a.model, shapes)})
     lines = a.lines.split(",")
     k = min(a.chunks, len(lines))
-    tareas = [(d, lines[i::k], a.out) for d in days for i in range(k)]
+    tareas = [(d, lines[i::k], a.out, a.model, shapes, a.grab) for d in days for i in range(k)]
     t0 = time.time()
     if a.workers == 1:
         for x in tareas:

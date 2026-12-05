@@ -24,7 +24,7 @@ from experiments.servicio_recorrido.metricas_v2 import fuentes as F
 from experiments.servicio_recorrido.metricas_v2 import metricas as M
 
 ROOT = Path(__file__).resolve().parents[3]
-E1 = ROOT / "data/ml/replay/metricas_v2/e1"
+E1 = ROOT / "data/ml/replay/metricas_v2/e1_g1"
 OUT = Path(__file__).resolve().parent / "salidas"
 DELTAS = (60.0, 120.0, 300.0, M.INF)
 FUENTES = ("A", "B", "C", "D", "E", "Acal", "Ccal", "Dcal")
@@ -459,6 +459,7 @@ def main():
     ap.add_argument("--lineas", default="")
     ap.add_argument("--dir", default=str(E1))
     ap.add_argument("--sufijo", default="")
+    ap.add_argument("--sumas", default="", help="parquet de sumas; por defecto <dir>/../e1_sumas<sufijo>.parquet")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     archivos = sorted(Path(a.dir).glob("*.parquet"))
@@ -467,7 +468,7 @@ def main():
         archivos = [f for f in archivos if f.stem.split("_")[1] in ls]
     OUT.mkdir(exist_ok=True)
     res = correr(archivos)
-    pd.concat(res[0], names=["escenario"]).to_parquet(ROOT / f"data/ml/replay/metricas_v2/e1_sumas{a.sufijo}.parquet")
+    pd.concat(res[0], names=["escenario"]).to_parquet(a.sumas or Path(a.dir).parent / f"{Path(a.dir).name}_sumas{a.sufijo}.parquet")
     informe(*res, a.sufijo)
     print("listo")
 

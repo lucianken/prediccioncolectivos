@@ -1,7 +1,8 @@
 """Etapa 2 del PLAN_EXPERIMENTOS: cuanto sube el techo (contexto con ramal ex post conocido) al dar mas contexto al prior de cabecera.
 Usa prior.py tal cual (Tabs, pred_a, sm, comb, ll, TRAIN/TEST, FERIADOS) y trips48.parquet (no importa ronda2.py: corre al importarse).
 Correr desde 'prediccion colectivos' (Python313), max 2 workers:
-  python experiments/prior_ramal_cabecera/etapa2.py [m48|all] [--limit N]
+  python experiments/prior_ramal_cabecera/etapa2.py [m48|all] [--limit N] [--shapes-dir <line_shapes>]
+  (m48 lee trips48.parquet de ronda2.py; `all` nombra ramales con los recorridos G1 por defecto)
 Salidas: etapa2_grupos.csv (por cabecera y modelo), etapa2_lineas.csv, etapa2_curvas.csv, etapa2_out.txt.
 Contextos variados (todos con etiquetas ex post de los despachos previos de la cabecera):
   L = largo de secuencia (despachos previos), W = ventana de tiempo (un previo solo vale si salio a <= W), cuotas = conteos de ramales en W,
@@ -24,6 +25,17 @@ LS = [1, 2, 3, 4, 6, 8, 12]
 LAMS = [1.0, 10.0, 100.0]
 QA = [1, 3, 8, 20, 60, 150]
 GA = GRID['a']
+
+def _shapes_dir():
+    """Recorridos para nombrar ramal y cabecera de los viajes de data/ml/v4/daily: `--shapes-dir <carpeta>`; por defecto G1
+    (proyectoconsola 89bdc9c, la geometria con que se segmentaron esos dias; prediccion/replay/geometria.py)."""
+    if '--shapes-dir' in sys.argv:
+        return Path(sys.argv[sys.argv.index('--shapes-dir') + 1])
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from prediccion.replay import geometria
+    return geometria.g1_dir()
+
 
 
 # ---------------- codificacion ----------------
@@ -186,7 +198,7 @@ def prep(x):
 
 def load_all():
     """129 lineas: ramal = shortName del shape (proyectoconsola/data/line_shapes), como ronda2.py."""
-    SH = ROOT.parent / 'proyectoconsola/data/line_shapes'; fr = []; rows = []
+    SH = _shapes_dir(); fr = []; rows = []
     for f in sorted(SH.glob('*.json')):
         d = json.load(open(f, encoding='utf8'))
         for r in d['ramales']:

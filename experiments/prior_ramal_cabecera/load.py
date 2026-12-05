@@ -1,13 +1,26 @@
-"""Carga de viajes ex post (v4 trips) de las 8 lineas multi-ramal -> parquet con ramal/sentido/origen."""
-import json, glob, re
+"""Carga de viajes ex post (v4 trips) de las 8 lineas multi-ramal -> parquet con ramal/sentido/origen.
+Ramal y origen salen de los recorridos G1 (o `--shapes-dir`)."""
+import json, glob, re, sys
 from pathlib import Path
 import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 LINES = ['39', '42', '50', '106', '107', '132', '151', '168']
+
+def _shapes_dir():
+    """Recorridos para nombrar ramal y cabecera de los viajes de data/ml/v4/daily: `--shapes-dir <carpeta>`; por defecto G1
+    (proyectoconsola 89bdc9c, la geometria con que se segmentaron esos dias; prediccion/replay/geometria.py)."""
+    if '--shapes-dir' in sys.argv:
+        return Path(sys.argv[sys.argv.index('--shapes-dir') + 1])
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from prediccion.replay import geometria
+    return geometria.g1_dir()
+
+
 def shape_table():
-    rows = []
+    rows = []; sh = _shapes_dir()
     for l in LINES:
-        d = json.load(open(ROOT.parent / f'proyectoconsola/data/line_shapes/{l}.json', encoding='utf8'))
+        d = json.load(open(sh / f'{l}.json', encoding='utf8'))
         for x in d['ramales']:
             nm = x['name']; tail = nm.split(':', 1)[1].strip()
             origin = re.split(r'\s*→', tail)[0].strip()
