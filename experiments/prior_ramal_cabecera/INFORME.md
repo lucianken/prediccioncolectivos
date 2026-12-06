@@ -242,62 +242,66 @@ Agregado por D (acc / logloss; freq 0.472 / 0.991, techo 0.670 / 0.753):
 - La revelación usa shapes de la cabecera: asume que el coche acaba de salir de ella. Los umbrales del detector (150/250 m, 30 min) no se ajustaron por línea.
 - El contexto de los previos usa la hora de revelación con los pings de la grabación (30 s de intervalo); en producción sería la misma señal con el historial de 20 min de la app.
 
-## Etapa 2 (2026-12-01)
+## Etapa 2 (2026-12-01; re-corrida con recorridos G1 el 2026-12-06)
 
-Pregunta: ¿cuánto sube el techo (contexto con ramal ex post conocido) al darle más contexto al prior de cabecera? Script `etapa2.py` (usa `prior.py` sin cambios; salidas `etapa2_grupos.csv`, `etapa2_lineas.csv`, `etapa2_curvas.csv`, `etapa2_out.txt`; agregación en `etapa2_analisis.py`). Alcance: las 29 líneas con cabecera multi-ramal de las 48 (62 cabeceras, 226 731 despachos de test). Las 129 no se corrieron (no hace falta para el veredicto; queda pendiente). Train 2026-07-20→09-14, test 09-15→10-14; hiperparámetros por validación cruzada por bloques de días (6 bloques) como antes.
+Ramales y cabeceras con los recorridos vigentes en los días medidos (G1, proyectoconsola 89bdc9c, `SH` de `load.py`); la versión del 2026-12-01 los tomaba de los `line_shapes` del 2026-11-26 (G2, sin 47C/47NO ni 132ME: sus viajes quedaban sin ramal). Cambia sobre todo la 47 (5 691 despachos de test contra 3 423; freq 0,32 → 1,08 de logloss). Las conclusiones no cambian.
 
-Método: producto de expertos (hora×día, secuencia, cuotas) con pesos ajustados fuera de bolsa, igual que `cq`. El experto de secuencia nuevo es una regresión softmax con one-hot de los L lags previos + interacción lag1×lag2 (L2 por CV), para poder llegar a 12 lags. Un despacho previo solo cuenta si salió a ≤ W del actual. Cuotas = conteos de ramales en la ventana W (todos los despachos de W; la base son los últimos 6 en 90 min). La referencia con n-gramas del `cq` original sale 0,701 / 0,678.
+Pregunta: ¿cuánto sube el techo (contexto con ramal ex post conocido) al darle más contexto al prior de cabecera? Script `etapa2.py` (usa `prior.py` sin cambios; salidas `etapa2_grupos.csv`, `etapa2_lineas.csv`, `etapa2_curvas.csv`, `etapa2_out.txt`; agregación en `etapa2_analisis.py`). Alcance: las 29 líneas con cabecera multi-ramal de las 48 (62 cabeceras, 228 999 despachos de test). Las 129 no se corrieron (no hace falta para el veredicto; queda pendiente). Train 2026-07-20→09-14, test 09-15→10-14; hiperparámetros por validación cruzada por bloques de días (6 bloques) como antes.
 
-Agregado (acc / logloss; freq = 0,579 / 0,847):
+Método: producto de expertos (hora×día, secuencia, cuotas) con pesos ajustados fuera de bolsa, igual que `cq`. El experto de secuencia nuevo es una regresión softmax con one-hot de los L lags previos + interacción lag1×lag2 (L2 por CV), para poder llegar a 12 lags. Un despacho previo solo cuenta si salió a ≤ W del actual. Cuotas = conteos de ramales en la ventana W (todos los despachos de W; la base son los últimos 6 en 90 min). La referencia con n-gramas del `cq` original sale 0,698 / 0,686.
+
+Agregado (acc / logloss; freq = 0,574 / 0,860):
 
 | L (W = 90 min) | 1 | 2 | 3 | 4 | 6 | 8 | 12 |
 |---|---|---|---|---|---|---|---|
-| modelo completo | 0,676 / 0,711 | 0,693 / 0,690 | 0,698 / 0,682 | 0,700 / 0,680 | 0,703 / 0,676 | 0,703 / 0,676 | 0,704 / 0,675 |
-| solo secuencia | 0,651 / 0,767 | 0,668 / 0,743 | 0,677 / 0,731 | 0,681 / 0,725 | 0,687 / 0,715 | 0,689 / 0,711 | 0,690 / 0,707 |
+| modelo completo | 0,671 / 0,721 | 0,690 / 0,698 | 0,695 / 0,690 | 0,697 / 0,688 | 0,701 / 0,684 | 0,701 / 0,683 | 0,702 / 0,682 |
+| solo secuencia | 0,645 / 0,778 | 0,665 / 0,752 | 0,673 / 0,740 | 0,678 / 0,733 | 0,685 / 0,723 | 0,687 / 0,718 | 0,688 / 0,714 |
 
 | Ventana W | 30 min | 90 min | 3 h | 6 h | 24 h |
 |---|---|---|---|---|---|
-| secuencia L=3 (cuotas base) | 0,698 / 0,682 | 0,698 / 0,682 | 0,697 / 0,683 | 0,697 / 0,684 | 0,697 / 0,684 |
-| secuencia L=12 (cuotas base) | 0,702 / 0,676 | 0,704 / 0,675 | 0,704 / 0,675 | 0,702 / 0,676 | 0,702 / 0,676 |
-| cuotas en W (secuencia L=3, 90 min) | 0,698 / 0,683 | 0,697 / 0,685 | 0,696 / 0,687 | 0,696 / 0,688 | 0,696 / 0,688 |
-| ambos en W, L=3 | 0,699 / 0,682 | 0,697 / 0,685 | 0,695 / 0,687 | 0,694 / 0,689 | 0,694 / 0,689 |
-| ambos en W, L=12 | 0,702 / 0,676 | 0,704 / 0,676 | 0,703 / 0,676 | 0,701 / 0,679 | 0,700 / 0,680 |
+| secuencia L=3 (cuotas base) | 0,695 / 0,690 | 0,695 / 0,690 | 0,694 / 0,690 | 0,694 / 0,691 | 0,694 / 0,692 |
+| secuencia L=12 (cuotas base) | 0,699 / 0,684 | 0,702 / 0,682 | 0,702 / 0,682 | 0,700 / 0,683 | 0,700 / 0,683 |
+| cuotas en W (secuencia L=3, 90 min) | 0,695 / 0,690 | 0,694 / 0,693 | 0,693 / 0,695 | 0,693 / 0,696 | 0,692 / 0,695 |
+| ambos en W, L=3 | 0,695 / 0,690 | 0,694 / 0,693 | 0,692 / 0,695 | 0,691 / 0,697 | 0,691 / 0,697 |
+| ambos en W, L=12 | 0,699 / 0,684 | 0,702 / 0,683 | 0,701 / 0,683 | 0,699 / 0,686 | 0,698 / 0,687 |
 
-Hora × día (L=3, 90 min): estática 0,698 / 0,682; por día de la semana 0,697 / 0,686; con los 1 / 2 / 4 días previos del mismo tipo sobre la estática 0,699 / 0,681, 0,699 / 0,681 y 0,700 / 0,680. Con contexto largo (L=12, 24 h): estática 0,700 / 0,680; r4 0,702 / 0,677.
+Hora × día (L=3, 90 min): estática 0,695 / 0,690; por día de la semana 0,695 / 0,694; con los 1 / 2 / 4 días previos del mismo tipo sobre la estática 0,696 / 0,689, 0,697 / 0,688 y 0,697 / 0,688. Con contexto largo (L=12, 24 h): estática 0,698 / 0,687; r4 0,699 / 0,684.
 
-Contexto mínimo para el 95 % de la ganancia máxima de logloss sobre freq (máx. 0,171 en el eje L): L = 3 en el agregado del modelo completo (L = 8 si se mide solo el experto de secuencia). Por línea (28 con ganancia): L = 2 en 9, L = 3 en 4, L = 4 en 6, L = 6 en 6, L = 8 en 1, L = 12 en 1, L = 1 en 1. En ventana el mínimo es 30 min en el agregado y en 19 a 28 de 29 líneas según el eje (las diferencias entre 30 min y 3 h son < 0,001). Detalle por línea y eje en `etapa2_lineas.csv`.
+Contexto mínimo para el 95 % de la ganancia máxima de logloss sobre freq (máx. 0,178 en el eje L): L = 3 en el agregado del modelo completo (L = 8 si se mide solo el experto de secuencia). Por línea (28 con ganancia): L = 2 en 9, L = 3 en 4, L = 4 en 6, L = 6 en 7, L = 12 en 1, L = 1 en 1. En ventana el mínimo es 30 min en el agregado y en 18 a 28 de 29 líneas según el eje (las diferencias entre 30 min y 3 h son < 0,001). Detalle por línea y eje en `etapa2_lineas.csv`.
 
-Por línea, 24 h (L=12, cuotas 24 h) contra la base de 90 min (L=3, últimos 6): el logloss mejora ≥ 0,005 en 10 de 29 líneas (hasta 0,031 en la 4, 0,016 en la 98, 0,013 en la 64) y empeora ≥ 0,005 en 2 (21 y 34); agregado 0,680 contra 0,682. Casi toda esa mejora viene de pasar de L = 3 a L = 12, no de la ventana: con L=12, 90 min da 0,6754 y 24 h 0,6762.
+Por línea, 24 h (L=12, cuotas 24 h) contra la base de 90 min (L=3, últimos 6): el logloss mejora ≥ 0,005 en 10 de 29 líneas (hasta 0,043 en la 47, 0,031 en la 4, 0,016 en la 98) y empeora ≥ 0,005 en 2 (21 y 34); agregado 0,687 contra 0,690. Casi toda esa mejora viene de pasar de L = 3 a L = 12, no de la ventana: con L=12, 90 min da 0,6823 y 24 h 0,6831.
 
-Veredicto: ventana larga no; alcanza 90 min (incluso 30 min). Las cuotas en 6 h o 24 h empeoran el logloss (0,682 → 0,688) porque diluyen la señal reciente. El techo extra por más contexto es chico: de L = 3 a L = 12 el modelo completo suma +0,006 de acc y −0,007 de logloss (sobre una ganancia total de 0,12 y 0,17 contra freq); casi todo el valor está en los primeros 2–4 despachos. Para el prior causal (etapa 3) conviene L = 3–4 y 90 min; más lags solo ayudan en pocas líneas y, en causal, exigen que cada previo ya esté revelado, que es lo escaso. Salvedad: el experto de secuencia por regresión no es idéntico a los n-gramas del original.
+Veredicto: ventana larga no; alcanza 90 min (incluso 30 min). Las cuotas en 6 h o 24 h empeoran el logloss (0,690 → 0,696) porque diluyen la señal reciente. El techo extra por más contexto es chico: de L = 3 a L = 12 el modelo completo suma +0,007 de acc y −0,008 de logloss (sobre una ganancia total de 0,13 y 0,18 contra freq); casi todo el valor está en los primeros 2–4 despachos. Para el prior causal (etapa 3) conviene L = 3–4 y 90 min; más lags solo ayudan en pocas líneas y, en causal, exigen que cada previo ya esté revelado, que es lo escaso. Salvedad: el experto de secuencia por regresión no es idéntico a los n-gramas del original.
 
-## Etapa 2b (2026-12-01): granularidad temporal del prior (etiquetas ex post)
+## Etapa 2b (2026-12-01; re-corrida con recorridos G1 el 2026-12-06): granularidad temporal del prior (etiquetas ex post)
+
+Misma corrección de recorridos que la etapa 2. La tabla agregada es la de G1; los puntos 1–4 conservan las cifras por línea y por celda de la versión con G2 (las salidas `etapa2b_*.csv` y `etapa2b_out.txt` ya son de G1); las conclusiones no cambian.
 
 Script `etapa2b.py` (+ `etapa2b_analisis.py`); salidas `etapa2b_grupos.csv`, `etapa2b_lineas.csv`, `etapa2b_celdas.csv`, `etapa2b_deriva.csv`, `etapa2b_out.txt`. Mismas 62 cabeceras de 29 líneas y mismo corte. Expertos nuevos: mezcla de ramales de los últimos 7 / 14 / 28 / 56 días o con decaimiento exponencial (vida media 7 / 14 / 28 días) sin hora; hora × día de la semana (tabla de train); hora × mismo día de las k = 1 / 2 / 4 semanas previas sobre la hora × tipo (retroceso). Todos causales (solo días < d). Se sumaron al `cq` por producto de expertos. Origen móvil: freq, hora × día y cq reajustados cada día de test con todo lo sabido hasta d − 1 (hiperparámetros y pesos del corte fijo).
 
-Agregado (n = 226 731):
+Agregado (n = 228 999):
 
 | Modelo | acc | logloss | mejora sobre freq | sobre cq |
 |---|---|---|---|---|
-| freq (tabla fija de train) | 0,579 | 0,8466 | 0 | |
-| freq con origen móvil | 0,580 | 0,8464 | +0,0002 | |
-| mejor mezcla temporal (W56) | 0,580 | 0,8462 | +0,0004 | |
-| hora × tipo (a) | 0,598 | 0,7936 | +0,053 | |
-| a con origen móvil | 0,599 | 0,7919 | +0,055 | |
-| hora × día de la semana | 0,598 | 0,7943 | +0,052 | |
-| hora × mismo día, 2 semanas previas | 0,599 | 0,7932 | +0,053 | |
-| cq | 0,703 | 0,6775 | +0,169 | 0 |
-| cq con origen móvil | 0,705 | 0,6728 | +0,174 | +0,0048 |
-| cq + mezcla (W56, E14 o E28) | 0,703 | 0,6758 | +0,171 | +0,0017 |
-| cq + día de la semana | 0,703 | 0,6776 | +0,169 | −0,0001 |
-| cq + mismo día de semanas previas | 0,703 | 0,6771 | +0,169 | +0,0004 |
+| freq (tabla fija de train) | 0,574 | 0,8601 | 0 | |
+| freq con origen móvil | 0,574 | 0,8599 | +0,0002 | |
+| mejor mezcla temporal (W56) | 0,574 | 0,8597 | +0,0004 | |
+| hora × tipo (a) | 0,592 | 0,8066 | +0,054 | |
+| a con origen móvil | 0,594 | 0,8048 | +0,055 | |
+| hora × día de la semana | 0,592 | 0,8073 | +0,053 | |
+| hora × mismo día, 2 semanas previas | 0,593 | 0,8062 | +0,054 | |
+| cq | 0,700 | 0,6855 | +0,175 | 0 |
+| cq con origen móvil | 0,702 | 0,6806 | +0,180 | +0,0050 |
+| cq + mezcla (W56, E14 o E28) | 0,700 | 0,6839 | +0,176 | +0,0017 |
+| cq + día de la semana | 0,700 | 0,6856 | +0,175 | −0,0001 |
+| cq + mismo día de semanas previas | 0,700 | 0,6851 | +0,175 | +0,0004 |
 
 1. Día específico: el día de la semana no le gana al tipo de día (hábil / sábado / domingo): −0,0007 contra hora × tipo y −0,0001 sobre cq. «Mismo día de las semanas previas» da +0,0002 a +0,0004 sobre `a` y +0,0004 sobre cq. Observaciones por celda en train (mediana entre cabeceras, 46 días ≈ 6,5 semanas): 36 despachos por celda (día de la semana, hora) contra 28 por (tipo, hora), cuartiles 27–51 y 22–41; el 11 % de las celdas por día de la semana tiene < 10 despachos (10 % las de tipo). Por línea el día de la semana rinde algo solo en la 7 (+0,0115 contra `a`), 46 (+0,003) y 197 (+0,003).
 2. Frecuencia de la mezcla por ventana: ninguna ventana (7–56 días, exponencial) le gana a la tabla fija en el agregado (±0,0007 de logloss); 1 línea de 29 con ≥ 0,01 (la 88, +0,03) y ninguna con ≥ 0,03 fuera de ella. La mezcla por cabecera es estable; la excepción es 88 Once (TV train–test 0,132; 88LxA 58 % en train y 71 % en test; salto el 21-09). Sumada a cq da +0,0017 agregado; la mejor adición por línea sube ≥ 0,01 en 3 de 29 (4: +0,016, 169: +0,012, 7: +0,014).
 3. Origen móvil: lo único que rinde en 2b: +0,0048 de logloss y +0,0025 de acc sobre cq, mejora ≥ 0,005 en 10 de 29 líneas y no empeora ninguna en ≥ 0,005. Es la actualización continua de las tablas (hora × día y n-gramas) lo que ayuda, no una mezcla reciente. En la 88 la mejora es 0,111 (0,7285 → 0,6176): el corte fijo derivó. La 151 (el caso citado de deriva, A 20 % en train y 12–13 % en test) no está en estas 48 líneas y no se midió aquí.
 4. Feriados: el único feriado de test es el 12-10 (4 225 despachos, 1,9 %). Un tipo de día propio, con la tabla de un solo feriado de train (17-08) y retroceso al domingo, mejora hora × día ese día de 0,6594 a 0,6540 (acc 0,643 → 0,648) y no mueve el agregado (+0,0000). Con 2 feriados en 3 meses no hay datos para un tipo propio; tratarlo como domingo alcanza. Saltos de mezcla (cambio de medias diarias con ≥ 7 días a cada lado): ≥ 0,10 en 6 de 62 cabeceras, ≥ 0,20 en 1; TV train→test ≥ 0,05 solo en 88 Once. Detalle en `etapa2b_deriva.csv`.
 
-Tabla por línea de qué granularidad rinde más: `etapa2b_lineas.csv` (mejor mezcla: W56 en 9 líneas, W14 en 6, W7 en 6; mejor día previo: 4 semanas en 11, 2 en 10; casi todas con ganancia < 0,01). Veredicto: la granularidad temporal fina no rinde; mezcla por ventana, día de la semana y feriado propio se descartan. Lo único consistente es el origen móvil (+0,005 de logloss sobre cq), que en producción equivale a recalcular las tablas cada día o semana. Pendiente: las 129 líneas y las 8 originales (151, 168).
+Tabla por línea de qué granularidad rinde más: `etapa2b_lineas.csv` (mejor mezcla: W56 en 9 líneas, W14 en 6, W7 en 6; mejor día previo: 4 semanas en 11, 2 en 10; casi todas con ganancia < 0,01). Veredicto: la granularidad temporal fina no rinde; mezcla por ventana, día de la semana y feriado propio se descartan. Lo único consistente es el origen móvil (+0,005 de logloss sobre cq, igual con G1), que en producción equivale a recalcular las tablas cada día o semana. Pendiente: las 129 líneas y las 8 originales (151, 168).
 
 ---
 
@@ -559,7 +563,9 @@ Consistencia (δ = ∞, micro): **cierra exacto**, e igual a `prediccion.replay.
 - Con macro y paradas iguales, la regla ii del prior (5a-bis, 78 × 4) mueve Prec(∞) +0,57 pp [+0,35; +0,83] y Cob(∞) +0,15 pp [−0,39; +0,79]: la mejora de no anunciado que se veía en micro no se sostiene.
 - M2, M3, Chamfer, calibración por grupo y banda y tablas por línea: `salidas/e0_tablas.md`. En `run_bis` no se calculó Chamfer (solo guarda pasos ≤ 10 min de los no listados). En `v4prod` y 5a las métricas son sobre los listados (no hay V).
 
-### E1: P(pasa por la parada) para todos los coches visibles
+### E1: P(pasa por la parada) para todos los coches visibles (re-corrida con recorridos G1, 2026-12-06)
+
+Filas `data/ml/replay/metricas_v2/e1_g1/` y pC de `data/ml/replay/recorrido_g1/`: modelo `path_v4_l1_s1` con los recorridos vigentes en los días medidos (G1, proyectoconsola 89bdc9c). La versión del 2026-12-02 usaba `path_v4_l1_s1_r20261126` y los recorridos del 2026-11-26 (G2); sus salidas quedan en `data/ml/auditoria_g2_salidas/metricas_v2_salidas/`. Las tablas y el veredicto son de G1; los puntos de «Lo que explica el resultado» salvo cabeceras, y M2 / M3, conservan las cifras de G2.
 
 Replay `base` sin tocar `core.py` (envuelve `truth_at` y `build_list`): en 39 × 09-15 las 19 544 filas listadas son idénticas a las de 5a (ETA, paso, ya pasó, no verificable). Costo: 90 s la primera línea-día; 14 × 4 en ~35 min con 2 procesos; 129 líneas × 4 días (09-15, 09-16, 09-19, 10-04) en unas 3–4 h de cómputo con 3.
 
@@ -569,34 +575,34 @@ Brier macro, 78 líneas multi-ramal (las 77 con ≥ 3 recorridos):
 
 | fuente | Brier | logloss |
 |---|---|---|
-| A 1/n | 0,1717 [0,161; 0,181] | 0,748 |
-| B frecuencia de grupo | 0,1677 | 0,503 |
-| C prior crudo | 0,1753 | 0,872 |
-| E prior mezclado | 0,1651 [0,155; 0,174] | 0,734 |
-| D oráculo | 0,0998 | 0,670 |
+| A 1/n | 0,1715 [0,161; 0,181] | 0,745 |
+| B frecuencia de grupo | 0,1676 | 0,503 |
+| C prior crudo | 0,1739 | 0,867 |
+| E prior mezclado | 0,1641 [0,154; 0,173] | 0,730 |
+| D oráculo | 0,1002 | 0,673 |
 | Acal (1/n calibrado, sin prior) | 0,1606 | 0,487 |
-| Ccal (prior calibrado) | 0,1542 | 0,474 |
-| Dcal | 0,0831 | 0,289 |
+| Ccal (prior calibrado) | 0,1528 | 0,471 |
+| Dcal | 0,0834 | 0,290 |
 
 Criterio D.3:
 
 | | 78 líneas (principal; 77 con ≥ 3) | 129 líneas (85 con ≥ 3) |
 |---|---|---|
-| (i) brecha A → D cerrada por E | **9,1 % [6,1; 13,0]** | 8,6 % [5,6; 12,3] (las 129 juntas: 8,2 %) |
-| brecha cerrada por C crudo | −5,0 % [−13,2; 2,0] | −4,7 % |
-| calibradas (Ccal contra Acal, techo Dcal) | 8,2 % [4,3; 12,3] | 7,8 % |
-| Acal solo (sin prior) | 15,4 % [11,0; 19,8] | 16,2 % |
-| (ii) ΔPrec(120) / ΔCob(120), E − A, ponderadas | +0,76 pp [0,52; 1,04] / +1,03 pp [0,72; 1,45]: cumple | +0,69 / +0,94: cumple |
+| (i) brecha A → D cerrada por E | **10,4 % [7,1; 14,8]** | 9,8 % [6,6; 14,1] (las 129 juntas: 9,3 %) |
+| brecha cerrada por C crudo | −3,3 % [−10,8; 3,9] | −3,1 % |
+| calibradas (Ccal contra Acal, techo Dcal) | 10,1 % [6,1; 14,6] | 9,7 % |
+| Acal solo (sin prior) | 15,4 % [10,9; 19,8] | 16,1 % |
+| (ii) ΔPrec(120) / ΔCob(120), E − A, ponderadas | +0,80 pp [0,56; 1,08] / +1,25 pp [0,80; 1,88]: cumple | +0,73 / +1,14: cumple |
 | (iii) líneas que empeoran > 0,01 de Brier con E | 0 de 78 (22 mejoran > 0,01): cumple | 0 de 129 |
 
 Las 51 líneas de un solo ramal dan E = A exacto (no hay prior); solo diluyen el macro.
 
-**Veredicto según el criterio fijado: se descarta** (brecha < 10 %). Es por poco: el IC cruza el 10 % y queda lejos del 25 %, así que «sigue» está descartado; la duda es solo entre descartar y la zona intermedia. En las 14 líneas × 4 días daba 5,7 % [0,9; 12,2].
+**Veredicto según el criterio fijado: no cumple** (`e1_analisis.py`). Con G1 la brecha principal queda en 10,4 % [7,1; 14,8] (con G2 era 9,1 %): el punto pasa apenas el 10 % y el IC cruza el 10 % y queda lejos del 25 %, así que «sigue» está descartado; la duda es solo entre descartar y la zona intermedia. En las 14 líneas × 4 días (G2) daba 5,7 % [0,9; 12,2].
 
 Lo que explica el resultado:
-- El prior tiene información (Ccal le gana a Acal por 0,0063 de Brier) pero crudo está mal calibrado: pone p ≈ 0,01 a 335 mil casos que pasan el 20 % de las veces; con C crudo 21 de 78 líneas empeoran > 0,01.
-- Calibrar solo el 1/n, sin prior, cierra más brecha que el prior sin calibrar (Acal 15 % contra E 9 %). Sin calibrar, el grupo «viene» recibe p = 1 y pasa el 87 %.
-- Cabeceras (229 paradas): E empeora, brecha −22 % [−44; −8]; resto +11 %. Brier A 0,199 contra 0,169 en el resto.
+- El prior tiene información (Ccal le gana a Acal por 0,0078 de Brier; 0,0063 con G2) pero crudo está mal calibrado: pone p ≈ 0,01 a 335 mil casos que pasan el 20 % de las veces (G2); con C crudo 22 de 78 líneas empeoran > 0,01.
+- Calibrar solo el 1/n, sin prior, cierra más brecha que el prior sin calibrar (Acal 15 % contra E 10 %). Sin calibrar, el grupo «viene» recibe p = 1 y pasa el 87 %.
+- Cabeceras (229 paradas): E empeora, brecha −29 % [−56; −11] (G2: −22 %); resto +13 %. Brier A 0,199 contra 0,169 en el resto.
 - Coches que ya revelaron su ramal: el prior lo ignora (C 0,212 contra A 0,181; E +0,007, el IC cruza 0).
 - Tramo exclusivo: brecha 12 %; tronco compartido: −1 %. Divergencia a 2–5 km: 17 %.
 - Coche que ya pasó: 1,2 % de V; todas las fuentes sin calibrar le dan p ≈ 0,96 y vuelve a pasar el 0,3 %.

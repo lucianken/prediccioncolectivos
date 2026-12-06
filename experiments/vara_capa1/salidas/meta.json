@@ -2,5 +2,22 @@
  "B": 1000,
  "lineas": 129,
  "multi": 87,
- "unicas": 42
+ "unicas": 42,
+ "e1": "C:\\Users\\LK\\Documents\\Dondeestaelbondi\\prediccion colectivos\\data\\ml\\replay\\metricas_v2\\e1_g1",
+ "enr": "C:\\Users\\LK\\Documents\\Dondeestaelbondi\\prediccion colectivos\\data\\ml\\vara_capa1_g1\\enr",
+ "geometria": {
+  "recorridos": {
+   "dir": "C:\\Users\\LK\\Documents\\Dondeestaelbondi\\prediccion colectivos\\data\\ml\\recorridos\\89bdc9c\\line_shapes",
+   "sha256": "9ffc6b9ed2e355be55bfbb59e028a74705b03608e4909bb44b076a46bcd737bb",
+   "repo": "proyectoconsola",
+   "commit": "89bdc9c886ebe40e44838779b6a083d10c47dd27"
+  },
+  "export": {
+   "dir": "C:\\Users\\LK\\Documents\\Dondeestaelbondi\\prediccion colectivos\\data\\ml\\export\\path_v4_l1_s1",
+   "model_version": "path_v4_l1_s1",
+   "lines_sha256": "2f7ea45156b13d746270e197a5c402327ad2ec958af96562f15c06ad657d9724",
+   "onnx_sha256": "088d423d270d53f6eda3c2b09b1f521bbb33c954250f794bc39b3fdd85258e7a",
+   "reshaped_from": null
+  }
+ }
 }

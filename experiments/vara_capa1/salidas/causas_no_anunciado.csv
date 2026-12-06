@@ -1,28 +1,28 @@
 conj,lineas,causa,grupo,descripcion,aporte micro (pp),% del no anunciado micro
-2-15,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"8.0 [6.6, 9.5]",96.1
-2-15,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.2]",2.0
-2-15,todas,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.2]",1.9
+2-15,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"8.0 [6.5, 9.4]",96.0
+2-15,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.2]",2.1
+2-15,todas,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.2]",1.8
 2-15,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"10.9 [9.3, 12.8]",96.6
-2-15,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",1.7
+2-15,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",1.8
 2-15,multi-ramal,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.3]",1.6
-2-15,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"1.5 [1.0, 2.1]",87.8
-2-15,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.1, 0.2]",6.5
+2-15,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"1.5 [1.0, 2.1]",87.7
+2-15,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.1, 0.2]",6.7
 2-15,un recorrido,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.1 [0.0, 0.2]",5.6
-15-40,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"12.2 [10.1, 14.5]",98.5
-15-40,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.1, 0.2]",1.2
+15-40,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"12.3 [10.0, 14.6]",98.5
+15-40,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.2]",1.2
 15-40,todas,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.0 [0.0, 0.0]",0.3
-15-40,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"17.1 [14.5, 19.9]",98.7
-15-40,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",1.0
+15-40,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"17.2 [14.6, 19.8]",98.7
+15-40,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",1.1
 15-40,multi-ramal,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.0 [0.0, 0.1]",0.2
-15-40,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"1.7 [1.2, 2.2]",94.2
+15-40,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"1.7 [1.2, 2.3]",94.2
 15-40,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.0, 0.1]",4.6
 15-40,un recorrido,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.0 [0.0, 0.0]",1.3
-<2,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"3.4 [2.5, 4.8]",91.2
+<2,todas,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"3.4 [2.4, 4.7]",91.2
 <2,todas,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.3]",4.7
 <2,todas,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.3]",4.1
-<2,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"4.6 [3.3, 6.7]",92.3
+<2,multi-ramal,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"4.6 [3.3, 6.5]",92.4
 <2,multi-ramal,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.2 [0.1, 0.4]",4.2
-<2,multi-ramal,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.3]",3.5
-<2,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"0.7 [0.4, 1.3]",77.3
-<2,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.0, 0.3]",10.8
-<2,un recorrido,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.1 [0.0, 0.3]",11.9
+<2,multi-ramal,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.2 [0.1, 0.3]",3.4
+<2,un recorrido,ramal,ramal,el recorrido ex post sirve la parada (pD = 1): P < 1 por no saber el ramal,"0.7 [0.4, 1.2]",77.3
+<2,un recorrido,oraculo_0,no-ramal,el recorrido ex post del ping no la sirve (pD = 0) y pasa igual,"0.1 [0.0, 0.3]",10.6
+<2,un recorrido,sin_ex_post,sin ex post,sin recorrido ex post (pD NaN),"0.1 [0.0, 0.3]",12.1

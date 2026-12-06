@@ -1,64 +1,64 @@
 m48 grupos 62
-1 62 34|Liniers 61 s 62
-2 62 12|Palermo 51 s 113
-3 62 98|Once 139 s 140
-4 62 12|Puente Pueyrredón 39 s 152
-5 62 21|La Noria 62 s 202
-6 62 180|Kilómetro 29 68 s 220
-7 62 188|Cruce de Lomas 41 s 243
-8 62 28|La Noria 44 s 264
-9 62 64|Barrancas de Belgrano 28 s 271
-10 62 29|La Boca 29 s 300
-11 62 28|Ciudad Universitaria 36 s 300
-12 62 98|Villa España 28 s 329
-13 62 21|Liniers 34 s 334
-14 62 110|Facultad de Derecho 26 s 355
-15 62 110|Villa Martelli 27 s 360
-16 62 100|Retiro 27 s 382
-17 62 15|Puente Alsina 39 s 400
-18 62 9|Retiro 32 s 414
-19 62 9|Villa Caraza 34 s 434
-20 62 28|Retiro 34 s 448
-21 62 85|Ciudadela Norte 33 s 467
-22 62 85|Balneario Quilmes 31 s 479
-23 62 180|Caballito 31 s 498
-24 62 21|Tigre 27 s 505
-25 62 113|San Justo 21 s 519
-26 62 33|San José 27 s 532
-27 62 98|Wilde 29 s 547
-28 62 194|Once 26 s 558
-29 62 21|Fábrica Ford 24 s 571
-30 62 33|Ciudad Universitaria 26 s 584
-31 62 113|Barrancas de Belgrano 20 s 591
-32 62 29|Olivos 16 s 600
-33 62 169|Congreso y Cabildo 20 s 611
-34 62 181|Ramos Mejía 19 s 619
-35 62 4|Lomas del Mirador 18 s 629
-36 62 188|Plaza Italia 22 s 642
-37 62 127|San Cristóbal 18 s 646
-38 62 181|Boedo 19 s 661
-39 62 169|Remedios de Escalada 17 s 664
-40 62 20|Cruce de Lomas 16 s 676
-41 62 7|Retiro 15 s 679
-42 62 62|Constitución 13 s 690
-43 62 100|Lanús 15 s 694
-44 62 127|Villa Hidalgo 14 s 704
-45 62 46|San Justo 11 s 705
-46 62 28|Barrio Hernández 9 s 714
-47 62 114|Puente La Noria 11 s 715
-48 62 20|Retiro 12 s 727
-49 62 197|Once 16 s 730
-50 62 114|Barrancas de Belgrano 9 s 736
-51 62 46|La Boca 8 s 738
-52 62 47|Autódromo 8 s 746
-53 62 197|Retiro 15 s 751
-54 62 47|Chacarita 8 s 754
-55 62 88|Once 9 s 760
-56 62 98|Quilmes 8 s 761
-57 62 29|Parque Sarmiento 6 s 766
-58 62 180|Puerto Madero 4 s 766
-59 62 197|Rotonda de Apargatas 3 s 769
-60 62 15|Pacheco 3 s 772
-61 62 197|Rotonda de Alpargatas 7 s 773
-62 62 15|Benavidez 2 s 774
-listo 774
+1 62 34|Liniers 103 s 105
+2 62 12|Palermo 70 s 175
+3 62 12|Puente PueyrredÃ³n 58 s 233
+4 62 98|Once 289 s 291
+5 62 21|La Noria 81 s 314
+6 62 188|Cruce de Lomas 66 s 380
+7 62 180|KilÃ³metro 29 108 s 399
+8 62 64|Barrancas de Belgrano 41 s 440
+9 62 28|La Noria 66 s 446
+10 62 29|La Boca 44 s 490
+11 62 28|Ciudad Universitaria 55 s 495
+12 62 98|Villa EspaÃ±a 40 s 535
+13 62 21|Liniers 48 s 538
+14 62 110|Facultad de Derecho 39 s 574
+15 62 110|Villa Martelli 40 s 577
+16 62 100|Retiro 39 s 612
+17 62 15|Puente Alsina 52 s 630
+18 62 9|Retiro 44 s 657
+19 62 9|Villa Caraza 46 s 675
+20 62 28|Retiro 51 s 708
+21 62 85|Ciudadela Norte 46 s 721
+22 62 85|Balneario Quilmes 44 s 752
+23 62 180|Caballito 45 s 766
+24 62 21|Tigre 39 s 791
+25 62 113|San Justo 29 s 795
+26 62 33|San JosÃ© 39 s 830
+27 62 98|Wilde 42 s 837
+28 62 194|Once 39 s 869
+29 62 21|FÃ¡brica Ford 36 s 873
+30 62 113|Barrancas de Belgrano 27 s 900
+31 62 33|Ciudad Universitaria 35 s 904
+32 62 29|Olivos 22 s 922
+33 62 169|Congreso y Cabildo 26 s 930
+34 62 181|Ramos MejÃ­a 25 s 947
+35 62 4|Lomas del Mirador 24 s 954
+36 62 127|San CristÃ³bal 24 s 979
+37 62 188|Plaza Italia 32 s 980
+38 62 169|Remedios de Escalada 23 s 1002
+39 62 181|Boedo 25 s 1003
+40 62 20|Cruce de Lomas 21 s 1023
+41 62 47|Chacarita 32 s 1035
+42 62 47|AutÃ³dromo 31 s 1054
+43 62 7|Retiro 19 s 1054
+44 62 62|ConstituciÃ³n 18 s 1072
+45 62 100|LanÃºs 20 s 1074
+46 62 46|San Justo 14 s 1088
+47 62 127|Villa Hidalgo 18 s 1089
+48 62 28|Barrio HernÃ¡ndez 12 s 1101
+49 62 114|Puente La Noria 15 s 1103
+50 62 20|Retiro 16 s 1119
+51 62 197|Once 22 s 1123
+52 62 114|Barrancas de Belgrano 11 s 1130
+53 62 46|La Boca 9 s 1133
+54 62 88|Once 9 s 1142
+55 62 197|Retiro 16 s 1146
+56 62 98|Quilmes 8 s 1149
+57 62 29|Parque Sarmiento 6 s 1152
+58 62 180|Puerto Madero 4 s 1154
+59 62 197|Rotonda de Apargatas 3 s 1157
+60 62 197|Rotonda de Alpargatas 7 s 1159
+61 62 15|Pacheco 3 s 1160
+62 62 15|Benavidez 2 s 1161
+listo 1161

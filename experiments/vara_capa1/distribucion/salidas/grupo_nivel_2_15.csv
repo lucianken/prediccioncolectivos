@@ -1,0 +1,4 @@
+nivel,lineas,share_filas,share_pasos,share_fantasma_v0,share_fantasma_orac,share_noan_v0,share_noan_orac,share_brier_v0,share_brier_orac,share_error_total_v0,exceso_error_total_pp,fantasma_v0_%,noan_v0_%_pasos
+compartido,74,62.869,58.313,79.444,68.644,69.414,58.374,78.521,68.186,73.083,14.77,15.026,21.13
+separable,4,4.129,4.179,3.959,3.687,4.532,4.66,4.133,3.422,4.323,0.144,10.722,19.252
+unico,51,33.002,37.508,16.597,27.669,26.054,36.966,17.346,28.392,22.595,-14.913,4.913,12.33

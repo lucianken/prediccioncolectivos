@@ -197,6 +197,7 @@ def num(punto, draws):
 
 
 def main():
+    global E1, ENR, DATA, OUT
     ap = argparse.ArgumentParser()
     ap.add_argument("--B", type=int, default=1000)
     ap.add_argument("--reusar", action="store_true", help="no recalcular las sumas (<data>/sumas_*.parquet)")
@@ -205,7 +206,6 @@ def main():
     ap.add_argument("--data", default=str(DATA))
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
-    global E1, ENR, DATA, OUT
     E1, ENR, DATA, OUT = Path(a.e1), Path(a.enr), Path(a.data), Path(a.out)
     S, P, CAL = cargar() if a.reusar else acumular()
     OUT.mkdir(exist_ok=True)
