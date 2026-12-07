@@ -1,0 +1,39 @@
+{
+ "brier_macro_F_menor_A_con_IC": false,
+ "fantasma_no_anunciado_no_empeoran": {
+  "fantasma macro": true,
+  "fantasma micro": true,
+  "no_anunciado macro": true,
+  "no_anunciado micro": true
+ },
+ "ninguna_linea_empeora_brier_mas_de_0.01": false,
+ "peor_linea": "151",
+ "peor_linea_brier_F-A": 0.09655575139831857,
+ "lineas_que_empeoran_mas_de_0.01": [
+  "4",
+  "9",
+  "12",
+  "20",
+  "29",
+  "31",
+  "34",
+  "42",
+  "55",
+  "57",
+  "61",
+  "62",
+  "78",
+  "93",
+  "96",
+  "114",
+  "117",
+  "151",
+  "152",
+  "164",
+  "176",
+  "181",
+  "194",
+  "195"
+ ],
+ "sigue": false
+}
