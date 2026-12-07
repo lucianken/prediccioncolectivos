@@ -1,6 +1,6 @@
 # prediccion-colectivos
 
-Predicción de ETA de colectivos AMBA: grabador en la NUC → NDJSON diarios → pipeline v2 (Python, RTX 3080) → modelo por tramos `.onnx` → proyectoconsola (producción: `path_v4_l1_s1`, 129 líneas).
+Predicción de ETA de colectivos AMBA: grabador en la NUC → NDJSON diarios → pipeline v2 (Python, RTX 3080) → modelo por tramos `.onnx` → proyectoconsola (producción: `path_v4_l1_s1_r20261205` desde 2026-12-05, mismo checkpoint que `path_v4_l1_s1` reexportado con los recorridos del 2026-12-05; 129 líneas).
 
 ## Documento rector
 `ARQUITECTURA.md` manda sobre cualquier otro doc: objetivo, reglas, datos, pipeline, asignación, varas de medida, estado de producción, cómo correr y pendientes priorizados (§11).
@@ -19,7 +19,7 @@ Resultados y registros de error: `RESULTADOS.md`. Historia y diseños abandonado
 - proyectoconsola: sirve el `.onnx` y es la fuente de shapes (`proyectoconsola/data/line_shapes/`).
 
 ## Mapa
-- `prediccion/v2/`: pipeline de dataset (la asignación la importa de `red`). `prediccion/train_path.py`, `eval.py`, `replay/`: entrenamiento, evaluación y vara de producto. `prediccion/scripts/run_v*.py`: lanzadores.
+- `prediccion/v2/`: pipeline de dataset (la asignación la importa de `red`). `prediccion/train_path.py`, `eval.py`, `replay/`: entrenamiento, evaluación y replay (base de la verdad de cruce firme; su vara de producto del titular está superada desde 2026-12-03: la vara vigente es ARQUITECTURA §5, por capas). `prediccion/scripts/run_v*.py`: lanzadores.
 - `prediccion/INFERENCIA_PATH.md`: contrato de inferencia (modelo → app). `prediccion/SHAPES_PIPELINE.md`: shapes.
 - `prediccion/label_map/`: `scan_suffix_changes.py` y `apply_scan_results.py`, herramienta para cuando cambia la flota (el scan tiene fechas fijas de julio 2026: ajustarlas antes de reusarlo).
 - `grabador/`, `grabador_cuandosubo/`: captura de la API CABA y de CuandoSubo.

@@ -1,6 +1,6 @@
 # Prior de ramal por cabecera (2026-11-27)
 
-> Vigente: etapas 0, 1, 2, 2b, prior causal y Métricas v2 E0–E2 (miden ramal o P por coche). Superadas: 5a y 5a-bis. Vara vigente: ARQUITECTURA §5, «Vara por capas». Planes anteriores archivados en `docs_old/vara_titular_2026-12/prior_ramal/`.
+> Vigente: etapas 0, 1, 2, 2b y prior causal (miden ramal por coche); Métricas v2 E1 (G1, P por coche), **medida sobre ETA 0–40 min, no sobre el conjunto vigente 2–15 de la capa 1: re-medición en 2–15 en curso (2026-12-06)**; en E1, M2 / M3 y los puntos de «Lo que explica el resultado» salvo cabeceras conservan cifras de G2. E2 vale solo por el signo: sigue con G2 (base 9,1 %), no re-corrida. Superadas: E0 (vara del titular: solo verificó que las métricas nuevas cierran con las viejas), 5a y 5a-bis. Vara vigente: ARQUITECTURA §5, «Vara por capas». Planes anteriores archivados en `docs_old/vara_titular_2026-12/prior_ramal/`.
 
 Pregunta: el ramal del próximo coche que sale de una cabecera, ¿es predecible con información de tiempo real a nivel línea/cabecera (no por coche)? Medición; no se entrenó ningún modelo del pipeline ni se tocó la app.
 
@@ -80,7 +80,7 @@ La ganancia de la secuencia se mantiene con una etiqueta independiente del pipel
 ## Salvedades
 - El contexto del prior (ramales de los despachos anteriores) son etiquetas ex post. En tiempo real, el ramal de un coche que salió hace 3–4 min también es desconocido hasta que pasa por un tramo exclusivo o llega el dato de CuandoSubo. Habría que encadenarlo: un coche adelante que se resuelve informa al de atrás. Esto no se midió. Por eso el resultado es el techo con contexto conocido, no un desempeño en producción.
 - Los despachos con `start_unknown = 1` quedan fuera de la secuencia: en 42 (39 % desconocido) y 151 (23 %) la cadena tiene huecos (tratados como "sin dato" cuando el hueco > 90 min; huecos cortos no se detectan, el despacho anterior pasa a ser el siguiente conocido).
-- 39: la etiqueta ex post del ramal A es la menos confiable (A no tiene tramo exclusivo, 74 % de acuerdo con CS en ese ramal según `ramal_persistencia_39`); acá el acuerdo global ex post–CS es 0.94 en 3 días de verificación nuevos.
+- 39: la etiqueta ex post del ramal A es la menos confiable (A no tiene tramo exclusivo); acá el acuerdo global ex post–CS es 0.94 en estos días. Cifra vigente de la 39 (`verdad_39/README.md`, mapeo verificado 2026-12-06): acuerdo 0,959 en 112 287 viajes; de los A según CS el ex post acierta 0,973, y de lo que el ex post llama A CS confirma 0,895. El 74 % de A de `ramal_persistencia_39` (3 días) es dato viejo, superado.
 - En 107 el ramal B solo existe en un sentido; en 168 la cabecera de Puente Saavedra y la de San Isidro tienen un solo ramal (trivial). La "cabecera" es el origen del shape; coches con ramal conocido por cabecera distinta no están en la medición.
 - Test de 30 días con feriado del 10-12 tratado como domingo; no hay ajuste fino de feriados ni de cambios de servicio. 151 muestra deriva train → test.
 - Las medias por franja con n < 300 (noches) son ruidosas.
@@ -307,7 +307,7 @@ Tabla por línea de qué granularidad rinde más: `etapa2b_lineas.csv` (mejor me
 
 ## Etapa 1 (2026-12-01)
 
-Prior causal extendido a las 78 líneas con cabecera multi-ramal de la etapa 0 (`etapa0_lineas.csv`; 129 líneas del export `path_v4_l1_s1`: 51 `unico`, 4 `separable`, 74 `compartido`). Medición; no se entrenó nada del pipeline ni se tocó la app.
+Prior causal extendido a las 78 líneas con cabecera multi-ramal de la etapa 0 (`etapa0_lineas.csv`; 129 líneas del export `path_v4_l1_s1`: 51 `unico`, 4 `separable`, 74 `compartido`). `unico` = ninguna cabecera de la que salga más de un ramal (incluye líneas con 2 ramales en cabeceras distintas); no es el conjunto «un recorrido» de la capa 1 (`vara_capa1/INFORME.md`: 42 líneas con `n_ramales` = 1). Medición; no se entrenó nada del pipeline ni se tocó la app.
 
 ### Qué se corrió
 - Código: `causal/eventos.py`, `modelo.py`, `evalua.py` ahora reciben `--lines` (lista o `etapa0`) y `--out`; sin argumentos hacen lo de antes (14 líneas, mismas carpetas). `modelo.py` suma `--workers` (por cabecera) y `--no-cadena`. Nuevo `causal/resumen_etapa1.py`. Reglas de red: `geo_assign`/`label_map` importadas de `red` 0.2.0, sin copias.
@@ -321,7 +321,7 @@ Prior causal extendido a las 78 líneas con cabecera multi-ramal de la etapa 0 (
 |---|---|---|---|---|---|---|---|
 | 0 | 0.596 / 0.794 | 0.717 / 0.630 | 0.635 / 0.723 | 43 % / 33 % | 5 % | **44 de 78** | 20 |
 | 120 | 0.596 / 0.794 | 0.717 / 0.630 | 0.639 / 0.719 | 46 % / 36 % | 8 % | **44 de 78** | 22 |
-| 300 | 0.596 / 0.794 | 0.717 / 0.630 | 0.645 / 0.713 | 49 % / 40 % | 13 % | **48 de 78** | 23 |
+| 300 | 0.596 / 0.794 | 0.717 / 0.630 | 0.645 / 0.713 | 49 % / 40 % | 13 % (vale 12,2 %, ver abajo) | **48 de 78** | 23 |
 | 600 | 0.596 / 0.794 | 0.717 / 0.630 | 0.651 / 0.705 | 54 % / 45 % | 17 % | **48 de 78** | 27 |
 | 1200 | 0.596 / 0.794 | 0.717 / 0.630 | 0.659 / 0.695 | 60 % / 52 % | 26 % | **52 de 78** | 33 |
 | 2400 | 0.596 / 0.794 | 0.717 / 0.630 | 0.676 / 0.678 | 71 % / 66 % | 41 % | **59 de 78** | 40 |
@@ -329,7 +329,7 @@ Prior causal extendido a las 78 líneas con cabecera multi-ramal de la etapa 0 (
 El techo (ex post) le gana a freq por ≥ 0,05 de logloss en 65 de las 78 líneas: en las otras 13 no hay problema que resolver (un ramal domina la cabecera; 68, 88, 151 y 163 son degeneradas: el ex post ve un solo ramal o el techo pierde contra freq). De esas 65, el causal le gana por ≥ 0,05 en 48 a D = 300 s (mediana de recuperación del techo 0,58).
 Por nivel (D = 300): `separable` 2 de 4 (106 y 107; 62 y 64 casi no tienen problema: freq ya 0,80 y 0,86); `compartido` 46 de 74. Por cantidad de ramales de la cabecera mayor: 2 ramales 20 de 45, 3 ramales 8 de 13, 4 o más 20 de 20 (donde hay más para ganar).
 Con D = 2400 s el causal le gana a freq en 59 líneas: las 11 que se suman respecto de D = 300 (50, 51, 78, 85, 100, 101, 113, 150, 164, 179, 185) son de ramal que se revela tarde (troncal compartida larga); para ellas el prior causal solo sirve para coches ya avanzados, no recién salidos.
-La revelación del propio coche es lenta: solo 12 % de las salidas tiene el ramal revelado a 5 min y 41 % a 40 min (D = 2400 s); 70 % se revela alguna vez en la ventana de 100 min. Con revelación ≥ 50 % a 5 min: 24, 105, 95, 106, 62, 161, 64 y la 88 (degenerada). 8 líneas no revelan casi nunca (< 30 %: 31, 33, 47, 15, 59, 160, 114, 68).
+La revelación del propio coche es lenta: solo 12,2 % de las salidas tiene el ramal revelado a 5 min (cifra de `../ramal_bayes/INFORME.md`, regla dura; este texto decía 12 % y la tabla 13 %, corregido 2026-12-06) y 41 % a 40 min (D = 2400 s); 70 % se revela alguna vez en la ventana de 100 min. Con revelación ≥ 50 % a 5 min: 24, 105, 95, 106, 62, 161, 64 y la 88 (degenerada). 8 líneas no revelan casi nunca (< 30 %: 31, 33, 47, 15, 59, 160, 114, 68).
 
 ### Tabla por línea (D = 300 s; acc / logloss; n = salidas de test; rec = fracción de la ganancia de logloss del techo recuperada; rev = % de coches con ramal propio revelado a 5 min / alguna vez)
 
@@ -423,7 +423,7 @@ Tablas completas por D, ambiguo (propio coche aún sin revelar), calibración y 
 - Solo modo `token`; falta `cadena` en las líneas nuevas (en las 14 anteriores era peor o igual).
 
 ### Veredicto
-**Sigue:** a D = 300 s el prior causal le gana a freq por ≥ 0,05 de logloss en 48 de las 78 líneas con cabecera multi-ramal (59 a D = 2400 s), recuperando ~49 % de la ganancia de logloss del techo (acc 0.596 → 0.645, techo 0.717); el cuello es la revelación tardía del propio coche (12 % a 5 min), no el prior.
+**Sigue:** a D = 300 s el prior causal le gana a freq por ≥ 0,05 de logloss en 48 de las 78 líneas con cabecera multi-ramal (59 a D = 2400 s), recuperando ~49 % de la ganancia de logloss del techo (acc 0.596 → 0.645, techo 0.717); el cuello es la revelación tardía del propio coche (12,2 % a 5 min), no el prior.
 
 ---
 
@@ -569,6 +569,8 @@ Filas `data/ml/replay/metricas_v2/e1_g1/` y pC de `data/ml/replay/recorrido_g1/`
 
 Replay `base` sin tocar `core.py` (envuelve `truth_at` y `build_list`): en 39 × 09-15 las 19 544 filas listadas son idénticas a las de 5a (ETA, paso, ya pasó, no verificable). Costo: 90 s la primera línea-día; 14 × 4 en ~35 min con 2 procesos; 129 líneas × 4 días (09-15, 09-16, 09-19, 10-04) en unas 3–4 h de cómputo con 3.
 
+**Población: V con ETA ≤ 40 min (H = 2400 s, `e1_analisis.py`): incluye la franja < 2 min y 15–40, no es el conjunto vigente 2–15 de la capa 1. Las brechas de abajo (10,4 % del prior, 15,4 % de calibrar 1/n) valen para esa población; re-medición en 2–15 en curso (2026-12-06).** En 2–15 v0 ya está calibrada en sus valores intermedios (`vara_capa1/INFORME.md`).
+
 Fuentes: A = 1/n; B = frecuencia por grupo × banda de ETA; C = prior causal crudo; D = oráculo de ramal ex post; E = λ·C + (1 − λ)·A con λ por línea encogido (global ≈ 0,51); Acal / Ccal / Dcal = calibración isotónica por grupo × banda. B, E y las calibradas se ajustan en los otros 3 días. Antes de ver resultados se fijó E como prior principal para (i) y (iii), y (ii) con Prec / Cob ponderadas por p (la lista «todos» es la misma para cualquier fuente).
 
 Brier macro, 78 líneas multi-ramal (las 77 con ≥ 3 recorridos):
@@ -595,9 +597,9 @@ Criterio D.3:
 | (ii) ΔPrec(120) / ΔCob(120), E − A, ponderadas | +0,80 pp [0,56; 1,08] / +1,25 pp [0,80; 1,88]: cumple | +0,73 / +1,14: cumple |
 | (iii) líneas que empeoran > 0,01 de Brier con E | 0 de 78 (22 mejoran > 0,01): cumple | 0 de 129 |
 
-Las 51 líneas de un solo ramal dan E = A exacto (no hay prior); solo diluyen el macro.
+Las 51 líneas `unico` de la etapa 0 (sin cabecera multi-ramal; no son las 42 de «un recorrido» de la capa 1) dan E = A exacto (no hay prior); solo diluyen el macro.
 
-**Veredicto según el criterio fijado: no cumple** (`e1_analisis.py`). Con G1 la brecha principal queda en 10,4 % [7,1; 14,8] (con G2 era 9,1 %): el punto pasa apenas el 10 % y el IC cruza el 10 % y queda lejos del 25 %, así que «sigue» está descartado; la duda es solo entre descartar y la zona intermedia. En las 14 líneas × 4 días (G2) daba 5,7 % [0,9; 12,2].
+**Veredicto según el criterio fijado: no cumple** (`e1_analisis.py`; sobre ETA 0–40 min, re-medición en 2–15 en curso). Con G1 la brecha principal queda en 10,4 % [7,1; 14,8] (con G2 era 9,1 %): el punto pasa apenas el 10 % y el IC cruza el 10 % y queda lejos del 25 %, así que «sigue» está descartado; la duda es solo entre descartar y la zona intermedia. En las 14 líneas × 4 días (G2) daba 5,7 % [0,9; 12,2].
 
 Lo que explica el resultado:
 - El prior tiene información (Ccal le gana a Acal por 0,0078 de Brier; 0,0063 con G2) pero crudo está mal calibrado: pone p ≈ 0,01 a 335 mil casos que pasan el 20 % de las veces (G2); con C crudo 22 de 78 líneas empeoran > 0,01.
@@ -607,7 +609,7 @@ Lo que explica el resultado:
 - Tramo exclusivo: brecha 12 %; tronco compartido: −1 %. Divergencia a 2–5 km: 17 %.
 - Coche que ya pasó: 1,2 % de V; todas las fuentes sin calibrar le dan p ≈ 0,96 y vuelve a pasar el 0,3 %.
 
-M3 (129 líneas, macro, sin ponderar): todos los visibles Prec(∞) 76,4 %, Prec(120) 53,1 %, Cob(∞) 93,2 %, Cob(120) 84,3 %, Chamfer anunciado → paso 143 s y paso → anunciado 68 s; los 5 de hoy 79,3 / 57,5 / 91,1 / 82,6 %, 140 / 73 s. El 6,8 % de los pasos ≤ 10 min de coches visibles no está en V (la asignación no les ve la parada por delante) y el 0,9 % de los pasos es de coches sin ping vigente. M2 por banda de ETA anunciada (78 líneas, todos los visibles, MAE macro): 0–3 min 52 s, 3–7 82 s, 7–15 120 s, 15–40 163 s. Estratos y cabeceras: `salidas/e1_resultados_78.md` y `e1_resultados_todas.md`; por línea `e1_por_linea_*.csv`.
+M3 y M2 (cifras de G2, no re-corridas; 129 líneas, macro, sin ponderar): todos los visibles Prec(∞) 76,4 %, Prec(120) 53,1 %, Cob(∞) 93,2 %, Cob(120) 84,3 %, Chamfer anunciado → paso 143 s y paso → anunciado 68 s; los 5 de hoy 79,3 / 57,5 / 91,1 / 82,6 %, 140 / 73 s. El 6,8 % de los pasos ≤ 10 min de coches visibles (G2) no está en V (con G1: 8,4 % de los pasos con ETA ≤ 15 min en `vara_capa1/fuera_de_v/`, 8,7 % en 2–15 en `vara_capa1/INFORME.md`; mismo fenómeno, otro conjunto) (la asignación no les ve la parada por delante) y el 0,9 % de los pasos es de coches sin ping vigente. M2 por banda de ETA anunciada (78 líneas, todos los visibles, MAE macro): 0–3 min 52 s, 3–7 82 s, 7–15 120 s, 15–40 163 s. Estratos y cabeceras: `salidas/e1_resultados_78.md` y `e1_resultados_todas.md`; por línea `e1_por_linea_*.csv`.
 
 ### E2: robustez de la verdad (78 líneas, las 77 con ≥ 3 recorridos)
 

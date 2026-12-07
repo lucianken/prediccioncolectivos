@@ -4,10 +4,11 @@ Plan. Cada bloque del final («Orden de ejecución») se aprueba por separado.
 
 ## Estado (2026-12-06)
 
-- **Decisiones del usuario.** P1: G1 aprobado para días ≤ 2026-11-24. Regla única: cada medición usa los recorridos vigentes en la fecha del día medido (ARQUITECTURA §3). P2: los recorridos con vigencia por fecha van en `bondi/red` (pendiente; §3.3 queda como propuesta). Paradas agregadas el 2026-11-26 en 7, 102 y 106: no importa (sin tratamiento aparte). Archivo y borrado de §4 (~112 GB): autorizado, pero solo después de estas mediciones y de que termine `caballitos/` (34, 132, 42); hasta entonces no se archiva ni se borra nada.
+- **Decisiones del usuario.** P1: G1 aprobado para días ≤ 2026-11-24. Regla única: cada medición usa los recorridos vigentes en la fecha del día medido (ARQUITECTURA §3). P2: los recorridos con vigencia por fecha van en `bondi/red` (pendiente; §3.3 queda como propuesta). Paradas agregadas el 2026-11-26 en 7, 102 y 106: no importa (sin tratamiento aparte). Archivo y borrado de §4 (~112 GB): autorizado después de estas mediciones y de que termine `caballitos/` (34, 132, 42).
 - **§3.2 pasos 0–8 hechos.** Paso 0: commit 7b3a3f9 (+ arreglo de `global` en `vara_capa1/correr.py`). Pasos 1–2: 2026-12-05/06 (`recorrido_g1/`, `metricas_v2/e1_g1/`, `vara_capa1_g1/`). Pasos 3–7: 2026-12-06, código 0. Paso 8: informes, ARQUITECTURA §3/§5/§11, registro de error en RESULTADOS, 2026-12-06. Paso 9 (parte 2 de `fuera_de_v`) no se corre: queda marcada como G2. Salidas G2 previas en `data/ml/auditoria_g2_salidas/`.
 - Resultado: titular de la capa 1 casi igual (fantasma macro 14,9 → 14,8 %); 9 líneas cambian > 1 punto (`vara_capa1/INFORME.md`); E1 9,1 → 10,4 % (sigue «no cumple»); etapas 2 y 2b con las mismas conclusiones.
-- Pendiente de este plan: §4 (archivo y borrado, con la condición de arriba), §2 (código muerto), referencias de §5 que dependen del archivo.
+- **Borrado (2026-12-06, orden explícita del usuario):** se borraron 108 GB de datasets y resultados intermedios regenerables; ningún modelo, checkpoint, export ni archivo versionado. Queda ~1 GB de E1 y capa 1 con G2 (`data/ml/replay/metricas_v2/e1/` y `data/ml/vara_capa1/`), que se borra cuando termine `caballitos/`.
+- Pendiente de este plan: archivo de §4.1, borrado del ~1 GB de G2 al terminar `caballitos/`, §2 (código muerto), referencias de §5 que dependen del archivo.
 
 ## Problemas que motivan la auditoría
 
