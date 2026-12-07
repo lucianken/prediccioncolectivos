@@ -601,6 +601,35 @@ Las 51 líneas `unico` de la etapa 0 (sin cabecera multi-ramal; no son las 42 de
 
 **Veredicto según el criterio fijado: no cumple** (`e1_analisis.py`; sobre ETA 0–40 min, re-medición en 2–15 en curso). Con G1 la brecha principal queda en 10,4 % [7,1; 14,8] (con G2 era 9,1 %): el punto pasa apenas el 10 % y el IC cruza el 10 % y queda lejos del 25 %, así que «sigue» está descartado; la duda es solo entre descartar y la zona intermedia. En las 14 líneas × 4 días (G2) daba 5,7 % [0,9; 12,2].
 
+#### E1 en el conjunto vigente (2–15 min), 2026-12-07
+
+Las cifras de arriba son sobre ETA 0–40 min. La vara vigente (ARQUITECTURA §5) mide en el conjunto principal 2–15 min. `e1_analisis.py --conjunto 2-15` filtra las filas con `vara_capa1.capa1.asignar_conjunto` (en V por `eta0` = ETA del modelo − antigüedad del ping, 120 s < ETA ≤ 900 s; fuera de V por el paso real `tp`); verdad, ajuste en otros días y bootstrap sin cambios. Mismas filas G1. Salidas `metricas_v2/salidas/e1_resultados_{todas,78,14}_2-15.md` y `e1_resultados_todas_15-40.md` (más `e2_*` y `e1_por_linea_*`). Sin `--conjunto` la salida 0–40 se reproduce idéntica.
+
+Líneas con ≥ 3 recorridos, macro, [IC95]:
+
+| medida | 78 (77), 0–40 | 78 (77), 2–15 | 129 (85), 0–40 | 129 (85), 2–15 | 14, 0–40 | 14, 2–15 | 129 (85), 15–40 |
+|---|---|---|---|---|---|---|---|
+| Brier A | 0,1715 | 0,1220 | — | 0,1207 | — | — | 0,1947 |
+| (i) brecha cerrada por E | 10,4 % [7,1; 14,8] | **11,1 % [7,5; 15,8]** | 9,8 % [6,6; 14,1] | 10,4 % [6,9; 14,9] | 6,3 % [1,0; 12,9] | 7,8 % [1,2; 16,1] | 9,3 % [5,7; 14,2] |
+| E − A (Brier) | −0,0074 [−0,0108; −0,0049] | −0,0079 [−0,0113; −0,0052] | — | −0,0071 [−0,0103; −0,0047] | — | — | −0,0067 |
+| calibradas (Ccal contra Acal, techo Dcal) | 10,1 % [6,1; 14,6] | 10,7 % [6,3; 15,2] | 9,7 % | 9,9 % [5,9; 14,3] | 6,9 % | 8,5 % [0,7; 16,9] | 9,4 % |
+| E contra techo calibrado (Dcal) | 8,4 % | 10,4 % [7,1; 14,9] | 7,8 % | 9,7 % | 5,3 % | 7,4 % | 7,3 % |
+| Acal solo (calibrar v0, sin prior) | 15,4 % [10,9; 19,8] | **3,2 % [1,7; 4,9]** | 16,1 % | 3,0 % [1,3; 5,0] | 11,0 % | 2,1 % [−1,2; 5,0] | 16,9 % [11,2; 23,7] |
+| Acal − A (Brier) | −0,0110 | −0,0023 [−0,0036; −0,0012] | — | −0,0021 | — | — | −0,0122 |
+| (ii) ΔPrec120 / ΔCob120 ponderadas, E − A | +0,80 / +1,25 pp | +0,90 / +1,47 pp: cumple | +0,73 / +1,14 | +0,81 / +1,33: cumple | +0,88 / +0,85 | +1,15 / +1,03: cumple | +0,66 / 0 (*) |
+| (iii) líneas E peor > 0,01 | 0 de 78 | 0 de 78 (21 mejoran > 0,01) | 0 de 129 | 0 de 129 | 0 de 14 | 0 de 14 | 0 de 129 |
+| salida de `e1_analisis.py` | zona intermedia | zona intermedia | se descarta | zona intermedia | se descarta | se descarta | se descarta |
+
+(*) En 15–40 la Cob(120) no aplica: se cuenta sobre pasos ≤ 10 min. Celdas «—»: no se extrajeron de las salidas 0–40.
+
+Robustez en 2–15 (78, `e2_resultados_78_2-15.md`): la brecha E queda en 11,1 % con no verificable = 1 o = 0 y sin los que ya pasaron, 12,7 % con H = 20 min y 17,2 % solo en tramo exclusivo; ninguna línea empeora > 0,01 salvo 1 de 72 en tramo exclusivo. Cabeceras (228 paradas): E empeora, brecha −33 % [−73; −13]; resto +14,6 %.
+
+Lo que cambia con el conjunto: la brecha de E casi no se mueve (10,4 → 11,1 %), y la de Acal cae de 15 % a 3 %. La ganancia de calibrar el 1/n venía de afuera de 2–15: de la franja < 2 min (grupo «viene» con p = 1 que pasa el 87 %, coche que ya pasó) y de 15–40 (Acal 16,9 % ahí). Dentro de 2–15, el prior aporta lo mismo calibrado o no (Ccal contra Acal 10,7 %; E 11,1 %).
+
+**Veredicto en el conjunto vigente (2–15):**
+- **Calibración de v0 por grupo × banda (Acal): se descarta.** Cierra 3,2 % [1,7; 4,9] de la brecha (< 10 %); su ganancia en 0–40 era de las franjas que la vara deja aparte.
+- **Prior de cabecera mezclado (E): zona gris, no se adopta.** 11,1 % [7,5; 15,8] en las 78: IC > 0 y sin líneas que empeoren, pero el punto apenas pasa el 10 %, el IC cruza el 10 % y queda lejos del 25 %; en las 14 líneas da 7,8 % (se descarta). La salida de zona intermedia que fija D.3 («solo por línea con shrinkage») ya es E (λ por línea encogido): no hay versión más fina que medir con este prior. Empeora en cabeceras (−33 %). Mejora real pero chica: −0,008 de Brier contra 0,071 de brecha al oráculo.
+
 Lo que explica el resultado:
 - El prior tiene información (Ccal le gana a Acal por 0,0078 de Brier; 0,0063 con G2) pero crudo está mal calibrado: pone p ≈ 0,01 a 335 mil casos que pasan el 20 % de las veces (G2); con C crudo 22 de 78 líneas empeoran > 0,01.
 - Calibrar solo el 1/n, sin prior, cierra más brecha que el prior sin calibrar (Acal 15 % contra E 10 %). Sin calibrar, el grupo «viene» recibe p = 1 y pasa el 87 %.

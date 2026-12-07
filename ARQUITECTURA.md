@@ -256,7 +256,7 @@ Motivo del orden: el modelo está estancado en ~54–56 s de MAE y está en el p
 | 0 | **Arreglar las líneas débiles (prioridad máxima, decisión del usuario 2026-11-27)** | producto | sin empezar |
 | 0b | **Reentrenamiento con recorridos que cambiaron** | datos | problema para ver, sin resolver |
 | 1 | Piso del ETA por coche (experimento «gemelos») | medición | cerrado 2026-11-27: el modelo está en el piso |
-| 2 | Prior de ramal por cabecera | medición | etapas 0–2b y E1 hechas (E1 sobre ETA 0–40 min; re-medición en 2–15 en curso, 2026-12-06); 5a/5a-bis superadas; entra como prior del filtro de ramal (ítem 3) |
+| 2 | Prior de ramal por cabecera | medición | etapas 0–2b y E1 hechas; E1 en 2–15 (2026-12-07): prior mezclado E cierra 11,1 % [7,5; 15,8] de la brecha al oráculo (78 líneas), zona gris, no se adopta solo; calibrar v0 (Acal) 3,2 %, se descarta (`experiments/prior_ramal_cabecera/INFORME.md`, E1); 5a/5a-bis superadas; entra como prior del filtro de ramal (ítem 3) |
 | 3 | Vara de la capa 1 y servicio de identificación v1 (P calibrada, Σ p ≤ 1) | asignación | vara y línea de base v0 hechas 2026-12-03 (`experiments/vara_capa1/INFORME.md`); **siguiente**: servicio v1 con `p` del filtro de ramal (`experiments/ramal_bayes/`; capa 1 en curso en `ramal_bayes/capa1/`) |
 | 4 | Coche que ya pasó y sigue listado | asignación | medido con la vara superada; entra en la capa 1 (y = 0) |
 | 5 | Ritmo propio del coche | modelo | prioridad baja (margen ≤ ~2–7 s de MAE, resultado de 1) |

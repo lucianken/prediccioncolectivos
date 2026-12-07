@@ -9,7 +9,11 @@ Criterio fijado ANTES de mirar resultados:
   (iii) ninguna linea empeora mas de 0,01 de Brier (E contra A). Se descarta si la brecha < 10 %.
 Horizonte 40 min (20 min en E2). El que ya paso cuenta como y = 0. Todas las paradas pesan igual.
 
-  python -m experiments.servicio_recorrido.metricas_v2.e1_analisis [--lineas l1,l2] [--sufijo _14]
+Con --conjunto (2-15, 15-40 o <2) quedan solo las filas del conjunto de la vara vigente, con la misma definicion que
+`experiments.vara_capa1` (`capa1.asignar_conjunto`): en V por `eta0` (ETA del modelo - antiguedad del ping), fuera de V por el
+paso real `tp`. La verdad sigue siendo el cruce en 40 min; el resto del calculo no cambia. Sin --conjunto: 0-40 min, como antes.
+
+  python -m experiments.servicio_recorrido.metricas_v2.e1_analisis [--lineas l1,l2] [--sufijo _14] [--conjunto 2-15]
 """
 from __future__ import annotations
 
@@ -22,6 +26,7 @@ import pandas as pd
 
 from experiments.servicio_recorrido.metricas_v2 import fuentes as F
 from experiments.servicio_recorrido.metricas_v2 import metricas as M
+from experiments.vara_capa1 import capa1 as C1
 
 ROOT = Path(__file__).resolve().parents[3]
 E1 = ROOT / "data/ml/replay/metricas_v2/e1_g1"
@@ -45,6 +50,10 @@ def nd(d):
 
 def cargar(archivo, esc):
     df = pd.read_parquet(archivo)
+    if esc.get("conjunto"):
+        inv = df.in_v.to_numpy(bool)
+        conj = np.where(inv, C1.asignar_conjunto(df.eta0.to_numpy(float)), C1.asignar_conjunto(df.tp.to_numpy(float)))
+        df = df[conj == esc["conjunto"]].reset_index(drop=True)
     if esc["paradas"]:
         df = df[df.stop_class == esc["paradas"]].reset_index(drop=True)
     return df
@@ -459,6 +468,8 @@ def main():
     ap.add_argument("--lineas", default="")
     ap.add_argument("--dir", default=str(E1))
     ap.add_argument("--sufijo", default="")
+    ap.add_argument("--conjunto", default="", choices=["", *(c[0] for c in C1.CONJUNTOS)],
+                    help="conjunto de la vara vigente (capa1.CONJUNTOS); vacio = 0-40 min")
     ap.add_argument("--sumas", default="", help="parquet de sumas; por defecto <dir>/../e1_sumas<sufijo>.parquet")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
@@ -466,6 +477,8 @@ def main():
     if a.lineas:
         ls = set(a.lineas.split(","))
         archivos = [f for f in archivos if f.stem.split("_")[1] in ls]
+    for esc in ESCENARIOS.values():
+        esc["conjunto"] = a.conjunto or None
     OUT.mkdir(exist_ok=True)
     res = correr(archivos)
     pd.concat(res[0], names=["escenario"]).to_parquet(a.sumas or Path(a.dir).parent / f"{Path(a.dir).name}_sumas{a.sufijo}.parquet")
