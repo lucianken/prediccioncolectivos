@@ -78,6 +78,7 @@ Leer antes de proponer o lanzar un experimento. Una línea por medición, agrupa
 - **VIGENTE** · Fecha del cambio de la 42 (Trambus) · `caballitos/42` (`fecha_cambio.py`) · un solo cambio en lo grabado: 2026-11-25 entre 01:09 y 01:35.
 - **SUPERADO** · Recorridos nuevos de la 42 y de las líneas que más cambiaron · `recorridos_nuevos_42/`, `recorridos_nuevos_lineas/`, RESULTADOS · vara titular; las cifras de 47 y 132 son efecto de sacar los 6 recorridos (inválidas).
 - **VIGENTE** · Auditoría de geometría G1 / G2 · `AUDITORIA_2026-12-05.md` · días ≤ 2026-11-24 se miden con G1; titular de la capa 1 14,9 → 14,8 % macro; 9 líneas cambian > 1 pt; E1 9,1 → 10,4 %.
+- **VIGENTE** · Ramales oficiales sin OSM: 152 · `fraccionados/152/` (G1, 25 días del período de validación, viajes por lectura de la grabación) · falta 152B La Boca – Est. Bartolomé Mitre (A cortado 2 km antes de Olivos): 3,8–4,0 % de las salidas hábiles (~18 por sentido y día), casi nulo en fin de semana; giro observado a 28–34 m de la cabecera oficial. El daily v4 no sirve para ver dónde empiezan o terminan los viajes.
 - **VIGENTE** · Equivalencia de la mudanza a `red` · `mudanza_red/` · IGUAL byte a byte (17 parquets, fixture de 19 945 casos).
 
 ## 4. Datos y verdad de campo
