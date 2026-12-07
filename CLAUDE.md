@@ -4,6 +4,7 @@ Predicción de ETA de colectivos AMBA: grabador en la NUC → NDJSON diarios →
 
 ## Documento rector
 `ARQUITECTURA.md` manda sobre cualquier otro doc: objetivo, reglas, datos, pipeline, asignación, varas de medida, estado de producción, cómo correr y pendientes priorizados (§11).
+Antes de proponer o lanzar un experimento, leer `experiments/INDICE.md`.
 **Lo de producción se muda a `lucianken/bondi` (`red/`)**: `LABEL_LINE_MAP`, recorridos, asignación, export ONNX, armado del paquete y servicio de identificación de recorrido. Este proyecto queda como investigación. Detalle: ARQUITECTURA §11, «Lo de producción se muda a `bondi/red`»; reglas de convivencia: `../bondi/docs/ROADMAP.md`, sección «Transición».
 
 **Reglas de producción: paquete `red`, importado por tag (desde 2026-11-28, F1.5).** La asignación de ping a recorrido y sentido (`red.geo_assign`), la referencia de inferencia (`red.path_reference`), la geometría (`red.geometria`: `ShapeIndex`, `ShapeGeo`), las paradas por tramo (`red.stops`), la carga del `LABEL_LINE_MAP` (`red.label_map`) y `encode_time_np` (`red.tiempo`) no existen en este repo: se importan de `red`. Versión fijada en `prediccion/requirements-train.txt` (hoy `red-v0.2.0`); cada dataset y cada corrida registra `red_version` en su `meta`.

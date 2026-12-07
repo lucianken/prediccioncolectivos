@@ -1,0 +1,142 @@
+# Índice de experimentos (2026-12-06)
+
+Leer antes de proponer o lanzar un experimento. Una línea por medición, agrupadas por pregunta. Detalle en el informe citado; reglas y pendientes en `ARQUITECTURA.md` (§5 varas, §11 pendientes).
+
+**Varas.** Vigente: «Vara por capas» (ARQUITECTURA §5, desde 2026-12-03). Capa 1 (identificación): bondi fantasma, bondi no anunciado y Brier sobre todos los coches visibles, conjunto principal ETA 2–15 min (ETA modelo − antigüedad del ping, sin `CABA_TS_OFFSET_S`). Capa 2 (ETA): banda de ETA real 3–7 min sobre el eval congelado. Capa 3 (presentación): sin medir. **Vara titular** (MAE del próximo coche, lista de 5, «sin aviso firme», reglas que convierten P en grupos): superada el 2026-12-03; sus números describen la app vieja y no deciden nada (`docs_old/vara_titular_2026-12/`).
+
+**Geometría.** G1 = recorridos vigentes en la calle hasta 2026-11-24 (export `path_v4_l1_s1`, proyectoconsola 89bdc9c / `backup_line_shapes_2026-11-26`): la única válida para días ≤ 2026-11-24. G2 = `line_shapes` del 2026-11-26 sin los 6 recorridos sin `official_ref` (inválida para esos días). G3 = `r20261205`. Detalle: `AUDITORIA_2026-12-05.md`.
+
+**Estados.** VIGENTE · SUPERADO (por qué y por cuál) · DESCARTADO (negativo o cerrado: no repetir) · REPETIDO (mide lo mismo que otro; cuál vale) · EN CURSO.
+
+## 1. Identificación de recorrido, ramal y sentido (capa 1)
+
+### 1.1 Línea de base y diagnóstico de la capa 1
+- **VIGENTE** · Línea de base v0 (`p` = 1/n) contra oráculo de ramal · `vara_capa1/INFORME.md` (4717ade; G1, 129 líneas × 4 días) · 2–15 min micro: fantasma 11,1 % vs 5,1 %, no anunciado 8,3 % vs 0,7 %, Brier 0,098 vs 0,046 (macro fantasma 14,8 / 6,1 %). Fantasma de v0: 59 % ramal o sentido, 28 % no-ramal («se corta» 2,2 pts), 12 % sin ex post. Coches ambiguos: 16 % de Σ P, 66 % del fantasma.
+- **SUPERADO** · Misma línea de base con G2 y conjunto ≤ 15 min (44ff5b8, 1f3d402) · fantasma 13,4 / 7,7 % · por la versión G1 de arriba y el conjunto 2–15 (32bcb4b).
+- **VIGENTE** · Pasos fuera de V con ping, parte 1 · `vara_capa1/fuera_de_v/` (4717ade; G1, conjunto ≤ 15 min) · 8,4 % de los pasos: 4,6 pts viaje siguiente (cabecera / entre viajes), 2,6 sin candidatos (1,9 fuera del recorrido), 0,9 sentido equivocado (coche que recién dio la vuelta). En 2–15 min: 8,7 % (`vara_capa1/INFORME.md`).
+- **DESCARTADO** · Ventana de historial del sentido 15 → 20/40/60/120 min · fuera_de_v parte 2 (ebcb64b; G2, 15 líneas × 2026-09-15; vale el relativo) · entran 8 de 24 669 pasos; fantasma +0,4 / +2,1 / +3,6 / +4,4 pts. Queda en 15 min.
+- **VIGENTE** · Distribución por línea · `vara_capa1/distribucion/` (4717ade; G1) · 50 % del fantasma en 29 líneas; top 34, 28, 21, 132, 39. Sospechosas de recorrido faltante entre las de un ramal: 159, 102, 108, 177.
+- **EN CURSO** · Caballitos 34 / 132 / 42 y generalización · `caballitos/` (sin commit; G1 contra G2; otro agente) · 34: servicio corto Liniers–Palermo sin recorrido (56 % de las salidas). 132: la vuelta repite el ramal de la ida del mismo coche 95,5 % (base 51 %); memoria ≤ 3 h bajaría fantasma 11,6 → 5,2 % (q ajustada en los mismos días, optimista). 42: G2 inflaba el no anunciado sobre pasos 22,3 → 15,1 %; coches estacionados a ≤ 45 m del recorrido. `caballitos/INFORME.md` (generalización) todavía no existe.
+
+### 1.2 Prior de ramal por cabecera (`prior_ramal_cabecera/INFORME.md`)
+- **VIGENTE (techo)** · Ronda 1, 8 líneas · 422d0ed (viajes G1; contexto ex post) · con los despachos previos conocidos, 39 acc 0,37 → 0,70, 168 0,54 → 0,72, 132 0,57 → 0,69; la secuencia (rotación) explica casi todo; hora × día solo sirve en la 42. Contra CuandoSubo: −2 pp.
+- **REPETIDO** · Ronda 2, 48 líneas (29 con cabecera multi-ramal) · 422d0ed · cq vs freq 0,579 → 0,703 de acc; gana en 28/29 · techo ex post; lo cubre la etapa 1 (78 líneas, mismo techo).
+- **SUPERADO** · Prior causal, 14 líneas · 964fb35 (G1) · D = 300 s: 0,472 → 0,564 (techo 0,670) · por la etapa 1, que lo contiene con las mismas cifras.
+- **VIGENTE** · Etapa 0: clasificación de las 129 líneas · G1 · 51 `unico`, 4 `separable`, 74 `compartido`.
+- **VIGENTE** · Etapa 1: prior causal en 78 líneas · G1 · D = 300 s, acc / logloss: freq 0,596 / 0,794, causal 0,645 / 0,713, techo 0,717 / 0,630 (recupera 49 % del logloss). Revelación del propio coche: 12 % a 5 min, 41 % a 40 min. El cuello es la revelación, no el prior.
+- **DESCARTADO** · Etapa 2: más contexto (L hasta 12, W hasta 24 h) · re-corrida G1 4717ade · L = 3 y 90 min alcanzan; L 3 → 12: +0,007 acc; cuotas en 6–24 h empeoran (0,690 → 0,696).
+- **DESCARTADO / VIGENTE** · Etapa 2b: granularidad temporal · G1 · día de la semana, mezcla por ventana y feriado propio ≤ 0,002 de logloss (descartados); origen móvil (recalcular tablas cada día) +0,005 (único que rinde, chico).
+- **SUPERADO** · Etapas 5a y 5a-bis · G2, `r20261126`, vara titular · reglas i/ii/iii, `ctrl_min`, C1–C5, umbrales L/H describen la lista, no la identificación.
+- **SUPERADO** · Métricas v2 E0 · vara titular · solo verificó que las métricas nuevas cierran con las viejas.
+- **VIGENTE** · Métricas v2 E1: Brier de P para todos los visibles · 4717ade (G1; 78 líneas × 4 días; población V con ETA ≤ 40 min) · el prior mezclado E cierra 10,4 % [7,1; 14,8] de la brecha 1/n → oráculo (criterio D.3: no cumple; «sigue» pedía ≥ 25 %); calibrar 1/n sin prior (Acal) cierra 15,4 %; prior calibrado sobre eso ~10 %; en cabeceras empeora (−29 %); ignora el ramal ya revelado (Brier 0,212 vs 0,181).
+- **VIGENTE (signo)** · Métricas v2 E2: robustez de la verdad · G2, no re-corrido · ningún signo cambia; con H = 20 min o solo tramo exclusivo la brecha sube a 11–12 %. Línea 39 con `verdad_39`: brecha 0,6 %, el prior no mejora P en la 39.
+- **EN CURSO** · `ramal_bayes/`: evidencia blanda ping a ping × prior · ac54d59 (G1, 78 líneas; `capa1/` y `verdad39/` en curso, no tocar) · a 5 min, P ≥ 0,9 correcta: 12,2 % regla dura, 24,9 % posterior con prior causal, 9,0 % evidencia sola; logloss 0,713 → 0,597 (techo 0,630). No acorta la revelación; da `p` calibrada. Falta su efecto en la capa 1.
+
+### 1.3 Memoria del ramal por coche
+- **DESCARTADO (168)** · Persistencia del ramal, junio 2026 · `explore_168/`, `docs_old/skills/168_ramal_analysis.md` · ramal del viaje previo 62 % vs base 50 %; patente, hora, `trip_id`, odómetro 48–62 %.
+- **DESCARTADO (39)** · `ramal_persistencia_39/` · c3c2e26 (G1 + CuandoSubo) · 35,7 % vs 36,3 % del más frecuente (ida → vuelta 35,2 %); con viajes confirmados 53,0 vs 54,8 %.
+- **EN CURSO** · Memoria ida → vuelta por línea · `caballitos/` · 132: 95,5 %; 42 hacia Pompeya: 79,5 % (base 47,8 %), hacia CU 41,8 % (base 68 %); 34: 50 % vs 56 %. Depende de la línea: no generalizar el «sin utilidad» de 39 / 168.
+
+### 1.4 Sentido y asignación
+- **VIGENTE** · Asignación geo3 (T = 45 m, M = 20 m) · `data/ml/v2b/diag/asignacion/ASIGNACION_RECORRIDO.md` · 98,4 % de los pings válidos a ≤ 45 m.
+- **VIGENTE** · Sentido por geometría (contrato 2.1) · e7479f7 · 60 % de los puntos con sentido por geometría; 39: 28–45 %.
+- **VIGENTE (regla) / SUPERADO (números)** · Regla `trailing_run` contra ≥ 80 % de la ventana · `docs_old/vara_titular_2026-12/replay/BARRIDO_SENTIDO.md` · no anunciado 16,5 → 8,7 % con la vara titular. La regla sigue (contrato 2.3).
+- **SUPERADO** · Primer minuto con un solo ping · vara titular · fantasma 35 % · falta medirlo con la capa 1 por cantidad de pings.
+
+### 1.5 Filtros medidos con la vara titular
+- **SUPERADO** · Oráculo de ramal en el replay · b5b62ae (12 líneas) · fantasma de la lista 24,0 → 17,4 % · por la línea de base de la capa 1 (v0 contra oráculo).
+- **SUPERADO** · Parche de ramal de CuandoSubo · fantasma 18,2 → 11,9 % · vara titular; además CuandoSubo no es entrada del producto.
+- **DESCARTADO** · Descartar el coche detenido · fantasma −0,7 pp, no anunciado +0,5 pp (10 de 10 días).
+- **SUPERADO** · Coche que ya pasó (bajarlo / sacarlo) · −3,3 s de MAE del próximo coche · en la capa 1 el 98 % del «ya pasó» quedó en la franja < 2 min.
+- **VIGENTE (clasificación) / SUPERADO (números)** · Causas de fantasma y no anunciado (`FALSAS_ALARMAS.md`, `OMISIONES.md`) · la clasificación sirve de diagnóstico; las tasas las reemplaza la capa 1.
+
+## 2. ETA del modelo (capa 2)
+- **VIGENTE** · A0 / A1 / A3 / por tramos, E0–E2 y pasos 6.2.x · RESULTADOS · por tramos 101,9 s global vs A3 107,9 (control 220 vs 293), confirmado con 2 semillas.
+- **DESCARTADO** · Velocidad observada por celda (techo de tránsito, 6.2.1) · ≤ 2,2 % con oráculo, 1,2 % realista.
+- **VIGENTE** · Segmentador geo2 (v2b) · `start_unknown` 31,2 → 17,7 %.
+- **DESCARTADO** · Pérdidas `pinball`, `pinball_inv`, `pinball_band` contra L1 · solo corren el anuncio (`pinball_band`: llega antes 7 % pero MAE 61,4 vs 55,3 s).
+- **VIGENTE** · Paradas por tramo · seen sin efecto, heldout −5,6 s (adoptado desde v3).
+- **SUPERADO** · v3, 48 líneas · heldout 90 → 67 s · por v4.
+- **VIGENTE** · v4, 129 líneas (producción) · 55,5 s en las 46 de v3 (v3: 55,1).
+- **DESCARTADO** · v3full (train desde 2026-03-28) · seen −1 s, control +1,7 / +4,7 s, 3,2× el costo.
+- **DESCARTADO** · Tránsito actual por tramo · −1 s en seen; no se porta.
+- **DESCARTADO** · Objetivos en paradas reales · seen −0,4 s, heldout +4,7 s.
+- **DESCARTADO** · Factor de anuncio · decisión del usuario: solo corre el anuncio.
+- **VIGENTE** · Piso del ETA por coche (gemelos) · `piso_gemelos/` (376f35a; G1) · tramo 1000 m, 3–7 min: gemelo 49,9 s vs modelo 49,6 s. El modelo está en el piso.
+- **VIGENTE** · Ruido de la verdad, error por tramo, feriados · `data/ml/ruido_tramos_feriados/` · ruido ~7 s; primeros 600 m cuestan 0,3 s de MAE; feriado sesgo −28 s.
+- **DESCARTADO** · Historial de otros coches 20 / 60 min / día («coche de adelante») · MAE por coche 55,12 vs 55,15 s.
+- **VIGENTE** · Consistencia temporal del anuncio · sube > 60 s en 0,7 % de los pasos; no hace falta suavizar.
+- **VIGENTE** · ETA de CuandoSubo contra el modelo (8 días de noviembre, 5 líneas) · MAE por coche 78 vs 50 s.
+- **VIGENTE** · Error por coche · 54 s en 3–7 min, igual a la vara del modelo (la parte «próximo coche» es vara titular).
+- **VIGENTE** · Eval ampliado de las 8 líneas habilitadas el 2026-11-22 · `data/ml/v4_eval_ext/`.
+
+## 3. Recorridos y geometría
+- **VIGENTE** · Fecha del cambio de la 42 (Trambus) · `caballitos/42` (`fecha_cambio.py`) · un solo cambio en lo grabado: 2026-11-25 entre 01:09 y 01:35.
+- **SUPERADO** · Recorridos nuevos de la 42 y de las líneas que más cambiaron · `recorridos_nuevos_42/`, `recorridos_nuevos_lineas/`, RESULTADOS · vara titular; las cifras de 47 y 132 son efecto de sacar los 6 recorridos (inválidas).
+- **VIGENTE** · Auditoría de geometría G1 / G2 · `AUDITORIA_2026-12-05.md` · días ≤ 2026-11-24 se miden con G1; titular de la capa 1 14,9 → 14,8 % macro; 9 líneas cambian > 1 pt; E1 9,1 → 10,4 %.
+- **VIGENTE** · Equivalencia de la mudanza a `red` · `mudanza_red/` · IGUAL byte a byte (17 parquets, fixture de 19 945 casos).
+
+## 4. Datos y verdad de campo
+- **VIGENTE** · Verdad de cruce firme · `docs_old/vara_titular_2026-12/replay/VARA_CORREGIDA.md`, ARQUITECTURA §5 · base de las tres capas.
+- **VIGENTE** · `verdad_39` (`route_id` CABA con numeración de CuandoSubo) · `prior_ramal_cabecera/verdad_39/README.md` (dba63c3) · 112 229 viajes usables (77 %); acuerdo con el ex post 0,959 (A 0,973 según CS; lo que el pipeline llama A lo confirma CS en 0,895); 35 días defectuosos.
+- **SUPERADO** · Acuerdo ex post – CuandoSubo de la 39 en 3 días (`ramal_persistencia_39`) · 90,7 %, A 74 % · por `verdad_39`.
+- **ABIERTO** · Hora real del ping CABA (`ts` estampado por lote; `CABA_TS_OFFSET_S` = 60 s sin verdad de campo) · ARQUITECTURA §11.6.
+- **SUPERADO** · `velocidades/` (agosto 2026, velocidad contra límite) · fuera del tema ETA; la feature de tránsito lo reemplaza. `headway_analysis/`, `a3_eval/`: A3, sin informe.
+
+## 5. Producto y presentación (capa 3)
+- **SUPERADO** · Todo lo medido con la vara titular: MAE del próximo coche, primer arribo dentro de ±2 min (81,5 %), descomposición (a)–(f), «sin aviso firme», avisos de calidad baja de §6.1 (provisorios), `ctrl_min` · describen la app vieja. La capa 3 está sin medir.
+
+## 6. Historia (`docs_old/`)
+- **SUPERADO / DESCARTADO** · A3, ramal por `route_id` (`research_direction_routeid.md`, `research_ramal_id_approaches.md`), plan ML y research de junio, `ARQUITECTURA_historia.md` · `route_id` está muerto; A3 reemplazado por el modelo por tramos. Solo para saber qué no volver a hacer.
+
+## No repetir
+1. **Historial del coche para el ramal en la 39 y la 168**: 35,7 % vs 36,3 % del más frecuente (39); 62 % vs 50 % (168). No vale para 132 / 42 en la vuelta (95,5 % / 79,5 %, `caballitos/`, en curso).
+2. **Ventana de sentido > 15 min**: entran 8 de 24 669 pasos fuera de V; fantasma +0,4 a +4,4 pts.
+3. **Más historial de otros coches** («coche de adelante», 20 / 60 min / día): MAE por coche 55,12 vs 55,15 s.
+4. **Más contexto en el prior de cabecera** (L > 3–4, W > 90 min, cuotas largas): L 3 → 12 suma +0,007 de acc; cuotas de 6–24 h empeoran 0,690 → 0,696.
+5. **Granularidad temporal del prior** (día de la semana, mezcla por ventana, feriado propio): ≤ 0,002 de logloss.
+6. **Prior de cabecera como ganancia grande**: cierra 10,4 % de la brecha (pedía ≥ 25 %); crudo, −3,3 %; en la 39, 0,6 %. Re-medirlo otra vez con otra geometría o en más líneas no cambia la conclusión (rondas 1–2, causal, etapas 1, 2, 2b, 5a, 5a-bis, E1, E2 ya lo hicieron).
+7. **Evidencia blanda para acortar la revelación**: sola, 9,0 % de P ≥ 0,9 correcta a 5 min contra 12,2 % de la regla dura (`ramal_bayes`). Sí sirve como `p` calibrada.
+8. **MAE del próximo coche, lista de 5 y «sin aviso firme» como vara**, y reglas que convierten P en grupos (i/ii/iii, `ctrl_min`, C1–C5, umbrales L/H): vara superada el 2026-12-03.
+9. **Mejorar el ETA por coche como prioridad**: modelo 49,6 s vs gemelo 49,9 s; margen ≤ 2–7 s.
+10. **Pérdidas asimétricas o factor de anuncio**: solo corren el anuncio (`pinball_band`: MAE 61,4 vs 55,3 s).
+11. **Más días de train (v3full)**: −1 s en vistas, +1,7 / +4,7 s en control, 3,2× el costo.
+12. **Objetivos de entrenamiento en paradas**: +4,7 s en no vistas.
+13. **Tránsito por celda / grilla**: ≤ 2,2 % con oráculo; la feature de tránsito, −1 s.
+14. **Descartar el coche detenido**: no anunciado +0,5 pp.
+15. **Ramal por `route_id`, `trip_id`, patente u odómetro**: `route_id` muerto; patente y afines 48–62 % (168).
+16. **Hora × tipo de día como prior único** (salvo la 42): +0,054 de logloss sobre freq; la secuencia hace el resto.
+17. **Reglas por paradas para expresos y semirrápidos**: decisión del usuario; como mucho velocidad como evidencia blanda.
+18. **Medir días ≤ 2026-11-24 con G2 o con los `line_shapes` actuales**: usar G1.
+
+## Preguntas abiertas
+- **Servicio v1 medido con la capa 1** (ARQUITECTURA §11.3): ninguna fuente nueva de `p` (calibración de v0, ramal revelado, prior, evidencia blanda) se midió todavía en fantasma / no anunciado sobre el conjunto 2–15; E1 es Brier sobre ETA ≤ 40 min. `ramal_bayes/capa1/` en curso.
+- **Σ p < 1**: probabilidad de que el coche no haga ningún recorrido hacia adelante (viaje que se corta: 2,2 pts de fantasma; sin ex post 1,4; coches estacionados junto al recorrido, 42).
+- **Viaje siguiente en la terminal** (4,6–5,0 % de los pasos fuera de V): qué recorrido arranca el coche; cortar el historial en la vuelta.
+- **Memoria del ramal entre viajes por línea** (132 sí, 39 y 168 no): generalización a las 129 en `caballitos/` (en curso).
+- **Coches de adelante** (encadenar la revelación): sin medir.
+- **Por qué el prior empeora cerca de la cabecera** (brecha −29 %): sin investigar.
+- **Servicios sin recorrido y ramales faltantes**: corto de la 34; la 8 tiene 6 recorridos y el usuario indica 10–12; sospechosas 159, 102, 108, 177.
+- **Líneas débiles** (§11.0): diagnóstico con la capa 1 y criterio de salida, sin definir.
+- **Recorridos con vigencia por fecha** (P2 de la auditoría, `bondi/red`) y reentreno con recorridos que cambiaron (§11.0b).
+- **Drift después del 2026-11-10** (§11.7): bloqueado hasta ~mediados de diciembre.
+- **Corrección de hora** con registros «Pasó» (§11.6, ~100 pasos).
+- **Capa 3** con `bondi/packages/core`: sin medir.
+- **Primer minuto** por cantidad de pings con la capa 1 (§11.10); colas y lluvia (§11.8); generalización a ramales o tramos nuevos (§11.9); atributos OSM por tramo (§11.11); ritmo propio (§11.5, baja); tránsito por zona (§11.13).
+- **Expresos y semirrápidos** (194, 57, 60, 21, 28, 180): dentro del total, sin plan.
+- **Retrocesos > 150 m** entre pings válidos en 26–34 % de los viajes de 15, 42, 124 y 92 (bucles; ARQUITECTURA §4.5).
+- Etapas 2 / 2b en las 129 líneas y en 151 / 168 (declarado pendiente; bajo valor esperado).
+
+## Contradicciones e inconsistencias (para decidir)
+1. **Modelo en producción.** `CLAUDE.md` (línea 3) dice `path_v4_l1_s1`; ARQUITECTURA §6.1 dice `path_v4_l1_s1_r20261205` desde 2026-12-05. `CLAUDE.md` «Mapa» llama a `replay/` «vara de producto» (superada).
+2. **Acuerdo ex post – CuandoSubo de la 39, ramal A.** ARQUITECTURA §5 («Verdad») y §11.12 citan 74 % (3 días, `ramal_persistencia_39`); `verdad_39` da 0,973 / 0,895 con 112 229 viajes; la ronda 1 del prior, 0,94 global.
+3. **¿Calibrar 1/n?** `vara_capa1/INFORME.md` («Qué dice»): «lo que falta es información para separar ramales, no recalibrar 1/n» (P = 0,5 → 0,55; P = 1 → 0,96). E1 y ARQUITECTURA §11.2/§11.3: calibrar v0 cierra 15,4 % y es la primera fuente. No se contradicen en datos sino en población: E1 mide V con ETA ≤ 40 min (`e1_analisis.py`, H = 2400 s, incluye la franja < 2 min y 15–40, donde P = 1 pasa 0,86), no el conjunto principal 2–15 de la capa 1 vigente.
+4. **E1 y la vara vigente.** La brecha de 10,4 % (decisión «no cumple») se calculó sobre ETA 0–40 min, antes de fijar el conjunto 2–15 (32bcb4b). Falta re-medirla en 2–15.
+5. **Estado del informe del prior.** Su encabezado dice «Vigente: … Métricas v2 E0–E2»; la auditoría clasifica E0 como vara titular (archivar), y E2 sigue con G2 (base 9,1 %) mientras E1 ya es G1 (10,4 %). M2 / M3 de E1 conservan cifras de G2.
+6. **132ME y la 47 en «Recorridos nuevos».** RESULTADOS conserva «47: empeora, sin explicar» (68 → 207 s) y «132: 714 → 96 s» como hallazgos; el registro de error del 2026-12-05 y la auditoría los dan por inválidos (efecto de sacar los 6 recorridos). ARQUITECTURA §6.1 repone 132ME porque «lo sigue haciendo parte de los coches»; `caballitos/132` encuentra que con G1 el ex post inventa viajes ME (12 en fin de semana, por ~300 m).
+7. **Historial del coche.** ARQUITECTURA §11.12 cierra «sin utilidad» con 39 y 168, pero §11.2 propone como siguiente un modelo de ramal con «historial del propio coche», y `caballitos/132` mide 95,5 %. Además fuera_de_v («más historial empeora») habla de la ventana de sentido, no de memoria de ramal entre viajes (la de la 132 necesita ~2 h): conviene separar las dos cosas en ARQUITECTURA.
+8. **«Un recorrido».** `vara_capa1` usa 42 líneas con `n_ramales` = 1; etapa 0 y E1 hablan de 51 líneas `unico` / «de un solo ramal» (incluye líneas con 2 ramales en cabeceras distintas). Mismo rótulo, conjuntos distintos.
+9. **Pasos fuera de V con ping.** Tres cifras para lo mismo según el conjunto: 8,4 % (fuera_de_v, ≤ 15 min), 8,7 % (vara_capa1, 2–15), 6,8 % (E1 M3, pasos ≤ 10 min, G2).
+10. **Revelación a 5 min.** Etapa 1 dice 12 % en el texto y 13 % en la tabla (D = 300 s); `ramal_bayes` usa 12,2 %.
+11. **«Siguiente».** ARQUITECTURA §11 (tabla y ítem 3) pone como siguiente el servicio v1; el ítem 2 pone «modelo de ramal contra v0». Son compatibles solo si el modelo de ramal es la fuente de `p` del servicio v1; no está dicho.
+12. **«Vara vigente» en RESULTADOS.** Varias secciones (historial del coche de adelante, coche que ya pasó, error por coche, consistencia) dicen «vara vigente (§5)» refiriéndose a la vara titular corregida; solo el aviso inicial aclara que está superada.
