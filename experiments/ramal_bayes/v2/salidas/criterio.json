@@ -1,0 +1,79 @@
+{
+ "F2-cal": {
+  "brier_macro_F_menor_A_con_IC": true,
+  "fantasma_no_anunciado_no_empeoran": {
+   "fantasma macro": true,
+   "fantasma micro": true,
+   "no_anunciado macro": true,
+   "no_anunciado micro": true
+  },
+  "ninguna_linea_empeora_brier_mas_de_0.01": false,
+  "peor_linea": "34",
+  "peor_linea_brier_F-A": 0.026585462571667162,
+  "lineas_que_empeoran_mas_de_0.01": [
+   "34",
+   "61",
+   "62"
+  ],
+  "sigue": false
+ },
+ "F2-mla": {
+  "brier_macro_F_menor_A_con_IC": true,
+  "fantasma_no_anunciado_no_empeoran": {
+   "fantasma macro": true,
+   "fantasma micro": true,
+   "no_anunciado macro": true,
+   "no_anunciado micro": true
+  },
+  "ninguna_linea_empeora_brier_mas_de_0.01": false,
+  "peor_linea": "34",
+  "peor_linea_brier_F-A": 0.044069301984997616,
+  "lineas_que_empeoran_mas_de_0.01": [
+   "34",
+   "61",
+   "62",
+   "151",
+   "194"
+  ],
+  "sigue": false
+ },
+ "F2-mlb": {
+  "brier_macro_F_menor_A_con_IC": true,
+  "fantasma_no_anunciado_no_empeoran": {
+   "fantasma macro": true,
+   "fantasma micro": true,
+   "no_anunciado macro": true,
+   "no_anunciado micro": true
+  },
+  "ninguna_linea_empeora_brier_mas_de_0.01": false,
+  "peor_linea": "34",
+  "peor_linea_brier_F-A": 0.032935070994113774,
+  "lineas_que_empeoran_mas_de_0.01": [
+   "34",
+   "61",
+   "62",
+   "151"
+  ],
+  "sigue": false
+ },
+ "F2-mlc": {
+  "brier_macro_F_menor_A_con_IC": true,
+  "fantasma_no_anunciado_no_empeoran": {
+   "fantasma macro": true,
+   "fantasma micro": true,
+   "no_anunciado macro": true,
+   "no_anunciado micro": true
+  },
+  "ninguna_linea_empeora_brier_mas_de_0.01": false,
+  "peor_linea": "34",
+  "peor_linea_brier_F-A": 0.04692819545380997,
+  "lineas_que_empeoran_mas_de_0.01": [
+   "24",
+   "34",
+   "61",
+   "62",
+   "93"
+  ],
+  "sigue": false
+ }
+}
