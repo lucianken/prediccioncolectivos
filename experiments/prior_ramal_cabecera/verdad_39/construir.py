@@ -20,8 +20,10 @@ MIN_RID, MIN_FRAC = 3, 0.8
 MAX_CAMBIO_DIA = 0.20   # dia con mas viajes que cambian de ramal que esto: route_id defectuoso (normal ~0.05, malo >= 0.5)
 # Calendario de bloques de 12 route_id consecutivos de la 39, leido de los datos (primer dia, ultimo dia, base).
 # Los dias en que se pisan dos rangos son de transicion.
-CALENDARIO = [('2026-03-28', '2026-05-08', 1329), ('2026-05-08', '2026-05-23', 1973), ('2026-05-23', '2026-06-10', 1947),
-              ('2026-06-11', '2026-06-18', 2021), ('2026-06-19', '2026-06-25', 2274), ('2026-06-25', '2026-06-26', 2304),
+# Corregido 2026-12-06 (experiments/ramal_bayes/verdad39/verificar_mapeo.py): 1947 sigue en la noche del 06-11 y 2304 en la del
+# 06-27 (pings 23:43-01:09 del archivo de ese dia); antes quedaban sin bloque (12 y 24 viajes).
+CALENDARIO = [('2026-03-28', '2026-05-08', 1329), ('2026-05-08', '2026-05-23', 1973), ('2026-05-23', '2026-06-11', 1947),
+              ('2026-06-11', '2026-06-18', 2021), ('2026-06-19', '2026-06-25', 2274), ('2026-06-25', '2026-06-27', 2304),
               ('2026-06-27', '2026-07-02', 2021), ('2026-07-02', '2026-07-23', 2027), ('2026-07-23', '2026-07-24', 2035),
               ('2026-07-24', '2026-08-13', 1989), ('2026-08-13', '2026-08-14', 2005), ('2026-08-14', '2026-09-16', 1970),
               ('2026-09-16', '2026-09-23', 418), ('2026-09-23', '2026-11-10', 1932)]
@@ -97,6 +99,16 @@ def asignar_bloque(x):
             com = old & new
             out[com & (t < min(t_new, t_old))] = bl[0]
             out[com & (t > max(t_new, t_old))] = bl[1]
+            # id comun entre el ultimo exclusivo del viejo y el primero del nuevo: el cambio de bloque cae en el hueco mas
+            # largo entre pings de la 39 en esa franja (la pausa nocturna; corregido 2026-12-06, 07-02 03:01-05:38 quedaba ambiguo)
+            if np.isfinite(t_new) and np.isfinite(t_old) and t_old < t_new:
+                tt = np.unique(t[(t >= t_old) & (t <= t_new)])
+                if len(tt) >= 2:
+                    k = int(np.argmax(np.diff(tt)))
+                    corte = (tt[k] + tt[k + 1]) / 2
+                    amb = com & (t > t_old) & (t < t_new)
+                    out[amb & (t < corte)] = bl[0]
+                    out[amb & (t > corte)] = bl[1]
         else:
             raise ValueError((day, bl))
         base[ix] = out

@@ -5,8 +5,9 @@ Es verdad de **evaluación**. No cambia la regla: la línea de un coche sale sol
 ## Cómo se armó
 - **Fuente:** el `route_id` de cada ping en las grabaciones de la API CABA (`Z:\grabaciones`), que usa la misma numeración que CuandoSubo. No son capturas de CuandoSubo: `grabaciones_cuandosubo` empieza el 2026-11-13 y es hold-out. Solo se leyeron días <= 2026-11-10.
 - **Viajes:** los del pipeline (`geo2`), con su shape ex post (`geo3`, `red` 0.2.0). Reproducen v4: mismo shape en 99,99 % de 56.371 viajes emparejados.
-- **Mapa por día:** la 39 usa un bloque de 12 route_id consecutivos que rota. El calendario de bloques se leyó de los datos (`CALENDARIO` en `construir.py`). El resultado, por bloque, está en `mapas_39.json` (clave estable `longName|shortName|description`).
-  - `mapa_fuente = foto`: hay un `ROUTE_AGENCY_MAP` tomado con ese bloque vigente (commits de proyectoconsola): bloques 1329, 1947, 2027, 1989 y 1932.
+- **Mapa por día:** la 39 usa un bloque de 12 route_id consecutivos que rota. El calendario de bloques se leyó de los datos (`CALENDARIO` en `construir.py`). El cambio de bloque cae siempre en la pausa nocturna (último ping del bloque viejo entre 00:54 y 01:10, primero del nuevo desde 03:01), salvo el 06-25 (08:29 → 08:31). Verificado día por día contra los route_id de los pings en `../../ramal_bayes/verdad39/verificar_mapeo_out.txt`.
+- **Corrección 2026-12-06:** el `CALENDARIO` no tenía el bloque viejo en la noche del 06-11 (1947) ni del 06-27 (2304), y el 07-02 los route_id comunes a 2021 y 2027 entre 03:01 y 05:38 quedaban ambiguos. 98 viajes (06-11: 12, 06-27: 24, 07-02: 62) quedaban con menos pings con ramal; ahora 67 más son usables. Ningún viaje usable antes y después cambió de ramal. Quedan 15 pings sin bloque (07-02 y 07-23, mismo segundo que el primer ping del bloque nuevo). El resultado, por bloque, está en `mapas_39.json` (clave estable `longName|shortName|description`).
+  - `mapa_fuente = foto`: hay un `ROUTE_AGENCY_MAP` con ese bloque (commits de proyectoconsola): bloques 1329, 1947, 2027, 1989 y 1932. Los de 1329, 1947, 2027 y 1989 se tomaron dentro de los días del bloque. El del 1932 (`8b313f3`) es del 2026-11-13, tres días después del último día leído (11-10, todavía con 1932; sin grabación del 10-16 al 11-09): su orden coincide con la geometría en los 12 route_id y con el de las fotos 1947, 2027 y 1989, pero no es una foto tomada en esos días.
   - `mapa_fuente = inferido`: sin foto (418, 1970, 1973, 2005, 2021, 2035, 2274, 2304). Se probaron los dos órdenes internos vistos en las fotos contra la geometría (sentido y tramos exclusivos de B y C). En cada bloque uno da 6/6 en los ramales completos y el otro 1/6. El 418 usa el orden del 1329; los demás, el del 1932. **No es del todo independiente de la geometría.**
 - **Ramal del viaje:** mayoría de los pings con ramal. 39D, 39E y 39F (fraccionados a Constitución) cuentan como A, B y C; el detalle queda en `ramal_cs`. `shape_id` sale de `ramal_cuandosubo.json`: solo existe para 39A, B y C.
 - **Días defectuosos (`dia_defectuoso`):** más del 20 % de los viajes cambian de ramal por la mitad (normal ~5 %, en estos >= 50 %). Son 35 días: 06-12 a 06-16, 07-24 a 08-12 y 08-14 a 08-25. Quedan fuera de `usable`. El umbral se fijó mirando estos datos; la separación es amplia.
@@ -20,40 +21,40 @@ Es verdad de **evaluación**. No cambia la regla: la línea de un coche sale sol
 
 ## Cobertura
 - 186 días leídos, 03-28 a 11-10, con los huecos de la grabación. 07-25 se omitió (gzip truncado).
-- 145.708 viajes. Con algún ramal: 97,2 %. **Usables: 112.229 (77,0 %)** en 151 días; 74.950 con foto y 37.279 con mapa inferido.
+- 145.708 viajes. Con algún ramal: 97,2 %. **Usables: 112.296 (77,1 %)** en 151 días; 74.995 con foto y 37.301 con mapa inferido.
 - En los 151 días sanos: 94,5 % de 118.765 viajes. El 11-10 (único día tras la vuelta de la API): 98,2 % de 388.
-- Usables por `ramal_cs`: 39A 22.472, 39B 35.812, 39C 37.715, 39D 9.575, 39E 3.149, 39F 3.506. Con `shape_id`: 95.999 de los 112.220 que además tienen shape del pipeline.
+- Usables por `ramal_cs`: 39A 22.485, 39B 35.840, 39C 37.741, 39D 9.575, 39E 3.149, 39F 3.506.
 
 ## Etiqueta ex post del pipeline contra esta verdad (usables)
 
 | Conjunto | n | Acuerdo | A | B | C |
 |---|---|---|---|---|---|
-| Todos | 112.220 | 0,959 | 0,973 | 0,940 | 0,968 |
-| Mapa de foto | 74.945 | 0,961 | 0,972 | 0,943 | 0,970 |
-| Mapa inferido | 37.275 | 0,955 | 0,973 | 0,932 | 0,964 |
-| Foto, >= 15 pings | 74.064 | 0,966 | 0,972 | 0,950 | 0,978 |
+| Todos | 112.287 | 0,959 | 0,973 | 0,939 | 0,967 |
+| Mapa de foto | 74.990 | 0,961 | 0,972 | 0,943 | 0,969 |
+| Mapa inferido | 37.297 | 0,955 | 0,973 | 0,932 | 0,963 |
+| Foto, >= 15 pings | 74.107 | 0,966 | 0,972 | 0,950 | 0,978 |
 | Contra la etiqueta v4 guardada (07-20 a 10-14) | 30.757 | 0,961 | 0,976 | 0,939 | 0,970 |
 
 A, B y C: fracción de los viajes con ese ramal según CuandoSubo en que el pipeline coincide. Al revés (de lo que el pipeline llama X, cuánto confirma CuandoSubo), todos: A 0,895, B 0,978, C 0,998.
 
-Matriz, todos (filas CuandoSubo, columnas pipeline):
+Matriz, todos (filas CuandoSubo, columnas pipeline). Los recuentos de desacuerdos de abajo y del filtro estricto son de antes de la corrección del 2026-12-06 (pueden moverse en unos pocos viajes):
 
 | | A | B | C |
 |---|---|---|---|
-| A | 31.161 | 834 | 47 |
-| B | 2.322 | 36.604 | 34 |
-| C | 1.330 | 8 | 39.880 |
+| A | 31.174 | 834 | 47 |
+| B | 2.331 | 36.623 | 34 |
+| C | 1.335 | 8 | 39.901 |
 
-De los 4.575 desacuerdos, 3.587 no tienen ningún ping en un tramo exclusivo de B o C. De los 3.652 «CuandoSubo B/C, pipeline A», 3.527 nunca pisan el tramo propio: son sobre todo viajes parciales (mediana 32 pings en los desacuerdos, contra 61 en general) que el pipeline manda a A. En los 50.434 viajes B/C de foto confirmados por tramo exclusivo el acuerdo es 1,000.
+De los 4.575 desacuerdos, 3.587 no tienen ningún ping en un tramo exclusivo de B o C. De los 3.652 «CuandoSubo B/C, pipeline A», 3.527 nunca pisan el tramo propio: son sobre todo viajes parciales (mediana 32 pings en los desacuerdos, contra 61 en general) que el pipeline manda a A. En los 50.465 viajes B/C de foto confirmados por tramo exclusivo el acuerdo es 1,000.
 
 ## Contra la afirmación «no tiene error»
 No vale para todos los días, y fuera de los días malos queda un residuo chico.
 
 | | 151 días sanos | 35 días defectuosos |
 |---|---|---|
-| Viajes con cambio de ramal (corridas >= 3 pings de dos ramales) | 5.295 de 115.141 (4,6 %) | 16.206 de 26.200 (61,9 %) |
+| Viajes con cambio de ramal (corridas >= 3 pings de dos ramales) | 5.296 de 115.209 (4,6 %) | 16.206 de 26.200 (61,9 %) |
 | de ellos, en el medio del viaje | 2.937 | 8.087 |
-| Viajes que pasan el filtro y pisan >= 3 pings exclusivos de otro ramal | 467 de 112.229 (0,42 %) | 963 de 18.162 (5,3 %) |
+| Viajes que pasan el filtro y pisan >= 3 pings exclusivos de otro ramal | 467 de 112.296 (0,42 %) | 963 de 18.162 (5,3 %) |
 | Acuerdo con el pipeline de esos viajes | 0,959 | 0,775 |
 
 - En días sanos, los viajes con cambio coinciden con el pipeline solo en 0,435. La mayoría no llega al 80 % y queda fuera; quedan 2.403 usables con algún cambio (107 en el medio).

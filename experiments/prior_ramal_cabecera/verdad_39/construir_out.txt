@@ -4,8 +4,8 @@ foto bloque 2027 (commit 6969ccd, build 2026-07-11): mismo orden interno que 193
 foto bloque 1989 (commit 75cd601, build 2026-08-03): mismo orden interno que 1932: True
 foto bloque 1932 (commit 8b313f3, build 2026-11-13): mismo orden interno que 1932: True
 dias leidos: 186 2026-03-28 2026-11-10 | pings 39: 9201582 | con route_id: 8279255
-pings con route_id fuera del bloque del dia o ambiguos en transicion: 2939 de 8279255
-  route_id mas frecuentes ahi: {2031: 607, 2029: 585, 2030: 346, 2027: 330, 2032: 308, 2028: 236, 2306: 101, 2308: 80}
+pings con route_id fuera del bloque del dia o ambiguos en transicion: 15 de 8279255
+  route_id mas frecuentes ahi: {2031: 5, 2032: 2, 2029: 2, 2030: 2, 2028: 1, 2027: 1, 2038: 1, 2037: 1}
 
 ### Firma geometrica por bloque y route_id (offset 0-5 = ramales completos)
 bloque 418 [sin foto, orden como el bloque 1329] ramales completos coherentes 6/6 (el otro orden: 1/6) (offset, rid, n viajes, ramal, sentido, frac hacia Chacarita, frac pisa B, frac pisa C, coincide)
@@ -49,11 +49,11 @@ bloque 1932 [foto 8b313f3] ramales completos coherentes 6/6 (offset, rid, n viaj
     (11, 1943, 69, '39F', 'desde_chacarita', 0.0, 0.0, 1.0, 'ok')
 bloque 1947 [foto 84d3a82] ramales completos coherentes 6/6 (offset, rid, n viajes, ramal, sentido, frac hacia Chacarita, frac pisa B, frac pisa C, coincide)
     (0, 1947, 1571, '39A', 'a_chacarita', 0.993, 0.018, 0.017, 'ok')
-    (1, 1948, 1224, '39A', 'desde_chacarita', 0.002, 0.0, 0.047, 'ok')
-    (2, 1949, 2223, '39B', 'a_chacarita', 0.997, 0.897, 0.023, 'ok')
-    (3, 1950, 2319, '39B', 'desde_chacarita', 0.0, 0.909, 0.018, 'ok')
+    (1, 1948, 1225, '39A', 'desde_chacarita', 0.002, 0.0, 0.047, 'ok')
+    (2, 1949, 2225, '39B', 'a_chacarita', 0.997, 0.897, 0.023, 'ok')
+    (3, 1950, 2321, '39B', 'desde_chacarita', 0.0, 0.908, 0.018, 'ok')
     (4, 1951, 2461, '39C', 'a_chacarita', 0.994, 0.01, 0.947, 'ok')
-    (5, 1952, 2425, '39C', 'desde_chacarita', 0.0, 0.001, 0.984, 'ok')
+    (5, 1952, 2428, '39C', 'desde_chacarita', 0.0, 0.001, 0.984, 'ok')
     (6, 1953, 181, '39D', 'a_chacarita', 0.967, 0.215, 0.094, 'ok')
     (7, 1954, 1058, '39D', 'desde_chacarita', 0.0, 0.001, 0.002, 'ok')
     (8, 1955, 376, '39E', 'a_chacarita', 0.997, 0.939, 0.011, 'ok')
@@ -126,12 +126,12 @@ bloque 2021 [sin foto, orden como el bloque 1932] ramales completos coherentes 6
     (10, 2031, 123, '39F', 'a_chacarita', 1.0, 0.033, 0.943, 'ok')
     (11, 2032, 54, '39F', 'desde_chacarita', 0.0, 0.0, 1.0, 'ok')
 bloque 2027 [foto 6969ccd] ramales completos coherentes 6/6 (offset, rid, n viajes, ramal, sentido, frac hacia Chacarita, frac pisa B, frac pisa C, coincide)
-    (0, 2027, 1803, '39A', 'a_chacarita', 0.993, 0.014, 0.016, 'ok')
-    (1, 2028, 1465, '39A', 'desde_chacarita', 0.0, 0.001, 0.031, 'ok')
-    (2, 2029, 2449, '39B', 'a_chacarita', 0.993, 0.899, 0.018, 'ok')
-    (3, 2030, 2497, '39B', 'desde_chacarita', 0.0, 0.923, 0.017, 'ok')
-    (4, 2031, 2703, '39C', 'a_chacarita', 0.996, 0.01, 0.933, 'ok')
-    (5, 2032, 2560, '39C', 'desde_chacarita', 0.0, 0.001, 0.979, 'ok')
+    (0, 2027, 1807, '39A', 'a_chacarita', 0.993, 0.014, 0.015, 'ok')
+    (1, 2028, 1469, '39A', 'desde_chacarita', 0.0, 0.001, 0.031, 'ok')
+    (2, 2029, 2459, '39B', 'a_chacarita', 0.993, 0.899, 0.018, 'ok')
+    (3, 2030, 2503, '39B', 'desde_chacarita', 0.0, 0.924, 0.017, 'ok')
+    (4, 2031, 2712, '39C', 'a_chacarita', 0.996, 0.01, 0.933, 'ok')
+    (5, 2032, 2565, '39C', 'desde_chacarita', 0.0, 0.001, 0.979, 'ok')
     (6, 2033, 184, '39D', 'a_chacarita', 0.995, 0.19, 0.082, 'ok')
     (7, 2034, 981, '39D', 'desde_chacarita', 0.001, 0.001, 0.0, 'ok')
     (8, 2035, 333, '39E', 'a_chacarita', 1.0, 0.913, 0.018, 'ok')
@@ -166,11 +166,11 @@ bloque 2274 [sin foto, orden como el bloque 1932] ramales completos coherentes 6
     (11, 2285, 21, '39F', 'desde_chacarita', 0.0, 0.0, 0.952, 'ok')
 bloque 2304 [sin foto, orden como el bloque 1932] ramales completos coherentes 6/6 (el otro orden: 1/6) (offset, rid, n viajes, ramal, sentido, frac hacia Chacarita, frac pisa B, frac pisa C, coincide)
     (0, 2304, 186, '39A', 'a_chacarita', 0.989, 0.011, 0.027, 'ok')
-    (1, 2305, 143, '39A', 'desde_chacarita', 0.0, 0.0, 0.021, 'ok')
-    (2, 2306, 230, '39B', 'a_chacarita', 1.0, 0.887, 0.026, 'ok')
-    (3, 2307, 255, '39B', 'desde_chacarita', 0.0, 0.875, 0.024, 'ok')
-    (4, 2308, 225, '39C', 'a_chacarita', 1.0, 0.022, 0.951, 'ok')
-    (5, 2309, 231, '39C', 'desde_chacarita', 0.0, 0.004, 0.97, 'ok')
+    (1, 2305, 144, '39A', 'desde_chacarita', 0.0, 0.0, 0.021, 'ok')
+    (2, 2306, 234, '39B', 'a_chacarita', 1.0, 0.876, 0.026, 'ok')
+    (3, 2307, 257, '39B', 'desde_chacarita', 0.0, 0.872, 0.023, 'ok')
+    (4, 2308, 227, '39C', 'a_chacarita', 1.0, 0.022, 0.943, 'ok')
+    (5, 2309, 232, '39C', 'desde_chacarita', 0.0, 0.004, 0.966, 'ok')
     (6, 2310, 32, '39D', 'a_chacarita', 1.0, 0.125, 0.125, 'ok')
     (7, 2311, 145, '39D', 'desde_chacarita', 0.0, 0.0, 0.0, 'ok')
     (8, 2312, 53, '39E', 'a_chacarita', 1.0, 0.887, 0.038, 'ok')
@@ -179,115 +179,115 @@ bloque 2304 [sin foto, orden como el bloque 1932] ramales completos coherentes 6
     (11, 2315, 15, '39F', 'desde_chacarita', 0.0, 0.0, 1.0, 'ok')
 
 ### Cobertura (viajes = viajes del pipeline, geo2)
-todos: 145708 viajes, 186 dias | con ramal 0.972 | usable 0.770 (n 112229) | usable con foto 0.514 (n 74950) | usable inferido n 37279
-con shape del pipeline: 145689 viajes, 186 dias | con ramal 0.972 | usable 0.770 (n 112220) | usable con foto 0.514 (n 74945) | usable inferido n 37275
->= 15 pings y con shape: 143519 viajes, 186 dias | con ramal 0.974 | usable 0.772 (n 110772) | usable con foto 0.516 (n 74064) | usable inferido n 36708
+todos: 145708 viajes, 186 dias | con ramal 0.972 | usable 0.771 (n 112296) | usable con foto 0.515 (n 74995) | usable inferido n 37301
+con shape del pipeline: 145689 viajes, 186 dias | con ramal 0.972 | usable 0.771 (n 112287) | usable con foto 0.515 (n 74990) | usable inferido n 37297
+>= 15 pings y con shape: 143519 viajes, 186 dias | con ramal 0.974 | usable 0.772 (n 110832) | usable con foto 0.516 (n 74107) | usable inferido n 36725
 
-cobertura usable por mes: {'2026-03': 0.949, '2026-04': 0.947, '2026-05': 0.948, '2026-06': 0.82, '2026-07': 0.747, '2026-08': 0.227, '2026-09': 0.917, '2026-10': 0.948, '2026-11': 0.982}
+cobertura usable por mes: {'2026-03': 0.949, '2026-04': 0.947, '2026-05': 0.948, '2026-06': 0.822, '2026-07': 0.749, '2026-08': 0.227, '2026-09': 0.917, '2026-10': 0.948, '2026-11': 0.982}
 dias con usable < 0.4: 35 de 186
 2026-06-12:0.00 2026-06-13:0.00 2026-06-14:0.00 2026-06-15:0.00 2026-06-16:0.00 2026-07-24:0.00 2026-07-27:0.00 2026-07-28:0.00 2026-07-29:0.00 2026-07-30:0.00 2026-07-31:0.00 2026-08-01:0.00 2026-08-02:0.00 2026-08-03:0.00 2026-08-04:0.00 2026-08-05:0.00 2026-08-06:0.00 2026-08-07:0.00 2026-08-08:0.00 2026-08-09:0.00 2026-08-10:0.00 2026-08-11:0.00 2026-08-12:0.00 2026-08-14:0.00 2026-08-15:0.00 2026-08-16:0.00 2026-08-17:0.00 2026-08-18:0.00 2026-08-19:0.00 2026-08-20:0.00 2026-08-21:0.00 2026-08-22:0.00 2026-08-23:0.00 2026-08-24:0.00 2026-08-25:0.00
 2026-11-10: {'n': 388, 'usable': 0.9819587628865979, 'fuente': 'foto'}
-usable por ramal_cs: {'39C': 37715, '39B': 35812, '39A': 22472, '39D': 9575, '39F': 3506, '39E': 3149}
-usable por mapa_fuente y dias: {'foto': {'size': 74950, 'nunique': 103}, 'inferido': {'size': 37279, 'nunique': 54}}
-viajes >= 15 pings sin ningun ping con ramal: 0.026 n 3733
+usable por ramal_cs: {'39C': 37741, '39B': 35840, '39A': 22485, '39D': 9575, '39F': 3506, '39E': 3149}
+usable por mapa_fuente y dias: {'foto': {'size': 74995, 'nunique': 104}, 'inferido': {'size': 37301, 'nunique': 54}}
+viajes >= 15 pings sin ningun ping con ramal: 0.026 n 3672
 
 ### Consistencia dentro del viaje (viajes con >= 3 pings con ramal)
-n 141341 | mas de un ramal en algun ping: 25912 (0.1833) | frac_ramal < 0.8: 10950 | cambio con corridas >= 3 pings de dos ramales: 21501 por posicion {'medio': 11024, 'inicio': 7111, 'fin': 2903, 'fin+inicio': 463}
-  cambio de ramal (corridas) por mapa_fuente: {'foto': 12485, 'inferido': 9016}
+n 141409 | mas de un ramal en algun ping: 25914 (0.1833) | frac_ramal < 0.8: 10951 | cambio con corridas >= 3 pings de dos ramales: 21502 por posicion {'medio': 11025, 'inicio': 7111, 'fin': 2903, 'fin+inicio': 463}
+  cambio de ramal (corridas) por mapa_fuente: {'foto': 12485, 'inferido': 9017}
   cambio en el medio por dia (top): {'2026-08-20': 338, '2026-08-21': 326, '2026-08-05': 310, '2026-08-03': 303, '2026-08-14': 300, '2026-08-18': 294}
-  viajes con >= 20% de pings en sentido contrario al mayoritario: 1422 de 141341
-  sentido CS contra sentido del shape del pipeline (usables A/B/C): distinto 0.0053 (n 95991)
+  viajes con >= 20% de pings en sentido contrario al mayoritario: 1424 de 141409
+  sentido CS contra sentido del shape del pipeline (usables A/B/C): distinto 0.0054 (n 96058)
 
 ### Dias con route_id defectuoso (> 20% de los viajes cambian de ramal)
 dias: 35 2026-06-12 2026-06-13 2026-06-14 2026-06-15 2026-06-16 2026-07-24 2026-07-27 2026-07-28 2026-07-29 2026-07-30 2026-07-31 2026-08-01 2026-08-02 2026-08-03 2026-08-04 2026-08-05 2026-08-06 2026-08-07 2026-08-08 2026-08-09 2026-08-10 2026-08-11 2026-08-12 2026-08-14 2026-08-15 2026-08-16 2026-08-17 2026-08-18 2026-08-19 2026-08-20 2026-08-21 2026-08-22 2026-08-23 2026-08-24 2026-08-25
-dias sanos: dias 151 | viajes 118765 | cambio de ramal 5295 de 115141 (0.046) posicion {'medio': 2937, 'inicio': 1372, 'fin': 929, 'fin+inicio': 57}
-   pasan el filtro de viaje: 112229 | contradicen la geometria 467 (0.0042) | acuerdo con el pipeline 0.959 (n 112220)
-   con cambio: acuerdo del ramal mayoritario con el pipeline 0.435 (n 5295)
-   sin cambio: acuerdo del ramal mayoritario con el pipeline 0.965 (n 109837)
+dias sanos: dias 151 | viajes 118765 | cambio de ramal 5296 de 115209 (0.046) posicion {'medio': 2938, 'inicio': 1372, 'fin': 929, 'fin+inicio': 57}
+   pasan el filtro de viaje: 112296 | contradicen la geometria 467 (0.0042) | acuerdo con el pipeline 0.959 (n 112287)
+   con cambio: acuerdo del ramal mayoritario con el pipeline 0.435 (n 5296)
+   sin cambio: acuerdo del ramal mayoritario con el pipeline 0.965 (n 109904)
 dias defectuosos: dias 35 | viajes 26943 | cambio de ramal 16206 de 26200 (0.619) posicion {'medio': 8087, 'inicio': 5739, 'fin': 1974, 'fin+inicio': 406}
    pasan el filtro de viaje: 18162 | contradicen la geometria 963 (0.0530) | acuerdo con el pipeline 0.775 (n 18159)
    con cambio: acuerdo del ramal mayoritario con el pipeline 0.467 (n 16206)
    sin cambio: acuerdo del ramal mayoritario con el pipeline 0.868 (n 9991)
 
 ### CuandoSubo contra la geometria (viajes usables)
-CS=A: n 32047 | pisa >= 3 pings exclusivos de OTRO ramal: 422 (0.0132)
-CS=B: n 38961 | pisa >= 3 pings exclusivos de OTRO ramal: 37 (0.0009) | pisa >= 3 exclusivos propios y no ajenos: 0.906
-CS=C: n 41221 | pisa >= 3 pings exclusivos de OTRO ramal: 8 (0.0002) | pisa >= 3 exclusivos propios y no ajenos: 0.961
+CS=A: n 32060 | pisa >= 3 pings exclusivos de OTRO ramal: 422 (0.0132)
+CS=B: n 38989 | pisa >= 3 pings exclusivos de OTRO ramal: 37 (0.0009) | pisa >= 3 exclusivos propios y no ajenos: 0.905
+CS=C: n 41247 | pisa >= 3 pings exclusivos de OTRO ramal: 8 (0.0002) | pisa >= 3 exclusivos propios y no ajenos: 0.961
 contradicciones por mapa_fuente: {'foto': {'sum': 315, 'mean': 0.0042}, 'inferido': {'sum': 152, 'mean': 0.0041}}
 contradicciones por dia (top): {'2026-05-22': 15, '2026-04-08': 9, '2026-04-22': 8, '2026-04-28': 8, '2026-05-18': 8, '2026-04-13': 8, '2026-08-13': 8, '2026-10-05': 8}
 contradicciones por coche (top): {'78544': 23, '77943': 21, '78166': 19, '77588': 19, '77663': 17} | coches distintos: 87
-CS=B/C, viajes >= 40 pings sin ningun ping exclusivo propio: 1002 de 74787
+CS=B/C, viajes >= 40 pings sin ningun ping exclusivo propio: 1002 de 74818
 
 ### Etiqueta ex post del pipeline (geo2 + geo3) contra CuandoSubo
 
-usables, todos: n 112220 | acuerdo pipeline-CS 0.959
+usables, todos: n 112287 | acuerdo pipeline-CS 0.959
   filas = CuandoSubo, columnas = pipeline
 pipe_ramal      A      B      C
 ramal                          
-A           31161    834     47
-B            2322  36604     34
-C            1330      8  39880
-  A: de los CS=A el pipeline acierta 0.973 (n 32042); de los pipeline=A CS coincide 0.895 (n 34813)
-  B: de los CS=B el pipeline acierta 0.940 (n 38960); de los pipeline=B CS coincide 0.978 (n 37446)
-  C: de los CS=C el pipeline acierta 0.968 (n 41218); de los pipeline=C CS coincide 0.998 (n 39961)
+A           31174    834     47
+B            2331  36623     34
+C            1335      8  39901
+  A: de los CS=A el pipeline acierta 0.973 (n 32055); de los pipeline=A CS coincide 0.895 (n 34840)
+  B: de los CS=B el pipeline acierta 0.939 (n 38988); de los pipeline=B CS coincide 0.978 (n 37465)
+  C: de los CS=C el pipeline acierta 0.967 (n 41244); de los pipeline=C CS coincide 0.998 (n 39982)
 
-usables, mapa de foto: n 74945 | acuerdo pipeline-CS 0.961
+usables, mapa de foto: n 74990 | acuerdo pipeline-CS 0.961
   filas = CuandoSubo, columnas = pipeline
 pipe_ramal      A      B      C
 ramal                          
-A           20656    567     26
-B            1454  24566     26
-C             839      4  26807
-  A: de los CS=A el pipeline acierta 0.972 (n 21249); de los pipeline=A CS coincide 0.900 (n 22949)
-  B: de los CS=B el pipeline acierta 0.943 (n 26046); de los pipeline=B CS coincide 0.977 (n 25137)
-  C: de los CS=C el pipeline acierta 0.970 (n 27650); de los pipeline=C CS coincide 0.998 (n 26859)
+A           20666    567     26
+B            1456  24581     26
+C             841      4  26823
+  A: de los CS=A el pipeline acierta 0.972 (n 21259); de los pipeline=A CS coincide 0.900 (n 22963)
+  B: de los CS=B el pipeline acierta 0.943 (n 26063); de los pipeline=B CS coincide 0.977 (n 25152)
+  C: de los CS=C el pipeline acierta 0.969 (n 27668); de los pipeline=C CS coincide 0.998 (n 26875)
 
-usables, mapa inferido (el mapa se infirio con geometria: no es del todo independiente): n 37275 | acuerdo pipeline-CS 0.955
+usables, mapa inferido (el mapa se infirio con geometria: no es del todo independiente): n 37297 | acuerdo pipeline-CS 0.955
   filas = CuandoSubo, columnas = pipeline
 pipe_ramal      A      B      C
 ramal                          
-A           10505    267     21
-B             868  12038      8
-C             491      4  13073
-  A: de los CS=A el pipeline acierta 0.973 (n 10793); de los pipeline=A CS coincide 0.885 (n 11864)
-  B: de los CS=B el pipeline acierta 0.932 (n 12914); de los pipeline=B CS coincide 0.978 (n 12309)
-  C: de los CS=C el pipeline acierta 0.964 (n 13568); de los pipeline=C CS coincide 0.998 (n 13102)
+A           10508    267     21
+B             875  12042      8
+C             494      4  13078
+  A: de los CS=A el pipeline acierta 0.973 (n 10796); de los pipeline=A CS coincide 0.885 (n 11877)
+  B: de los CS=B el pipeline acierta 0.932 (n 12925); de los pipeline=B CS coincide 0.978 (n 12313)
+  C: de los CS=C el pipeline acierta 0.963 (n 13576); de los pipeline=C CS coincide 0.998 (n 13107)
 
-usables, foto, >= 15 pings: n 74064 | acuerdo pipeline-CS 0.966
+usables, foto, >= 15 pings: n 74107 | acuerdo pipeline-CS 0.966
   filas = CuandoSubo, columnas = pipeline
 pipe_ramal      A      B      C
 ramal                          
-A           20379    563     26
-B            1269  24479     25
-C             605      2  26716
-  A: de los CS=A el pipeline acierta 0.972 (n 20968); de los pipeline=A CS coincide 0.916 (n 22253)
-  B: de los CS=B el pipeline acierta 0.950 (n 25773); de los pipeline=B CS coincide 0.977 (n 25044)
-  C: de los CS=C el pipeline acierta 0.978 (n 27323); de los pipeline=C CS coincide 0.998 (n 26767)
+A           20387    563     26
+B            1271  24494     25
+C             607      2  26732
+  A: de los CS=A el pipeline acierta 0.972 (n 20976); de los pipeline=A CS coincide 0.916 (n 22265)
+  B: de los CS=B el pipeline acierta 0.950 (n 25790); de los pipeline=B CS coincide 0.977 (n 25059)
+  C: de los CS=C el pipeline acierta 0.978 (n 27341); de los pipeline=C CS coincide 0.998 (n 26783)
 
-usables, foto, solo ramales completos: n 64401 | acuerdo pipeline-CS 0.961
+usables, foto, solo ramales completos: n 64446 | acuerdo pipeline-CS 0.960
   filas = CuandoSubo, columnas = pipeline
 pipe_ramal      A      B      C
 ramal                          
-A           14759    281     23
-B            1384  22571     25
-C             826      4  24528
-  A: de los CS=A el pipeline acierta 0.980 (n 15063); de los pipeline=A CS coincide 0.870 (n 16969)
-  B: de los CS=B el pipeline acierta 0.941 (n 23980); de los pipeline=B CS coincide 0.988 (n 22856)
-  C: de los CS=C el pipeline acierta 0.967 (n 25358); de los pipeline=C CS coincide 0.998 (n 24576)
+A           14769    281     23
+B            1386  22586     25
+C             828      4  24544
+  A: de los CS=A el pipeline acierta 0.980 (n 15073); de los pipeline=A CS coincide 0.870 (n 16983)
+  B: de los CS=B el pipeline acierta 0.941 (n 23997); de los pipeline=B CS coincide 0.988 (n 22871)
+  C: de los CS=C el pipeline acierta 0.967 (n 25376); de los pipeline=C CS coincide 0.998 (n 24592)
 
-acuerdo por ramal_cs (foto): {'39A': {'mean': 0.98, 'size': 15063}, '39B': {'mean': 0.941, 'size': 23980}, '39C': {'mean': 0.967, 'size': 25358}, '39D': {'mean': 0.953, 'size': 6186}, '39E': {'mean': 0.966, 'size': 2066}, '39F': {'mean': 0.994, 'size': 2292}}
+acuerdo por ramal_cs (foto): {'39A': {'mean': 0.98, 'size': 15073}, '39B': {'mean': 0.941, 'size': 23997}, '39C': {'mean': 0.967, 'size': 25376}, '39D': {'mean': 0.953, 'size': 6186}, '39E': {'mean': 0.966, 'size': 2066}, '39F': {'mean': 0.994, 'size': 2292}}
 
-usables, foto, B/C confirmados por tramo exclusivo: n 50434 | acuerdo pipeline-CS 1.000
+usables, foto, B/C confirmados por tramo exclusivo: n 50465 | acuerdo pipeline-CS 1.000
   filas = CuandoSubo, columnas = pipeline
 pipe_ramal  A      B      C
 ramal                      
-B           5  23766      0
-C           1      0  26662
+B           5  23781      0
+C           1      0  26678
   A: de los CS=A el pipeline acierta nan (n 0); de los pipeline=A CS coincide 0.000 (n 6)
-  B: de los CS=B el pipeline acierta 1.000 (n 23771); de los pipeline=B CS coincide 1.000 (n 23766)
-  C: de los CS=C el pipeline acierta 1.000 (n 26663); de los pipeline=C CS coincide 1.000 (n 26662)
+  B: de los CS=B el pipeline acierta 1.000 (n 23786); de los pipeline=B CS coincide 1.000 (n 23781)
+  C: de los CS=C el pipeline acierta 1.000 (n 26679); de los pipeline=C CS coincide 1.000 (n 26678)
 
-acuerdo por mes: {'2026-03': 0.962, '2026-04': 0.962, '2026-05': 0.958, '2026-06': 0.96, '2026-07': 0.959, '2026-08': 0.962, '2026-09': 0.95, '2026-10': 0.964, '2026-11': 0.94}
+acuerdo por mes: {'2026-03': 0.962, '2026-04': 0.962, '2026-05': 0.958, '2026-06': 0.959, '2026-07': 0.959, '2026-08': 0.962, '2026-09': 0.95, '2026-10': 0.964, '2026-11': 0.94}
 
 reproduccion de v4: viajes v4 de la 39 56608 | emparejados por (dia, coche, inicio) 56371 | mismo shape_id que el recalculado aca 0.9999
 

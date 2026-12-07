@@ -1,0 +1,90 @@
+## 1. Bloques por dia contra el CALENDARIO
+
+2026-05-08 calendario [1329, 1973] | presentes (>=20 pings exclusivos) [1329, 1973] | fuera del calendario [] | sin pings []
+   bloque 1329: 658 pings exclusivos, 33 coches, de 23:40 a 01:01
+   bloque 1973: 61491 pings exclusivos, 93 coches, de 03:01 a 23:58
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-05-23 calendario [1973, 1947] | presentes (>=20 pings exclusivos) [1947, 1973] | fuera del calendario [] | sin pings []
+   bloque 1947: 32569 pings exclusivos, 63 coches, de 03:01 a 23:58
+   bloque 1973: 232 pings exclusivos, 21 coches, de 23:43 a 00:59
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-06-11 calendario [2021] | presentes (>=20 pings exclusivos) [1947, 2021] | fuera del calendario [1947] | sin pings []
+   bloque 1947: 210 pings exclusivos, 12 coches, de 23:43 a 01:08
+   bloque 2021: 55446 pings exclusivos, 92 coches, de 03:02 a 23:58
+   pings sin bloque: 210 (23:43-01:08), viajes tocados 12
+   viajes del dia 966, usables 905
+
+2026-06-25 calendario [2274, 2304] | presentes (>=20 pings exclusivos) [2274, 2304] | fuera del calendario [] | sin pings []
+   bloque 2274: 900 pings exclusivos, 76 coches, de 23:43 a 08:29
+   bloque 2304: 45007 pings exclusivos, 92 coches, de 08:31 a 23:58
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-06-27 calendario [2021] | presentes (>=20 pings exclusivos) [2021, 2304] | fuera del calendario [2304] | sin pings []
+   bloque 2021: 34589 pings exclusivos, 68 coches, de 03:02 a 23:59
+   bloque 2304: 312 pings exclusivos, 24 coches, de 23:43 a 01:09
+   pings sin bloque: 312 (23:43-01:09), viajes tocados 24
+   viajes del dia 613, usables 556
+
+2026-07-02 calendario [2021, 2027] | presentes (>=20 pings exclusivos) [2021, 2027] | fuera del calendario [] | sin pings []
+   bloque 2021: 509 pings exclusivos, 29 coches, de 23:43 a 01:08
+   bloque 2027: 8911 pings exclusivos, 77 coches, de 05:38 a 20:45
+   pings sin bloque: 2412 (03:01-05:38), viajes tocados 62
+   viajes del dia 960, usables 881
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-07-23 calendario [2027, 2035] | presentes (>=20 pings exclusivos) [2027, 2035] | fuera del calendario [] | sin pings []
+   bloque 2027: 1248 pings exclusivos, 29 coches, de 23:42 a 01:08
+   bloque 2035: 25205 pings exclusivos, 91 coches, de 03:02 a 23:58
+   pings sin bloque: 5 (03:02-03:02), viajes tocados 5
+   viajes del dia 965, usables 924
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-07-24 calendario [2035, 1989] | presentes (>=20 pings exclusivos) [1989, 2035] | fuera del calendario [] | sin pings [] | DIA DEFECTUOSO
+   bloque 1989: 53891 pings exclusivos, 91 coches, de 03:03 a 23:58
+   bloque 2035: 1468 pings exclusivos, 37 coches, de 23:43 a 01:10
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-08-13 calendario [1989, 2005] | presentes (>=20 pings exclusivos) [1989, 2005] | fuera del calendario [] | sin pings []
+   bloque 1989: 813 pings exclusivos, 31 coches, de 23:43 a 00:54
+   bloque 2005: 58526 pings exclusivos, 95 coches, de 03:02 a 23:58
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-08-14 calendario [2005, 1970] | presentes (>=20 pings exclusivos) [1970, 2005] | fuera del calendario [] | sin pings [] | DIA DEFECTUOSO
+   bloque 1970: 53534 pings exclusivos, 92 coches, de 03:44 a 23:58
+   bloque 2005: 791 pings exclusivos, 35 coches, de 23:24 a 01:05
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-09-16 calendario [1970, 418] | presentes (>=20 pings exclusivos) [418, 1970] | fuera del calendario [] | sin pings []
+   bloque 418: 53997 pings exclusivos, 93 coches, de 03:02 a 23:58
+   bloque 1970: 883 pings exclusivos, 23 coches, de 23:43 a 01:01
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+2026-09-23 calendario [418, 1932] | presentes (>=20 pings exclusivos) [418, 1932] | fuera del calendario [] | sin pings []
+   bloque 418: 602 pings exclusivos, 29 coches, de 23:43 a 01:06
+   bloque 1932: 50503 pings exclusivos, 88 coches, de 03:01 a 23:38
+   pings exclusivos del viejo despues del primero del nuevo: 0 (0 coches)
+
+## 2. Fotos: commit del ROUTE_AGENCY_MAP contra los dias del bloque
+bloque 1329: foto a0591c7 del 2026-03-28; bloque vigente 2026-03-28 a 2026-05-08 -> dentro
+bloque 1947: foto 84d3a82 del 2026-05-31; bloque vigente 2026-05-23 a 2026-06-10 -> dentro
+bloque 2027: foto 6969ccd del 2026-07-11; bloque vigente 2026-07-02 a 2026-07-23 -> dentro
+bloque 1989: foto 75cd601 del 2026-08-02; bloque vigente 2026-07-24 a 2026-08-13 -> dentro
+bloque 1932: foto 8b313f3 del 2026-11-13; bloque vigente 2026-09-23 a 2026-11-10 -> FUERA
+
+## 3. Firma geometrica por tramo de dias del bloque, solo dias sanos (no defectuosos)
+bloque 1329 2026-03-28..2026-05-08 (foto), dias sanos 42, viajes firma 31698: elegido 6/6 completos, 12/12 ids | orden 1932 1/6 completos, 2/12 ids | orden 1329 6/6 completos, 12/12 ids
+bloque 1973 2026-05-08..2026-05-23 (inferido), dias sanos 16, viajes firma 12256: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 1947 2026-05-23..2026-06-10 (foto), dias sanos 19, viajes firma 14325: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 2021 2026-06-11..2026-06-18 (inferido), dias sanos 1, viajes firma 914: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 2274 2026-06-19..2026-06-25 (inferido), dias sanos 7, viajes firma 3065: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 2304 2026-06-25..2026-06-26 (inferido), dias sanos 2, viajes firma 1613: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 2021 2026-06-27..2026-07-02 (inferido), dias sanos 6, viajes firma 3758: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 2027 2026-07-02..2026-07-23 (foto), dias sanos 22, viajes firma 15542: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 2035 2026-07-23..2026-07-24 (inferido), dias sanos 1, viajes firma 906: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 1989 2026-07-24..2026-08-13 (foto), dias sanos 1, viajes firma 28: elegido 3/6 completos, 3/6 ids | orden 1932 3/6 completos, 3/6 ids | orden 1329 0/6 completos, 1/6 ids
+bloque 2005 2026-08-13..2026-08-14 (inferido), dias sanos 1, viajes firma 940: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 1970 2026-08-14..2026-09-16 (inferido), dias sanos 14, viajes firma 8604: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
+bloque 418 2026-09-16..2026-09-23 (inferido), dias sanos 8, viajes firma 5111: elegido 6/6 completos, 12/12 ids | orden 1932 1/6 completos, 2/12 ids | orden 1329 6/6 completos, 12/12 ids
+bloque 1932 2026-09-23..2026-11-10 (foto), dias sanos 19, viajes firma 13596: elegido 6/6 completos, 12/12 ids | orden 1932 6/6 completos, 12/12 ids | orden 1329 1/6 completos, 2/12 ids
