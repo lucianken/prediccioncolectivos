@@ -268,6 +268,7 @@ Motivo del orden: el modelo está estancado en ~54–56 s de MAE y está en el p
 | 11 | Atributos de calle de OSM por tramo | modelo | sin empezar |
 | 12 | Ramal desconocido en tiempo real | modelo | el camino son los ítems 2 y 3; memoria del ramal entre viajes reabierta como prueba chica (2026-12-06, en curso) |
 | 13 | Tránsito por zona y grilla más fina | modelo | baja prioridad |
+| 14 | Ampliar la medición de la capa 1 a más días | medición | pendiente: hoy 4 días; ampliar cuando haya un candidato a servicio v1 |
 
 Los pendientes cerrados están al final de la sección.
 
@@ -378,6 +379,12 @@ Falta (para quien siga):
     - La feature de tránsito por el camino dio ~1–2 s (RESULTADOS.md).
     - Variantes no probadas: celdas en un radio alrededor de P o T; celdas menores a 500 m o ventanas menores a 2 min (techo con la grilla actual ≤ 2 %).
 
-### Pendientes cerrados
+14. **Ampliar la medición de la capa 1 a más días (decisión del usuario, 2026-12-07).**
+    - Hoy la capa 1 (y E1, el prior y el filtro de ramal) se mide en 4 días: 2026-09-15, 09-16, 09-19 (sábado) y 10-04 (domingo). Es un límite: pocos días, un solo fin de semana de cada tipo, IC95 por bootstrap sobre esos 4 días.
+    - La vara del modelo de ETA (capa 2) usa el período de validación entero, 2026-09-15 → 10-14 (30 días), más las líneas de control.
+    - Lo medido con los 4 días sirve para elegir entre candidatos; antes de adoptar un servicio v1 hay que medirlo en un conjunto de días lógico: al menos el período de validación de 30 días (hábiles, sábados, domingos y feriados), y después días posteriores con los recorridos vigentes en cada fecha (§3, ítem 7).
+    - Costo: el replay de E1 tarda ~3–4 h para 4 días con 3 procesos; 30 días piden muestreo de paradas o más procesos.
+
+
 
 Movidos a `RESULTADOS.md`, «Pendientes cerrados» (consistencia temporal, objetivos en paradas reales, cabecera y coche detenido, paso de coches sin la parada, vara de producto de v4, feriado, historial de 20 min).

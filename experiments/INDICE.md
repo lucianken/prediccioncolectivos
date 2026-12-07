@@ -113,6 +113,7 @@ Leer antes de proponer o lanzar un experimento. Una línea por medición, agrupa
 18. **Medir días ≤ 2026-11-24 con G2 o con los `line_shapes` actuales**: usar G1.
 
 ## Preguntas abiertas
+- **Más días para la capa 1** (ARQUITECTURA §11, ítem 14): todo lo de identificación se mide en 4 días (09-15, 09-16, 09-19, 10-04); el ETA usa los 30 del período de validación. Sirve para elegir candidatos; antes de adoptar un servicio v1, medir en el período completo y luego en días posteriores con los recorridos de cada fecha.
 - **Servicio v1 medido con la capa 1** (ARQUITECTURA §11.2–§11.3): su fuente de `p` es el filtro de ramal (`ramal_bayes`, prior × evidencia blanda); versión 1 medida (f291f12): baja fantasma y no anunciado, no pasa el Brier; versión 2 con caché de 2 h, memoria del coche y calibración, sin medir.
 - **Σ p < 1**: probabilidad de que el coche no haga ningún recorrido hacia adelante (viaje que se corta: 2,2 pts de fantasma; sin ex post 1,4; coches estacionados junto al recorrido, 42).
 - **Viaje siguiente en la terminal** (4,6–5,0 % de los pasos fuera de V): qué recorrido arranca el coche; cortar el historial en la vuelta.
