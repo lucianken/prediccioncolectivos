@@ -1,0 +1,9 @@
+viajes usables 2468, emparejados con grupo 2388
+grupo                          0    1
+mapa_fuente sentido_cs               
+foto        a_chacarita      235    1
+            desde_chacarita    0  222
+inferido    a_chacarita      953   13
+            desde_chacarita    3  961
+foto: acuerdo de sentido 0.9978 (n = 458)
+inferido: acuerdo de sentido 0.9917 (n = 1930)

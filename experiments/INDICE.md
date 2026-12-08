@@ -47,6 +47,7 @@ Leer antes de proponer o lanzar un experimento. Una línea por medición, agrupa
 - **VIGENTE** · Sentido por geometría (contrato 2.1) · e7479f7 · 60 % de los puntos con sentido por geometría; 39: 28–45 %.
 - **VIGENTE (regla) / SUPERADO (números)** · Regla `trailing_run` contra ≥ 80 % de la ventana · `docs_old/vara_titular_2026-12/replay/BARRIDO_SENTIDO.md` · no anunciado 16,5 → 8,7 % con la vara titular. La regla sigue (contrato 2.3).
 - **SUPERADO** · Primer minuto con un solo ping · vara titular · fantasma 35 % · falta medirlo con la capa 1 por cantidad de pings.
+- **DESCARTADO (etapa 0)** · Sentido de marcha por `route_id` del feed CABA (no ramal: distinto del ítem 15 de «No repetir») · `sentido_route_id/INFORME.md` (G1, 129 líneas × 4 días, 2–15 min) · pureza route_id → sentido 0,95, pero en la cabecera el coche no tiene route_id y el nuevo aparece P50 2,5 min después de salir (P90 12); cubre 23,5 % del techo de sentido + cabecera y el daño sobre lo anunciado (3,8 %) lo deja en neto −17,3 % [−18,4, −16,3] (criterio ≥ 25 %); el 2026-09-15 no tiene route_id de 03 a 14 h.
 
 ### 1.5 Filtros medidos con la vara titular
 - **SUPERADO** · Oráculo de ramal en el replay · b5b62ae (12 líneas) · fantasma de la lista 24,0 → 17,4 % · por la línea de base de la capa 1 (v0 contra oráculo).
