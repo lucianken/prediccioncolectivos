@@ -1,0 +1,211 @@
+metrica,fuente,macro,macro_lo,macro_hi,micro,micro_lo,micro_hi,conjunto,n
+fantasma,A0,10.95,4.95,17.8,7.39,3.98,11.25,principal,22727
+fantasma,A1,9.68,3.76,16.61,6.0,2.94,10.23,principal,22727
+fantasma,P,9.03,4.3,13.74,6.26,3.12,10.1,principal,22727
+fantasma,Psa,10.77,4.8,17.15,6.83,3.42,11.0,principal,22727
+fantasma,D,8.57,3.58,13.56,6.17,2.85,10.8,principal,22727
+fantasma,A1 - A0,-1.27,-2.03,-0.51,-1.39,-2.53,-0.54,principal,22727
+fantasma,P - A0,-1.92,-4.76,0.32,-1.13,-2.09,-0.33,principal,22727
+fantasma,P - A1,-0.65,-3.27,1.51,0.26,-0.79,1.12,principal,22727
+fantasma,D - A0,-2.38,-4.92,-0.64,-1.22,-2.68,0.1,principal,22727
+fantasma,D - P,-0.46,-1.57,0.8,-0.09,-1.06,0.79,principal,22727
+no_anunciado,A0,6.76,2.13,13.5,3.27,1.52,5.94,principal,22727
+no_anunciado,A1,10.23,5.09,17.29,5.73,3.07,8.86,principal,22727
+no_anunciado,P,12.35,6.89,18.21,7.2,5.0,9.85,principal,22727
+no_anunciado,Psa,15.31,9.23,21.88,9.16,6.88,12.31,principal,22727
+no_anunciado,D,3.62,0.28,8.35,1.27,0.06,2.85,principal,22727
+no_anunciado,A1 - A0,3.47,1.7,5.64,2.46,0.63,5.14,principal,22727
+no_anunciado,P - A0,5.59,1.19,10.03,3.93,2.2,5.85,principal,22727
+no_anunciado,P - A1,2.12,-1.73,6.02,1.47,0.08,3.62,principal,22727
+no_anunciado,D - A0,-3.14,-10.01,2.22,-2.0,-4.91,-0.05,principal,22727
+no_anunciado,D - P,-8.73,-13.0,-4.94,-5.93,-7.82,-3.92,principal,22727
+brier,A0,0.1009,0.0482,0.1581,0.0747,0.0422,0.1113,principal,22727
+brier,A1,0.1022,0.05,0.1628,0.0733,0.0443,0.108,principal,22727
+brier,P,0.0932,0.0475,0.1395,0.0661,0.0393,0.0946,principal,22727
+brier,Psa,0.1061,0.0549,0.1625,0.0735,0.045,0.1037,principal,22727
+brier,D,0.0867,0.0319,0.1369,0.0607,0.0286,0.1028,principal,22727
+brier,A1 - A0,0.0012,-0.0098,0.0137,-0.0014,-0.0089,0.0092,principal,22727
+brier,P - A0,-0.0077,-0.0452,0.0274,-0.0086,-0.0251,0.0068,principal,22727
+brier,P - A1,-0.009,-0.0407,0.0231,-0.0072,-0.0202,0.0055,principal,22727
+brier,D - A0,-0.0142,-0.0498,0.0201,-0.014,-0.034,0.0028,principal,22727
+brier,D - P,-0.0065,-0.0234,0.0092,-0.0054,-0.0212,0.011,principal,22727
+fantasma,A0,10.95,4.74,17.31,7.39,3.82,11.45,todo,25284
+fantasma,A1,49.6,37.31,59.57,11.03,5.44,20.11,todo,25284
+fantasma,P,48.44,36.07,59.15,6.32,2.95,10.29,todo,25284
+fantasma,Psa,49.97,37.72,59.98,6.9,3.31,11.15,todo,25284
+fantasma,D,40.11,25.56,50.87,7.67,3.44,13.97,todo,25284
+fantasma,A1 - A0,38.65,24.35,52.14,3.64,-0.26,10.69,todo,25284
+fantasma,P - A0,37.49,22.03,52.17,-1.07,-2.21,-0.28,todo,25284
+fantasma,P - A1,-1.16,-3.3,0.88,-4.71,-12.09,-1.01,todo,25284
+fantasma,D - A0,29.16,17.62,38.94,0.28,-2.21,3.39,todo,25284
+fantasma,D - P,-8.33,-22.49,0.78,1.34,-0.58,4.51,todo,25284
+no_anunciado,A0,15.57,4.25,24.6,3.34,1.58,5.89,todo,25284
+no_anunciado,A1,14.39,6.77,20.13,5.76,3.24,8.87,todo,25284
+no_anunciado,P,20.07,9.67,29.8,7.26,5.08,9.94,todo,25284
+no_anunciado,Psa,22.95,12.17,32.09,9.22,6.95,12.61,todo,25284
+no_anunciado,D,9.86,1.02,20.38,1.31,0.09,3.02,todo,25284
+no_anunciado,A1 - A0,-1.18,-7.04,4.01,2.42,0.66,4.92,todo,25284
+no_anunciado,P - A0,4.5,0.33,8.78,3.92,2.21,6.0,todo,25284
+no_anunciado,P - A1,5.68,-1.06,11.86,1.49,0.16,3.33,todo,25284
+no_anunciado,D - A0,-5.72,-11.14,0.06,-2.03,-4.92,-0.14,todo,25284
+no_anunciado,D - P,-10.22,-14.84,-5.81,-5.95,-7.89,-3.93,todo,25284
+brier,A0,0.0623,0.0254,0.104,0.0677,0.0376,0.095,todo,25284
+brier,A1,0.2094,0.1529,0.2695,0.0944,0.0592,0.1365,todo,25284
+brier,P,0.0569,0.0274,0.0883,0.06,0.0357,0.0834,todo,25284
+brier,Psa,0.0645,0.0315,0.1037,0.0666,0.0408,0.0904,todo,25284
+brier,D,0.099,0.0365,0.1565,0.063,0.0304,0.1012,todo,25284
+brier,A1 - A0,0.1471,0.0838,0.2209,0.0267,0.0063,0.063,todo,25284
+brier,P - A0,-0.0055,-0.029,0.0142,-0.0077,-0.0211,0.0073,todo,25284
+brier,P - A1,-0.1526,-0.2219,-0.0948,-0.0344,-0.078,-0.0093,todo,25284
+brier,D - A0,0.0367,-0.001,0.0804,-0.0047,-0.027,0.0165,todo,25284
+brier,D - P,0.0422,0.002,0.0821,0.003,-0.0161,0.0238,todo,25284
+fantasma,A0,49.8,26.5,75.58,29.2,22.1,51.22,"principal, zona=Constitucion",3188
+fantasma,A1,47.61,23.8,74.05,24.36,17.55,49.81,"principal, zona=Constitucion",3188
+fantasma,P,45.78,22.61,70.2,26.1,20.39,40.96,"principal, zona=Constitucion",3188
+fantasma,Psa,50.68,27.18,75.71,32.75,24.94,53.44,"principal, zona=Constitucion",3188
+fantasma,D,39.56,17.68,66.7,18.14,12.91,33.29,"principal, zona=Constitucion",3188
+fantasma,A1 - A0,-2.18,-4.94,-0.08,-4.84,-7.24,-0.39,"principal, zona=Constitucion",3188
+fantasma,P - A0,-4.02,-8.57,1.31,-3.1,-13.41,1.62,"principal, zona=Constitucion",3188
+fantasma,P - A1,-1.84,-6.62,3.6,1.74,-10.87,6.71,"principal, zona=Constitucion",3188
+fantasma,D - A0,-10.24,-15.88,-3.03,-11.06,-21.69,-6.51,"principal, zona=Constitucion",3188
+fantasma,D - P,-6.22,-10.54,-0.96,-7.96,-12.04,-4.52,"principal, zona=Constitucion",3188
+no_anunciado,A0,31.72,14.04,45.7,19.93,12.11,47.47,"principal, zona=Constitucion",3188
+no_anunciado,A1,47.67,33.21,58.32,40.19,32.58,62.89,"principal, zona=Constitucion",3188
+no_anunciado,P,40.12,29.77,52.12,35.2,30.14,56.53,"principal, zona=Constitucion",3188
+no_anunciado,Psa,46.14,38.26,56.56,42.93,38.9,63.49,"principal, zona=Constitucion",3188
+no_anunciado,D,9.64,1.08,22.61,8.33,1.7,27.23,"principal, zona=Constitucion",3188
+no_anunciado,A1 - A0,15.95,9.22,22.59,20.26,13.36,23.26,"principal, zona=Constitucion",3188
+no_anunciado,P - A0,8.4,-2.6,22.13,15.27,-3.54,21.06,"principal, zona=Constitucion",3188
+no_anunciado,P - A1,-7.55,-18.23,5.41,-4.99,-18.82,1.56,"principal, zona=Constitucion",3188
+no_anunciado,D - A0,-22.08,-39.79,-1.28,-11.6,-40.16,-4.31,"principal, zona=Constitucion",3188
+no_anunciado,D - P,-30.48,-41.17,-20.32,-26.87,-39.88,-23.08,"principal, zona=Constitucion",3188
+brier,A0,0.2476,0.1943,0.3047,0.2316,0.1907,0.2983,"principal, zona=Constitucion",3188
+brier,A1,0.225,0.1777,0.2907,0.237,0.2063,0.3035,"principal, zona=Constitucion",3188
+brier,P,0.2512,0.1823,0.3259,0.1973,0.1624,0.3054,"principal, zona=Constitucion",3188
+brier,Psa,0.2711,0.2153,0.3389,0.2443,0.207,0.3837,"principal, zona=Constitucion",3188
+brier,D,0.1745,0.0897,0.2593,0.1252,0.0792,0.2439,"principal, zona=Constitucion",3188
+brier,A1 - A0,-0.0227,-0.0838,0.0465,0.0053,-0.031,0.0469,"principal, zona=Constitucion",3188
+brier,P - A0,0.0035,-0.0771,0.0828,-0.0343,-0.0975,0.0382,"principal, zona=Constitucion",3188
+brier,P - A1,0.0262,-0.0909,0.11,-0.0396,-0.0968,0.0195,"principal, zona=Constitucion",3188
+brier,D - A0,-0.0732,-0.1664,0.0126,-0.1064,-0.1668,-0.0291,"principal, zona=Constitucion",3188
+brier,D - P,-0.0767,-0.1544,-0.0272,-0.0721,-0.1167,-0.0314,"principal, zona=Constitucion",3188
+fantasma,A0,21.07,0.0,50.15,13.18,0.0,28.84,"principal, zona=Retiro",1702
+fantasma,A1,19.95,0.0,48.47,12.14,0.0,27.41,"principal, zona=Retiro",1702
+fantasma,P,22.18,0.0,51.66,13.13,0.0,30.64,"principal, zona=Retiro",1702
+fantasma,Psa,22.44,0.0,53.02,13.73,0.0,30.42,"principal, zona=Retiro",1702
+fantasma,D,20.97,0.0,50.47,15.18,0.0,32.9,"principal, zona=Retiro",1702
+fantasma,A1 - A0,-1.12,-5.49,0.0,-1.04,-4.03,0.03,"principal, zona=Retiro",1702
+fantasma,P - A0,1.11,-6.2,5.0,-0.05,-5.26,3.38,"principal, zona=Retiro",1702
+fantasma,P - A1,2.23,-2.76,5.78,0.99,-1.69,3.81,"principal, zona=Retiro",1702
+fantasma,D - A0,-0.1,-10.67,6.01,2.0,-4.34,6.11,"principal, zona=Retiro",1702
+fantasma,D - P,-1.21,-6.79,1.65,2.05,-0.67,2.78,"principal, zona=Retiro",1702
+no_anunciado,A0,6.07,0.11,15.69,6.31,0.14,15.65,"principal, zona=Retiro",1702
+no_anunciado,A1,6.93,1.33,15.69,7.45,1.69,15.65,"principal, zona=Retiro",1702
+no_anunciado,P,7.6,0.88,15.7,6.17,0.9,13.09,"principal, zona=Retiro",1702
+no_anunciado,Psa,10.52,2.19,19.65,8.9,2.4,16.42,"principal, zona=Retiro",1702
+no_anunciado,D,0.0,0.0,0.0,0.0,0.0,0.0,"principal, zona=Retiro",1702
+no_anunciado,A1 - A0,0.86,0.0,2.57,1.13,0.0,2.93,"principal, zona=Retiro",1702
+no_anunciado,P - A0,1.53,-4.34,7.42,-0.14,-3.84,2.62,"principal, zona=Retiro",1702
+no_anunciado,P - A1,0.67,-4.63,7.28,-1.27,-3.93,2.57,"principal, zona=Retiro",1702
+no_anunciado,D - A0,-6.07,-15.69,-0.11,-6.31,-15.65,-0.14,"principal, zona=Retiro",1702
+no_anunciado,D - P,-7.6,-15.7,-0.88,-6.17,-13.09,-0.9,"principal, zona=Retiro",1702
+brier,A0,0.1226,0.0017,0.2912,0.1171,0.0023,0.2267,"principal, zona=Retiro",1702
+brier,A1,0.1089,0.0087,0.2286,0.1054,0.0117,0.1932,"principal, zona=Retiro",1702
+brier,P,0.1474,0.0002,0.3741,0.1011,0.0002,0.2193,"principal, zona=Retiro",1702
+brier,Psa,0.1223,0.0032,0.2762,0.1018,0.0053,0.1921,"principal, zona=Retiro",1702
+brier,D,0.1891,0.0,0.4699,0.1454,0.0,0.3236,"principal, zona=Retiro",1702
+brier,A1 - A0,-0.0136,-0.0978,0.0122,-0.0116,-0.0592,0.014,"principal, zona=Retiro",1702
+brier,P - A0,0.0248,-0.1158,0.1629,-0.016,-0.0841,0.0254,"principal, zona=Retiro",1702
+brier,P - A1,0.0384,-0.0527,0.1781,-0.0043,-0.0334,0.0316,"principal, zona=Retiro",1702
+brier,D - A0,0.0666,-0.1062,0.2609,0.0283,-0.0546,0.1275,"principal, zona=Retiro",1702
+brier,D - P,0.0417,-0.0144,0.1099,0.0443,-0.004,0.1044,"principal, zona=Retiro",1702
+fantasma,A0,5.79,1.38,10.19,3.92,0.88,7.39,"principal, zona=otro",17837
+fantasma,A1,5.61,1.34,10.17,3.72,0.78,7.26,"principal, zona=otro",17837
+fantasma,P,5.57,1.18,9.42,3.47,0.62,6.99,"principal, zona=otro",17837
+fantasma,Psa,5.71,1.37,9.84,3.43,0.63,7.17,"principal, zona=otro",17837
+fantasma,D,5.51,1.39,9.36,3.71,0.75,7.25,"principal, zona=otro",17837
+fantasma,A1 - A0,-0.18,-0.41,0.1,-0.2,-0.41,-0.01,"principal, zona=otro",17837
+fantasma,P - A0,-0.22,-1.05,0.71,-0.44,-0.84,-0.12,"principal, zona=otro",17837
+fantasma,P - A1,-0.04,-0.87,0.91,-0.24,-0.61,-0.01,"principal, zona=otro",17837
+fantasma,D - A0,-0.28,-1.21,0.49,-0.2,-0.56,-0.0,"principal, zona=otro",17837
+fantasma,D - P,-0.06,-0.76,0.58,0.24,0.05,0.41,"principal, zona=otro",17837
+no_anunciado,A0,3.84,0.0,8.55,0.95,0.0,2.1,"principal, zona=otro",17837
+no_anunciado,A1,4.43,0.35,8.94,1.31,0.34,2.42,"principal, zona=otro",17837
+no_anunciado,P,6.23,1.83,10.44,3.8,1.8,5.42,"principal, zona=otro",17837
+no_anunciado,Psa,8.22,3.15,12.66,4.98,3.14,6.23,"principal, zona=otro",17837
+no_anunciado,D,1.74,0.0,6.77,0.5,0.0,1.91,"principal, zona=otro",17837
+no_anunciado,A1 - A0,0.59,0.06,1.31,0.35,0.08,0.74,"principal, zona=otro",17837
+no_anunciado,P - A0,2.39,-2.53,6.67,2.85,1.69,4.23,"principal, zona=otro",17837
+no_anunciado,P - A1,1.8,-2.7,5.49,2.5,1.42,3.91,"principal, zona=otro",17837
+no_anunciado,D - A0,-2.1,-8.55,2.96,-0.46,-2.09,0.87,"principal, zona=otro",17837
+no_anunciado,D - P,-4.49,-7.95,-1.74,-3.3,-5.3,-1.6,"principal, zona=otro",17837
+brier,A0,0.0704,0.0155,0.1245,0.0426,0.0102,0.078,"principal, zona=otro",17837
+brier,A1,0.0674,0.0147,0.1211,0.041,0.0104,0.0766,"principal, zona=otro",17837
+brier,P,0.0555,0.0174,0.0861,0.0393,0.0128,0.0662,"principal, zona=otro",17837
+brier,Psa,0.0568,0.0171,0.0872,0.0403,0.0126,0.067,"principal, zona=otro",17837
+brier,D,0.0595,0.0162,0.0922,0.0411,0.0114,0.0716,"principal, zona=otro",17837
+brier,A1 - A0,-0.003,-0.0079,0.0014,-0.0016,-0.0048,0.0011,"principal, zona=otro",17837
+brier,P - A0,-0.0149,-0.0599,0.0269,-0.0033,-0.0167,0.01,"principal, zona=otro",17837
+brier,P - A1,-0.012,-0.0576,0.0296,-0.0017,-0.0151,0.0117,"principal, zona=otro",17837
+brier,D - A0,-0.0109,-0.051,0.0303,-0.0016,-0.0124,0.0104,"principal, zona=otro",17837
+brier,D - P,0.004,-0.0024,0.0137,0.0018,-0.003,0.0059,"principal, zona=otro",17837
+fantasma,A0,92.08,0.0,100.0,81.25,52.0,100.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,A1,91.57,0.0,100.0,75.41,44.8,100.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,P,91.97,0.0,100.0,67.81,17.65,100.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,Psa,92.26,0.0,100.0,86.72,58.08,100.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,D,,,,,,,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,A1 - A0,-0.51,-1.69,0.0,-5.84,-13.33,0.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,P - A0,-0.11,-0.45,0.0,-13.44,-52.0,0.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,P - A1,0.4,0.0,1.47,-7.6,-40.21,0.52,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,D - A0,,,,,,,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,D - P,,,,,,,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,A0,10.42,0.0,50.0,25.0,0.0,50.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,A1,10.42,0.0,50.0,25.0,0.0,50.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,P,34.42,0.0,47.96,37.23,29.17,47.96,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,Psa,51.05,0.0,94.25,65.87,40.46,94.25,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,D,100.0,0.0,100.0,100.0,100.0,100.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,A1 - A0,0.0,0.0,0.0,0.0,0.0,0.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,P - A0,24.0,-2.04,32.42,12.23,-2.04,32.42,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,P - A1,24.0,-2.04,32.42,12.23,-2.04,32.42,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,D - A0,89.58,0.0,100.0,75.0,50.0,100.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+no_anunciado,D - P,65.58,0.0,70.22,62.77,52.04,70.83,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,A0,0.9224,0.0,1.0,0.7791,0.5,1.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,A1,0.4221,0.0,1.0,0.4477,0.25,1.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,P,0.1692,0.0,0.6238,0.2403,0.0318,0.6238,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,Psa,0.5794,0.0,0.8195,0.5008,0.3164,0.8195,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,D,0.0792,0.0,0.3,0.2326,0.0,0.5714,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,A1 - A0,-0.5003,-0.75,0.0,-0.3314,-0.75,0.0,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,P - A0,-0.7532,-0.9682,0.0,-0.5388,-0.9682,-0.2415,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,P - A1,-0.2529,-0.4172,0.0,-0.2074,-0.3762,-0.0559,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,D - A0,-0.8432,-1.0,0.0,-0.5465,-1.0,0.0804,"principal, el viaje en curso/proximo es de la otra linea del par",43
+brier,D - P,-0.0901,-0.6238,0.097,-0.0077,-0.6238,0.3278,"principal, el viaje en curso/proximo es de la otra linea del par",43
+fantasma,A0,5.91,1.61,11.3,3.93,1.23,7.73,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,A1,5.82,1.44,11.39,3.8,1.06,7.7,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,P,5.59,1.67,9.72,3.86,1.1,7.87,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,Psa,5.95,1.63,10.73,3.81,1.13,7.84,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,D,5.61,1.7,9.85,4.19,1.22,8.34,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,A1 - A0,-0.09,-0.44,0.23,-0.12,-0.32,0.03,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,P - A0,-0.33,-1.99,0.82,-0.07,-0.76,0.42,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,P - A1,-0.23,-1.91,0.99,0.06,-0.56,0.45,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,D - A0,-0.3,-2.25,0.61,0.26,-0.54,0.93,"principal, el viaje en curso/proximo es de la misma linea",21515
+fantasma,D - P,0.02,-0.63,0.54,0.33,0.01,0.55,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,A0,6.64,1.99,13.48,3.08,1.34,5.82,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,A1,9.99,4.69,17.12,5.33,2.98,7.97,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,P,12.32,6.83,18.2,7.02,4.81,9.51,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,Psa,15.23,9.13,21.79,8.92,6.74,11.78,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,D,3.19,0.0,7.7,0.79,0.0,2.05,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,A1 - A0,3.35,1.7,5.34,2.24,0.61,4.61,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,P - A0,5.67,1.19,10.31,3.93,2.2,6.01,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,P - A1,2.32,-1.8,6.19,1.69,0.46,3.59,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,D - A0,-3.45,-10.08,1.76,-2.29,-4.94,-0.51,"principal, el viaje en curso/proximo es de la misma linea",21515
+no_anunciado,D - P,-9.12,-13.16,-5.39,-6.22,-8.26,-4.24,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,A0,0.0763,0.0228,0.1399,0.0481,0.0191,0.0878,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,A1,0.0986,0.0439,0.1687,0.0619,0.034,0.0972,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,P,0.087,0.0373,0.1413,0.0538,0.0286,0.0851,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,Psa,0.0957,0.0446,0.1558,0.0578,0.0338,0.0865,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,D,0.076,0.0206,0.1323,0.0489,0.0154,0.0898,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,A1 - A0,0.0223,0.0073,0.0374,0.0137,0.0036,0.0285,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,P - A0,0.0107,-0.0294,0.0432,0.0057,-0.0104,0.0204,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,P - A1,-0.0116,-0.0519,0.0244,-0.008,-0.0203,0.0034,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,D - A0,-0.0003,-0.0388,0.0326,0.0008,-0.0133,0.0128,"principal, el viaje en curso/proximo es de la misma linea",21515
+brier,D - P,-0.011,-0.0272,0.0043,-0.0049,-0.0184,0.0084,"principal, el viaje en curso/proximo es de la misma linea",21515
