@@ -1,4 +1,4 @@
-# Etapa 0 de sentido por route_id: cache (Z: una vez por dia) y analisis, con keep_awake. Uso: .\lanzar.ps1 [cache|analisis|todo]
+# Sentido por route_id: cache (Z: una vez por dia) y analisis, con keep_awake. Uso: lanzar.ps1 [cache|analisis|todo]
 param([string]$Que = "todo")
 $PY = "C:\Users\LK\AppData\Local\Programs\Python\Python313\python.exe"
 $R = "C:\Users\LK\Documents\Dondeestaelbondi\prediccion colectivos"
@@ -19,5 +19,5 @@ function Correr($nombre, $args_) {
     Write-Output "$nombre codigo $($p.ExitCode) $(Get-Date -Format s)"
 }
 if ($Que -in @("cache", "todo")) { Correr "cache" @("-u", "-m", "experiments.sentido_route_id.cache", "--workers", "6") }
-if ($Que -in @("analisis", "todo")) { Correr "analisis" @("-u", "-m", "experiments.sentido_route_id.analisis") }
+if ($Que -in @("analisis", "todo")) { Correr "analisis" @("-u", "-m", "experiments.sentido_route_id.analisis", "--workers", "5") }
 Stop-Process $k.Id -ErrorAction SilentlyContinue

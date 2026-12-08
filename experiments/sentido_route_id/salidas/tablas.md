@@ -1,4 +1,4 @@
-# Etapa 0 — sentido por route_id: tablas
+# Sentido por route_id: tablas
 
 ## 1. Cobertura
 
@@ -6,189 +6,163 @@
 
 | fase | pings | % con route_id |
 |---|---|---|
-| inicio | 990488 | 54.2 |
-| medio | 12621842 | 75.8 |
-| fin | 965736 | 68.4 |
-| entre_viajes | 929674 | 28.9 |
-| fuera_de_viaje | 961651 | 38.2 |
-| total | 16469391 | 69.2 |
+| inicio | 974891 | 66.6 |
+| medio | 12147460 | 93.9 |
+| fin | 941424 | 81.8 |
+| entre_viajes | 901134 | 35.6 |
+| fuera_de_viaje | 947043 | 46.6 |
+| total | 15911952 | 85.4 |
 
-Por día: 2026-09-15 38.7 %; 2026-09-16 85.9 %; 2026-09-19 84.7 %; 2026-10-04 83.3 %
+Por día: 2026-09-16 85.9 %; 2026-09-17 86.2 %; 2026-09-19 84.7 %; 2026-10-04 83.3 %
 
 ### Líneas por cobertura de pings
 
 | clase | líneas |
 |---|---|
-| a medias | 126 |
+| a medias | 77 |
+| siempre (>= 90 %) | 49 |
 | nunca (< 1 %) | 3 |
 
-Cuantiles de la fracción de pings con route_id por línea (P10/P25/P50/P75/P90): 0.583 / 0.685 / 0.716 / 0.741 / 0.759
+Fracción de pings con route_id por línea, P10 / P50 / P90: 0.753 / 0.888 / 0.94.
 
-Coche-día con algún route_id: 94.5 % de 27080. Viajes con route_id (>= 3 pings con route_id): 79.6 % de 217046.
+Coche-día con algún route_id: 95.8 % de 27089. Viajes con route_id (>= 3 pings): 95.3 % de 215143.
 
 Líneas sin route_id (< 1 % de pings): 124, 25, 4.
 
-### Las 15 de menor cobertura y las 10 de mayor (fracciones)
+### Las 12 de menor cobertura (fracciones)
 
 | line | f_pings | f_coche_dia | f_viajes | f_inicio | f_medio | f_fin | f_entre_viajes | dia_min | dia_max | rids_por_dia |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 124 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 25 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 4 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| 84 | 0.113 | 0.899 | 0.359 | 0.023 | 0.061 | 0.336 | 0.435 | 0.058 | 0.155 | 1.25 |
-| 102 | 0.27 | 0.952 | 0.422 | 0.037 | 0.318 | 0.413 | 0.06 | 0.167 | 0.341 | 1.25 |
-| 151 | 0.353 | 0.968 | 0.606 | 0.232 | 0.432 | 0.215 | 0.069 | 0.174 | 0.501 | 4.75 |
-| 129 | 0.478 | 0.957 | 0.696 | 0.395 | 0.521 | 0.546 | 0.273 | 0.233 | 0.831 | 26.25 |
-| 184 | 0.534 | 0.917 | 0.814 | 0.585 | 0.573 | 0.634 | 0.416 | 0.25 | 0.766 | 6.0 |
-| 118 | 0.553 | 0.979 | 0.719 | 0.339 | 0.721 | 0.563 | 0.063 | 0.295 | 0.691 | 3.0 |
-| 61 | 0.557 | 0.947 | 0.627 | 0.459 | 0.688 | 0.403 | 0.14 | 0.269 | 0.814 | 1.75 |
-| 193 | 0.569 | 0.884 | 0.835 | 0.458 | 0.775 | 0.579 | 0.196 | 0.346 | 0.683 | 16.0 |
-| 195 | 0.578 | 0.968 | 0.705 | 0.3 | 0.744 | 0.399 | 0.063 | 0.312 | 0.741 | 16.5 |
-| 62 | 0.581 | 0.871 | 0.71 | 0.449 | 0.719 | 0.675 | 0.103 | 0.28 | 0.821 | 2.0 |
-| 86 | 0.583 | 0.884 | 0.756 | 0.359 | 0.731 | 0.514 | 0.222 | 0.349 | 0.773 | 18.5 |
-| 133 | 0.595 | 0.907 | 0.835 | 0.61 | 0.684 | 0.79 | 0.416 | 0.38 | 0.807 | 8.75 |
-| 166 | 0.761 | 0.949 | 0.837 | 0.703 | 0.818 | 0.665 | 0.389 | 0.435 | 0.927 | 7.75 |
-| 164 | 0.762 | 0.947 | 0.821 | 0.72 | 0.783 | 0.81 | 0.492 | 0.431 | 0.962 | 8.75 |
-| 2 | 0.763 | 0.989 | 0.825 | 0.643 | 0.789 | 0.782 | 0.471 | 0.423 | 0.957 | 4.5 |
-| 1 | 0.764 | 0.989 | 0.83 | 0.648 | 0.803 | 0.824 | 0.433 | 0.443 | 0.932 | 2.5 |
-| 130 | 0.773 | 0.973 | 0.842 | 0.75 | 0.805 | 0.684 | 0.16 | 0.442 | 0.945 | 5.0 |
-| 136 | 0.776 | 1.0 | 0.822 | 0.752 | 0.788 | 0.809 | 0.786 | 0.422 | 0.969 | 9.5 |
-| 110 | 0.779 | 0.976 | 0.84 | 0.747 | 0.809 | 0.755 | 0.265 | 0.455 | 0.954 | 5.0 |
-| 127 | 0.781 | 0.969 | 0.84 | 0.553 | 0.805 | 0.824 | 0.435 | 0.49 | 0.955 | 13.25 |
-| 93 | 0.787 | 0.955 | 0.848 | 0.773 | 0.822 | 0.794 | 0.365 | 0.44 | 0.945 | 5.75 |
-| 85 | 0.789 | 0.992 | 0.845 | 0.715 | 0.809 | 0.804 | 0.292 | 0.443 | 0.975 | 9.5 |
+| 84 | 0.144 | 0.942 | 0.444 | 0.034 | 0.079 | 0.416 | 0.557 | 0.136 | 0.155 | 1.25 |
+| 102 | 0.327 | 0.958 | 0.505 | 0.05 | 0.386 | 0.487 | 0.074 | 0.3 | 0.342 | 1.25 |
+| 151 | 0.441 | 0.976 | 0.732 | 0.293 | 0.54 | 0.255 | 0.11 | 0.43 | 0.501 | 4.75 |
+| 129 | 0.589 | 0.993 | 0.839 | 0.463 | 0.647 | 0.67 | 0.327 | 0.513 | 0.831 | 26.75 |
+| 184 | 0.667 | 0.936 | 0.984 | 0.717 | 0.723 | 0.758 | 0.497 | 0.619 | 0.766 | 6.0 |
+| 193 | 0.678 | 0.966 | 0.994 | 0.576 | 0.939 | 0.67 | 0.254 | 0.638 | 0.702 | 17.5 |
+| 118 | 0.687 | 0.984 | 0.889 | 0.421 | 0.891 | 0.695 | 0.083 | 0.684 | 0.691 | 3.5 |
+| 195 | 0.723 | 0.968 | 0.88 | 0.391 | 0.931 | 0.508 | 0.09 | 0.711 | 0.741 | 16.75 |
+| 133 | 0.73 | 0.92 | 0.986 | 0.747 | 0.85 | 0.941 | 0.524 | 0.605 | 0.807 | 8.75 |
 
-## 2. Consistencia: ¿cada route_id apunta a un solo sentido? (sin 61 y 62)
+## 2. Pureza: ¿cada route_id apunta a un solo sentido? (sin 61 y 62)
 
-Pureza = fracción del grupo de cabecera mayoritario del route_id (dentro de día y línea), ponderada por pings (pings en viaje) o por viajes (route_id mayoritario del viaje, >= 3 pings). El sentido es el del viaje ex post (geo2 + geo3): etiqueta aproximada.
-
-| unidad | route_id (día-línea) | n | pureza ponderada | route_id con pureza < 0,9 (% de n) |
+| unidad | route_id (día-línea) | n | pureza ponderada | % de n en route_id con pureza < 0,9 |
 |---|---|---|---|---|
-| pings | 4456 | 10731198 | 0.9502 | 13.7 |
-| viajes | 3665 | 171788 | 0.9406 | 18.7 |
+| pings | 4589 | 12784217 | 0.9507 | 13.4 |
+| viajes | 3756 | 203888 | 0.9413 | 18.4 |
 
-Por línea (pings): P10 0.882, P50 0.982, P90 0.997 (124 líneas con route_id y >= 2 grupos).
+Por línea (pings; 124 líneas): P10 0.884, P50 0.982, P90 0.997. Bajo 0,9: 197 (0.73), 28 (0.74), 129 (0.77), 136 (0.77), 57 (0.78), 151 (0.78), 182 (0.80), 96 (0.82), 87 (0.84), 7 (0.86), 194 (0.87), 164 (0.88), 118 (0.88), 86 (0.89), 8 (0.90). 39: 0.997. 132: 0.961. 42: 0.930. 168: 0.965.
 
-Líneas con pureza por pings < 0,9: 28 (0.74), 197 (0.74), 129 (0.76), 57 (0.76), 136 (0.78), 182 (0.80), 151 (0.81), 96 (0.82), 87 (0.84), 7 (0.86), 86 (0.87), 194 (0.88), 8 (0.88), 164 (0.88), 118 (0.88).
+## 3. Vuelta en la cabecera: route_id contra la geometría de v0 (sin 61 y 62)
 
-## 3. Vuelta en la cabecera: ¿cuándo cambia el route_id?
-
-Vuelta = dos viajes ex post consecutivos del mismo coche, con recorrido, de grupos de cabecera distintos y separados <= 60 min. route_id de cada viaje = mayoría en su mitad central (>= 3 pings). Tiempos respecto del inicio del viaje nuevo (primer ping del viaje, geo2: salida de la cabecera); negativo = antes de salir. Resolución ~1 min (ts por lote).
+Vueltas: 163093.
 
 | tipo | vueltas | % |
 |---|---|---|
-| cambia | 119876 | 72.8 |
-| sin route_id en algun viaje | 42671 | 25.9 |
-| mismo route_id en los dos sentidos | 2024 | 1.2 |
+| cambia | 146800 | 90.0 |
+| sin route_id en algun viaje | 13908 | 8.5 |
+| mismo route_id en los dos sentidos | 2385 | 1.5 |
 
 ### Primer ping con el route_id nuevo (vueltas que cambian)
 
 | momento | vueltas | % |
 |---|---|---|
-| antes de terminar el viaje anterior | 3424 | 2.9 |
-| en la cabecera (entre viajes) | 32126 | 26.8 |
-| al salir (<= 2 min) | 18904 | 15.8 |
-| 2-10 min despues de salir | 48693 | 40.6 |
-| > 10 min despues de salir | 15792 | 13.2 |
-| no aparece | 937 | 0.8 |
+| antes de terminar el viaje anterior | 4057 | 2.8 |
+| en la cabecera (entre viajes) | 40084 | 27.3 |
+| al salir (<= 2 min) | 22105 | 15.1 |
+| 2-10 min despues de salir | 59642 | 40.6 |
+| > 10 min despues de salir | 19698 | 13.4 |
+| no aparece | 1214 | 0.8 |
 
-| medida (min) | n | P10 | P50 | P90 | IC95 P50 (coche-día) |
+| medida (min) | n | P10 | P50 | P90 | IC95 P50 |
 |---|---|---|---|---|---|
-| primer ping con el rid nuevo − salida | 118939 | -5.5 | 2.5 | 12.3 | [2.5, 2.8] |
-| último ping con el rid viejo − salida | 118977 | -39.0 | -12.9 | 1.0 | [-13.0, -12.5] |
-| primer ping con el rid nuevo − fin del viaje anterior | 118939 | 2.0 | 14.0 | 39.1 | [14.0, 14.1] |
-| fin anterior → salida | 119876 | 0.0 | 12.0 | 35.0 | [12.0, 12.0] |
+| primer ping con el route_id nuevo − salida (vueltas que cambian) | 145586 | -5.4 | 2.5 | 12.5 | [2.5, 2.6] |
+| último ping con el route_id viejo − salida (vueltas que cambian) | 145571 | -40.9 | -13.0 | 1.0 | [-13.0, -12.6] |
+| fin del viaje anterior → salida (todas) | 163093 | 0.0 | 11.5 | 35.0 | [11.4, 11.9] |
 
-Fracción de pings sin route_id entre el fin del viaje anterior y la salida (media por vuelta): 0.65 (n = 85096).
+Pings sin route_id entre el fin del viaje anterior y la salida: 64 % (media por vuelta, n = 103291).
 
-Por línea (>= 20 vueltas que cambian: 122 líneas), P50 del primer ping con el rid nuevo − salida: P10 entre líneas 0.0 min, mediana 2.5, P90 5.5. Fracción de vueltas con el rid nuevo antes de salir: mediana entre líneas 0.29 (P10 0.05, P90 0.57).
+### Geometría de v0 contra route_id, desde la salida del viaje nuevo
 
-Líneas donde el route_id NO distingue el sentido (>= 50 % de las vueltas con route_id en los dos viajes tienen el mismo): ninguna.
+t_geo = primer ping (desde la salida) en que v0 tiene sentido confirmado con todos los candidatos del grupo nuevo (se busca hasta el fin del viaje o 40 min). t_rid = primer ping desde el fin del viaje anterior cuyo route_id mapea (mayoría del día) al grupo nuevo. Ambos en min respecto de la salida. Todas las vueltas, con o sin route_id.
 
-61 y 62 (aparte): 1 vueltas que cambian; P50 primer ping nuevo − salida -8.0 min.
+Estado de v0 en el primer ping del viaje nuevo: sin 48.3 %; viejo 27.9 %; correcto 23.8 %.
 
-## 4. Techo cubierto en la vara de la capa 1 (2–15 min, sin 61 y 62)
+| medida (min) | n con dato | % sin dato | P10 | P50 | P90 | IC95 P50 |
+|---|---|---|---|---|---|---|
+| t_geo (geometría confirma y acierta) | 151735 | 7.0 | 0.0 | 1.9 | 8.0 | [1.6, 1.9] |
+| t_rid (aparece el route_id nuevo) | 150989 | 7.4 | -5.0 | 2.4 | 10.5 | [2.1, 2.5] |
+| t_rid − t_geo (los dos con dato) | 142605 |  | -10.0 | 0.0 | 6.0 | [0.0, 0.0] |
 
-route_id del coche = el del último ping con route_id entre t − 15 min y t. Sentido del route_id: (día) grupo mayoritario del route_id con todos los pings del día de la línea; (causal) mayoría con pings de otros coches anteriores a t (>= 3, sin empate). Sentido real: fantasma → grupo del recorrido ex post (`sid_real`); fuera de V y pasos bien → grupo del viaje ex post del cruce.
+- Geometría confirma en el primer ping del viaje (t_geo = 0): 23.8 %; a <= 2 min: 53.9 %; a <= 5 min: 76.1 %; no confirma en el viaje / 40 min: 7.0 %.
+- route_id llega antes que la geometría en 32.5 % de todas las vueltas (37.2 % de las que tienen los dos); por P10 / P50 / P90 = 1.0 / 4.4 / 22.0 min. Llegan en el mismo ping: 14.2 %; geometría antes: 40.8 %; route_id sin geometría en el viaje: 5.1 %.
+- Tiempo con v0 en el sentido viejo (confirmado) entre la salida y t_geo: media 0.87 min; vueltas con algo de tiempo en el viejo: 31.0 %.
 
+### Pasos de la capa 1 (2–15) entre la salida y la confirmación geométrica
 
-### Variante dia
+Filas del techo y pasos anunciados del coche con t en [salida, salida + t_geo) (sin confirmación: hasta el fin del viaje o 40 min). Variante día.
 
-| clase | masa | correcto % | incorrecto % | sin_dato % |
-|---|---|---|---|---|
-| fantasma v0, causa otro sentido (masa pA·(1−y)) | 55409.7 | 55.6 | 23.0 | 21.5 |
-| fuera de V a) sentido equivocado (pasos) | 29574.0 | 23.2 | 44.2 | 32.6 |
-| fuera de V b) cabecera / entre viajes (pasos) | 155252.0 | 12.1 | 53.1 | 34.8 |
-|   — entre_viajes | 87227.0 | 19.4 | 39.4 | 41.2 |
-|   — fin_viaje_anterior | 68025.0 | 2.9 | 70.6 | 26.5 |
-| **techo (F + a + b)** | 240235.7 | 23.5 | 45.0 | 31.4 |
-| pasos hoy anunciados (P > 0, y = 1; masa P) | 2569380.8 | 72.2 | 3.8 | 24.0 |
+| clase | masa en el intervalo | % de la clase | R1 correcto % | R1 incorrecto % | R1 sin_dato % | R0 incorrecto % |
+|---|---|---|---|---|---|---|
+| fantasma sentido | 10965.0 | 19.9 | 35.4 | 47.1 | 17.5 | 60.3 |
+| fuera a | 22743.0 | 78.5 | 17.9 | 24.8 | 57.3 | 66.0 |
+| fuera b | 412.0 | 0.3 | 24.8 | 55.1 | 20.1 | 63.6 |
+| pasos anunciados | 61711.0 | 2.4 | 66.0 | 20.6 | 13.4 | 27.4 |
 
-Cubierto correcto: 23.5 % del techo [IC95 23.0, 24.0]; daño (pasos hoy anunciados que el route_id mandaría al otro sentido, masa P): 98103 = 40.8 % del techo [39.9, 41.8]; **neto -17.3 %** [-18.4, -16.3] (criterio: >= 25 %). IC95 bootstrap por coche-día (25229 coche-día, B = 1000).
+## 4. Techo cubierto en la capa 1 (2–15 min, sin 61 y 62)
 
-Las 10 líneas con más techo cubierto neto (variante día; masa):
+Techo = fantasma por otro sentido + fuera de V a) + b): 237391. Pasos hoy anunciados (masa P): 2533383. Neto = (correcto − daño) / techo; daño = masa P de pasos anunciados cuyo route_id apunta a otro sentido. Criterio: neto >= 25 %. IC95 bootstrap por coche-día (25260 coche-día, B = 1000).
 
-| line | techo | correcto | incorrecto | sin_dato | dano | neto | neto_% | f_pings_rid |
+| regla | variante | correcto % | incorrecto % | sin dato % | daño (% techo) | daño (% anunciado) | neto % | pasa |
 |---|---|---|---|---|---|---|---|---|
-| 159 | 5405.5 | 2115.5 | 1101.5 | 2188.5 | 104.5 | 2011.0 | 37.2 | 0.7 |
-| 98 | 2300.0 | 1628.7 | 286.3 | 385.0 | 371.4 | 1257.4 | 54.7 | 0.8 |
-| 182 | 5840.0 | 2192.7 | 2535.7 | 1111.6 | 1163.3 | 1029.5 | 17.6 | 0.7 |
-| 78 | 2631.5 | 1691.8 | 226.5 | 713.2 | 711.5 | 980.2 | 37.3 | 0.7 |
-| 68 | 12321.5 | 1683.8 | 7923.8 | 2714.0 | 744.8 | 939.0 | 7.6 | 0.7 |
-| 12 | 5555.8 | 1821.2 | 2510.8 | 1223.8 | 890.5 | 930.7 | 16.8 | 0.7 |
-| 51 | 1562.8 | 896.0 | 207.2 | 459.5 | 16.5 | 879.5 | 56.3 | 0.7 |
-| 166 | 2200.0 | 1360.5 | 227.5 | 612.0 | 485.7 | 874.8 | 39.8 | 0.8 |
-| 136 | 2495.2 | 1631.3 | 371.2 | 492.7 | 853.0 | 778.3 | 31.2 | 0.8 |
-| 150 | 1670.8 | 796.5 | 569.8 | 304.5 | 88.0 | 708.5 | 42.4 | 0.7 |
+| R0 | dia | 28.2 [27.7, 28.7] | 55.0 | 16.8 | 49.8 | 4.7 | -21.6 [-22.8, -20.4] | no |
+| R0 | causal | 27.9 [27.4, 28.4] | 55.1 | 17.1 | 50.7 | 4.8 | -22.9 [-24.1, -21.7] | no |
+| R1 | dia | 27.1 [26.6, 27.6] | 33.3 | 39.5 | 27.5 | 2.6 | -0.4 [-1.4, 0.6] | no |
+| R1 | causal | 26.8 [26.3, 27.3] | 33.5 | 39.8 | 28.5 | 2.7 | -1.7 [-2.7, -0.7] | no |
+| R2 | dia | 25.1 [24.7, 25.6] | 30.2 | 44.7 | 26.3 | 2.5 | -1.2 [-2.2, -0.2] | no |
+| R2 | causal | 24.8 [24.4, 25.3] | 30.3 | 44.9 | 27.3 | 2.6 | -2.5 [-3.5, -1.6] | no |
+| R3 | dia | 21.8 [21.4, 22.2] | 20.1 | 58.1 | 18.3 | 1.7 | 3.5 [2.7, 4.2] | no |
+| R3 | causal | 21.6 [21.1, 22.0] | 20.2 | 58.2 | 19.0 | 1.8 | 2.6 [1.8, 3.3] | no |
 
-Neto sumado de las líneas con neto > 0: 17043; el top 10 es el 61 %. Líneas con neto > 0: 44; con neto < 0: 80.
+### Por clase, variante dia (% de la masa de la clase: correcto / incorrecto / sin dato)
 
-61 y 62 (aparte): techo 1700, correcto 37.5 %, daño 18.
+| clase | masa | R0 | R1 | R2 | R3 |
+|---|---|---|---|---|---|
+| fantasma v0, causa otro sentido (masa pA·(1−y)) | 55033.0 | 66.9 / 27.5 / 5.6 | 63.1 / 23.7 / 13.2 | 59.5 / 21.5 / 18.9 | 46.3 / 16.3 / 37.4 |
+| fuera de V a) sentido equivocado (pasos) | 28973.0 | 28.2 / 54.4 / 17.3 | 27.5 / 21.6 / 50.9 | 27.0 / 20.3 / 52.7 | 22.1 / 7.5 / 70.4 |
+| fuera de V b) cabecera / entre viajes (pasos) | 153385.0 | 14.3 / 65.0 / 20.7 | 14.1 / 39.0 / 46.8 | 12.4 / 35.1 / 52.4 | 12.9 / 23.9 / 63.2 |
+| — b, entre viajes | 85457.0 | 23.1 / 48.2 / 28.7 | 22.8 / 12.5 / 64.6 | 20.1 / 10.1 / 69.7 | 21.1 / 4.4 / 74.5 |
+| — b, fin del viaje anterior | 67928.0 | 3.2 / 86.0 / 10.7 | 3.2 / 72.4 / 24.5 | 2.8 / 66.5 / 30.7 | 2.7 / 48.4 / 48.9 |
+| pasos hoy anunciados (masa P) | 2533383.0 | 88.0 / 4.7 / 7.3 | 87.7 / 2.6 / 9.8 | 86.2 / 2.5 / 11.3 | 77.5 / 1.7 / 20.8 |
 
-### Variante causal
+### Por clase, variante causal (% de la masa de la clase: correcto / incorrecto / sin dato)
 
-| clase | masa | correcto % | incorrecto % | sin_dato % |
-|---|---|---|---|---|
-| fantasma v0, causa otro sentido (masa pA·(1−y)) | 55409.7 | 54.9 | 23.2 | 21.8 |
-| fuera de V a) sentido equivocado (pasos) | 29574.0 | 23.0 | 44.2 | 32.9 |
-| fuera de V b) cabecera / entre viajes (pasos) | 155252.0 | 12.0 | 53.0 | 35.0 |
-|   — entre_viajes | 87227.0 | 19.2 | 39.4 | 41.5 |
-|   — fin_viaje_anterior | 68025.0 | 2.8 | 70.5 | 26.7 |
-| **techo (F + a + b)** | 240235.7 | 23.3 | 45.1 | 31.7 |
-| pasos hoy anunciados (P > 0, y = 1; masa P) | 2569380.8 | 71.9 | 3.9 | 24.2 |
+| clase | masa | R0 | R1 | R2 | R3 |
+|---|---|---|---|---|---|
+| fantasma v0, causa otro sentido (masa pA·(1−y)) | 55033.0 | 66.0 / 28.0 / 6.0 | 62.2 / 24.2 / 13.6 | 58.7 / 22.0 / 19.3 | 45.8 / 16.6 / 37.6 |
+| fuera de V a) sentido equivocado (pasos) | 28973.0 | 27.9 / 54.4 / 17.6 | 27.2 / 21.6 / 51.2 | 26.7 / 20.3 / 53.0 | 21.9 / 7.5 / 70.6 |
+| fuera de V b) cabecera / entre viajes (pasos) | 153385.0 | 14.2 / 64.9 / 20.9 | 14.0 / 39.0 / 47.0 | 12.3 / 35.1 / 52.6 | 12.8 / 23.9 / 63.3 |
+| — b, entre viajes | 85457.0 | 22.9 / 48.2 / 28.9 | 22.6 / 12.5 / 64.9 | 19.9 / 10.2 / 69.9 | 20.9 / 4.4 / 74.7 |
+| — b, fin del viaje anterior | 67928.0 | 3.2 / 85.9 / 10.9 | 3.1 / 72.3 / 24.6 | 2.8 / 66.4 / 30.8 | 2.7 / 48.3 / 49.0 |
+| pasos hoy anunciados (masa P) | 2533383.0 | 87.8 / 4.8 / 7.5 | 87.4 / 2.7 / 9.9 | 85.9 / 2.6 / 11.5 | 77.3 / 1.8 / 20.9 |
 
-Cubierto correcto: 23.3 % del techo [IC95 22.8, 23.7]; daño (pasos hoy anunciados que el route_id mandaría al otro sentido, masa P): 100532 = 41.8 % del techo [40.9, 42.9]; **neto -18.6 %** [-19.7, -17.6] (criterio: >= 25 %). IC95 bootstrap por coche-día (25229 coche-día, B = 1000).
+### Las 10 líneas con más neto (regla R3, variante día; masa)
 
-## 4b. Techo cubierto en la vara de la capa 1 (2–15 min, sin 61 y 62)
+| line | tt | ok | dm | neto | neto_% | f_pings_rid |
+|---|---|---|---|---|---|---|
+| 34 | 6467.0 | 2174.6 | 39.0 | 2135.6 | 33.0 | 0.8 |
+| 159 | 5294.0 | 2101.0 | 9.0 | 2092.0 | 39.5 | 0.9 |
+| 12 | 5427.2 | 1916.5 | 115.5 | 1801.0 | 33.2 | 0.9 |
+| 98 | 2291.4 | 1891.0 | 179.7 | 1711.3 | 74.7 | 0.9 |
+| 68 | 12215.8 | 1867.5 | 367.0 | 1500.5 | 12.3 | 0.9 |
+| 78 | 2618.0 | 1658.0 | 455.5 | 1202.5 | 45.9 | 0.8 |
+| 51 | 1466.5 | 1150.0 | 14.5 | 1135.5 | 77.4 | 0.9 |
+| 166 | 2194.3 | 1471.8 | 478.2 | 993.6 | 45.3 | 0.9 |
+| 33 | 3420.2 | 1409.0 | 461.9 | 947.1 | 27.7 | 0.9 |
+| 8 | 5317.7 | 2084.4 | 1165.2 | 919.3 | 17.3 | 0.9 |
 
-Días sanos (sin el 2026-09-15, sin route_id de 03 a 14 h): 2026-09-16, 2026-09-19, 2026-10-04.
+Líneas con neto > 0: 86; < 0: 38; con neto >= 25 % de su techo: 31.
 
-- Variante dia: techo 164563; correcto 28.4 % [27.8, 29.1], incorrecto 54.8 %, sin dato 16.7 %; daño 79989 (4.6 % de la masa anunciada que pasa; 48.6 % del techo); **neto -20.2 %** [-21.6, -18.8].
-- Variante causal: techo 164563; correcto 28.1 % [27.5, 28.7], incorrecto 54.9 %, sin dato 17.0 %; daño 81791 (4.7 % de la masa anunciada que pasa; 49.7 % del techo); **neto -21.6 %** [-23.1, -20.2].
-
-Por minutos desde la salida del viaje en curso del coche en t (variante día; % de la masa de cada clase):
-
-| clase | min desde la salida | % de la masa | correcto % | incorrecto % |
-|---|---|---|---|---|
-| fantasma sentido | 0-5 | 13.5 | 32.4 | 60.6 |
-| fantasma sentido | 10-20 | 7.6 | 69.0 | 25.8 |
-| fantasma sentido | 5-10 | 5.9 | 45.2 | 50.6 |
-| fantasma sentido | > 20 | 60.1 | 83.9 | 13.8 |
-| fantasma sentido | fuera de viaje | 12.8 | 39.0 | 43.4 |
-| fuera a | 0-5 | 72.3 | 18.4 | 62.6 |
-| fuera a | 10-20 | 3.5 | 46.2 | 37.2 |
-| fuera a | 5-10 | 11.0 | 29.0 | 58.0 |
-| fuera a | > 20 | 13.1 | 80.8 | 8.5 |
-| fuera a | fuera de viaje | 0.0 | 100.0 | 0.0 |
-| fuera b | 0-5 | 0.1 | 31.9 | 28.9 |
-| fuera b | 10-20 | 0.6 | 11.8 | 76.8 |
-| fuera b | 5-10 | 0.2 | 18.8 | 59.6 |
-| fuera b | > 20 | 35.9 | 2.5 | 86.7 |
-| fuera b | fuera de viaje | 63.1 | 21.7 | 52.1 |
-| pasos anunciados | 0-5 | 4.9 | 63.3 | 18.3 |
-| pasos anunciados | 10-20 | 13.9 | 90.4 | 3.2 |
-| pasos anunciados | 5-10 | 6.7 | 83.4 | 7.5 |
-| pasos anunciados | > 20 | 71.1 | 92.8 | 2.0 |
-| pasos anunciados | fuera de viaje | 3.4 | 22.9 | 41.3 |
-
-Del daño (variante día), 30.3 % cae en los primeros 10 min del viaje en curso y 29.9 % fuera de viaje.
+61 y 62 (aparte, R3, día): techo 1620, correcto 26.4 %, daño 10.

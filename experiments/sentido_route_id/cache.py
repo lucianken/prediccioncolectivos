@@ -1,4 +1,4 @@
-"""Cache local de pings (con route_id) y viajes ex post por (dia, linea), para la etapa 0 de sentido por route_id.
+"""Cache local de pings (con route_id) y viajes ex post por (dia, linea), para el experimento de sentido por route_id.
 
 Cada dia se copia de Z:/grabaciones una sola vez a data/ml/sentido_route_id/raw/ y se lee de ahi (`run.load_day`: segmentador
 geo2 + asignacion geo3, recorridos G1). Salida en data/ml/sentido_route_id/cache/:
@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data/ml/sentido_route_id"
 RAW, CACHE = DATA / "raw", DATA / "cache"
 E1 = ROOT / "data/ml/replay/metricas_v2/e1_g1"
-DIAS = ("2026-09-15", "2026-09-16", "2026-09-19", "2026-10-04")
+DIAS = ("2026-09-16", "2026-09-17", "2026-09-19", "2026-10-04")  # 2026-09-15 excluido: sin route_id de 03 a 14 h
 
 
 def lineas() -> list[str]:

@@ -83,3 +83,40 @@ def test_resultado():
     assert L.resultado(1, 1) == "correcto"
     assert L.resultado(0, 1) == "incorrecto"
     assert L.resultado(-1, 1) == "sin_dato"
+
+
+def test_r1_sin_arrastre():
+    ts, rids = [0.0, 60.0, 120.0], ["A", "A", ""]
+    assert L.regla_r0(ts, rids, 130.0) == "A"
+    assert L.regla_r1(ts, rids, 130.0) == ""
+    assert L.regla_r1(ts, rids, 70.0) == "A"
+
+
+def test_r2_ventana_y_vacio_posterior():
+    ts, rids = [0.0, 60.0, 120.0], ["A", "B", ""]
+    assert L.regla_r2(ts, rids, 130.0) == ""          # despues de B vino un vacio
+    assert L.regla_r2([0.0, 60.0], ["A", "B"], 100.0) == "B"
+    assert L.regla_r2([0.0], ["A"], 500.0) == ""       # ultimo ping fuera de los 3 min
+
+
+def test_r3_descarta_racha_previa_a_la_cabecera():
+    ts = [0.0, 60.0, 120.0, 180.0, 240.0]
+    en_cab = [False, False, True, True, False]
+    # el viejo "A" sigue despues de pasar por la cabecera: se descarta
+    assert L.regla_r3(ts, ["A", "A", "A", "A", "A"], en_cab, 250.0) == ""
+    # el nuevo "B" nace en la cabecera: vale
+    assert L.regla_r3(ts, ["A", "A", "", "B", "B"], en_cab, 250.0) == "B"
+    # sin visita a cabecera: igual que R1
+    assert L.regla_r3(ts, ["A"] * 5, [False] * 5, 250.0) == "A"
+
+
+def test_cerca_de():
+    m = L.cerca_de([-34.6, -34.61], [-58.4, -58.4], [(-34.6, -58.4)], 300.0)
+    assert list(m) == [True, False]
+
+
+def test_estado_sentido():
+    assert L.estado_sentido(True, [1, 1], 1) == "correcto"
+    assert L.estado_sentido(True, [0], 1) == "viejo"
+    assert L.estado_sentido(True, [0, 1], 1) == "sin"
+    assert L.estado_sentido(False, [1], 1) == "sin"

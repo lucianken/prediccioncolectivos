@@ -1,5 +1,5 @@
-"""Etapa 0 de sentido por route_id: funciones puras (fase del ping, route_id de un viaje, vuelta en la cabecera, route_id
-causal del coche, mapeo route_id -> grupo de cabecera del dia y causal, resultado contra el sentido real).
+"""Sentido por route_id: funciones puras (fase del ping, route_id de un viaje, vuelta en la cabecera, reglas R0-R3 del route_id
+del coche, estado del sentido de v0, mapeo route_id -> grupo de cabecera del dia y causal, resultado contra el sentido real).
 
 Sentido = grupo de cabecera de salida del recorrido (`core.direction_groups`). route_id = string del feed CABA ("" = vacio).
 Los ts son los del ping (CABA estampa por lote, ~1/min); nunca se suma CABA_TS_OFFSET_S.
@@ -175,3 +175,90 @@ def resultado(grupo_rid: int, grupo_real: int) -> str:
     if grupo_rid < 0 or grupo_real < 0:
         return "sin_dato"
     return "correcto" if grupo_rid == grupo_real else "incorrecto"
+
+
+# --- Reglas de route_id del coche en t (todas causales: solo pings con ts <= t) ---------------------------------------
+REGLAS = ("R0", "R1", "R2", "R3")
+VENTANA_R2_S = 180.0
+RADIO_CABECERA_M = 300.0
+
+
+def _ultimo(ts, t: float) -> int:
+    return int(np.searchsorted(np.asarray(ts, float), t, side="right")) - 1
+
+
+def regla_r0(ts, rids, t: float) -> str:
+    """R0: route_id del ultimo ping con route_id no vacio en [t - 15 min, t]."""
+    return rid_causal(ts, rids, t, VENTANA_S)
+
+
+def regla_r1(ts, rids, t: float) -> str:
+    """R1: route_id del ultimo ping del coche (ts <= t); vacio -> sin dato."""
+    j = _ultimo(ts, t)
+    return rids[j] if j >= 0 else ""
+
+
+def regla_r2(ts, rids, t: float, ventana_s: float = VENTANA_R2_S) -> str:
+    """R2: route_id del ultimo ping no vacio de [t - ventana_s, t], solo si ningun ping posterior (<= t) vino vacio."""
+    ts = np.asarray(ts, float)
+    j = _ultimo(ts, t)
+    i = j
+    while i >= 0 and ts[i] >= t - ventana_s:
+        if rids[i]:
+            return rids[i] if all(rids[x] for x in range(i + 1, j + 1)) else ""
+        i -= 1
+    return ""
+
+
+def regla_r3(ts, rids, en_cab, t: float) -> str:
+    """R3: R1, descartando el route_id si su racha (pings consecutivos con ese mismo route_id que terminan en el ultimo)
+    empezo antes de la entrada a la ultima visita a una cabecera (racha de pings a <= RADIO_CABECERA_M de la cabecera de
+    algun grupo; causal). Una racha que nace en la cabecera o despues vale."""
+    j = _ultimo(ts, t)
+    if j < 0 or not rids[j]:
+        return ""
+    s = j
+    while s > 0 and rids[s - 1] == rids[j]:
+        s -= 1
+    c = np.flatnonzero(np.asarray(en_cab[: j + 1], bool))
+    if not len(c):
+        return rids[j]
+    e = c[-1]
+    while e > 0 and en_cab[e - 1]:
+        e -= 1
+    return rids[j] if s >= e else ""
+
+
+def regla(nombre: str, ts, rids, t: float, en_cab=None) -> str:
+    if nombre == "R0":
+        return regla_r0(ts, rids, t)
+    if nombre == "R1":
+        return regla_r1(ts, rids, t)
+    if nombre == "R2":
+        return regla_r2(ts, rids, t)
+    return regla_r3(ts, rids, en_cab, t)
+
+
+def cerca_de(lat, lon, puntos, radio_m: float = RADIO_CABECERA_M) -> np.ndarray:
+    """Pings a <= radio_m de alguno de los puntos [(lat, lon)]."""
+    lat, lon = np.asarray(lat, float), np.asarray(lon, float)
+    out = np.zeros(len(lat), bool)
+    for la, lo in puntos:
+        dy = (lat - la) * 111_320.0
+        dx = (lon - lo) * 111_320.0 * np.cos(np.radians(la))
+        out |= np.hypot(dx, dy) <= radio_m
+    return out
+
+
+# --- Sentido de la regla geometrica vigente (v0) respecto del grupo del viaje nuevo ------------------------------------
+def estado_sentido(confirmado: bool, grupos_cand, g_nuevo: int) -> str:
+    """`correcto`: sentido confirmado y todos los candidatos del grupo nuevo; `viejo`: confirmado y ningun candidato del
+    grupo nuevo; `sin`: sin sentido confirmado, sin candidatos o candidatos de ambos grupos."""
+    gs = set(grupos_cand)
+    if not confirmado or not gs:
+        return "sin"
+    if gs == {g_nuevo}:
+        return "correcto"
+    if g_nuevo not in gs:
+        return "viejo"
+    return "sin"
