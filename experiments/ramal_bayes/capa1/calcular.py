@@ -80,9 +80,9 @@ def eventos_dia(day):
     return out
 
 
-def candidatos_dia(day, lines):
-    """{line: ({(lote, vid): [shape_id]}, lotes ordenados)} de red.grabacion v0."""
-    fs = [g / f"{day}_v0.parquet" for g in GRABS if (g / f"{day}_v0.parquet").exists()]
+def candidatos_dia(day, lines, grabs=None):
+    """{line: ({(lote, vid): [shape_id]}, lotes ordenados)} de red.grabacion v0 (en GRABS o en las carpetas `grabs`)."""
+    fs = [Path(g) / f"{day}_v0.parquet" for g in (grabs or GRABS) if (Path(g) / f"{day}_v0.parquet").exists()]
     g = pd.concat([pd.read_parquet(f, columns=["lote_ts", "id", "line", "shape_id"]) for f in fs])
     g = g[g.shape_id.notna() & g.line.isin(lines)]
     out = {}

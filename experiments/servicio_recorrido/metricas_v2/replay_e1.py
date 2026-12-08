@@ -191,14 +191,19 @@ def cargar_prior(day: str, line: str, grab=GRAB) -> dict | None:
 
 
 def tarea(a):
-    day, lines, out, model, shapes, grab = a
+    day, lines, out, model, shapes, grab = a[:6]
+    cache, geom = a[6:8] if len(a) > 6 else (None, None)
     out = Path(out)
     todo = [ln for ln in lines if not (out / f"{day}_{ln}.parquet").exists()]
     if not todo:
         return day, lines, 0.0
     t0 = time.time()
     bundle = PR.load_bundle(str(model))
-    per_line = run.load_day(day, set(todo), "Z:/grabaciones", str(ROOT / "LABEL_LINE_MAP.json"), str(shapes))
+    if cache:
+        from experiments.ramal_bayes.v2_10d import cache_dias
+        per_line = cache_dias.cargar(day, todo, geom, cache)
+    else:
+        per_line = run.load_day(day, set(todo), "Z:/grabaciones", str(ROOT / "LABEL_LINE_MAP.json"), str(shapes))
     print(f"{day}: lectura {time.time()-t0:.0f}s ({len(todo)} lineas)", flush=True)
     insts = core.instants_for_day(day, step_min=10)
     for ln in todo:
@@ -230,6 +235,9 @@ def main():
     ap.add_argument("--model", default=str(MODEL), help="export (paquete) del modelo; por defecto G1")
     ap.add_argument("--shapes-dir", default="", help="line_shapes; por defecto G1 (se extrae del commit si falta)")
     ap.add_argument("--grab", default=str(GRAB), help="salidas de red.grabacion con PriorCabecera (pC)")
+    ap.add_argument("--cache", default="", help="cache de dias ya parseados (ramal_bayes/v2_10d/cache_dias.py); por defecto se lee "
+                                                "Z:/grabaciones. Tiene que estar parseada con los mismos recorridos que --shapes-dir")
+    ap.add_argument("--geom", default="", help="con --cache: subcarpeta de la cache (recorridos con que se parseo)")
     a = ap.parse_args()
     days = a.days.split(",")
     assert all(d <= HOLDOUT_DESDE for d in days), "dias posteriores a 2026-11-10 reservados (hold-out)"
@@ -237,10 +245,11 @@ def main():
     Path(a.out).mkdir(parents=True, exist_ok=True)
     run.write_run_meta(a.out, {"fecha": time.strftime("%Y-%m-%dT%H:%M:%S"), "model": a.model, "days": days,
                                "lines": a.lines, "shapes_dir": shapes, "grab": a.grab, "etapa": "E1",
+                               **({"cache": a.cache, "geom": a.geom} if a.cache else {}),
                                "geometria": geometria.meta(a.model, shapes)})
     lines = a.lines.split(",")
     k = min(a.chunks, len(lines))
-    tareas = [(d, lines[i::k], a.out, a.model, shapes, a.grab) for d in days for i in range(k)]
+    tareas = [(d, lines[i::k], a.out, a.model, shapes, a.grab, a.cache or None, a.geom) for d in days for i in range(k)]
     t0 = time.time()
     if a.workers == 1:
         for x in tareas:

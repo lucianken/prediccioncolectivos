@@ -10,6 +10,9 @@ del oraculo pD): indice entre los candidatos, -1 si no esta entre ellos, -2 sin 
 Salidas en data/ml/ramal_bayes/v2/feat/: {dia}.q.parquet (consultas), {dia}.c.parquet (candidatos), {dia}.sal.parquet (salidas
 de cabeceras multi-ramal con viaje anterior en vivo y ex post, solo fit: insumo de la tabla de memoria).
   python -m experiments.ramal_bayes.v2.extraer --days ... [--workers 4]
+Opciones para otra geometria / otros dias de medicion (por defecto, lo de arriba: G1, e1_g1, grabaciones v0 de la capa 1):
+  --medicion (los dias dados son de medicion), --e1, --grabs (carpetas de red.grabacion v0, separadas por coma), --export,
+  --shapes-dir, --cache/--geom (dias ya parseados por `ramal_bayes/v2_10d/cache_dias.py`, en lugar de leer Z:).
 """
 from __future__ import annotations
 
@@ -41,12 +44,17 @@ def lineas_multi():
     return sorted(e0.line[e0.n_ramales > 1])
 
 
-def leer(day, lines, con_viajes):
-    """{line: {vid: Veh}} con pings y (si con_viajes) viajes ex post, como prediccion.replay.run.load_day (una sola lectura)."""
+def leer(day, lines, con_viajes, cfg=None):
+    """{line: {vid: Veh}} con pings y (si con_viajes) viajes ex post, como prediccion.replay.run.load_day (una sola lectura).
+    Con cfg["cache"]: los Veh de la cache (ya traen los viajes ex post de load_day con esos recorridos)."""
     from red.label_map import load_label_line_data, resolve_label_line_index
     from prediccion.replay import core, geometria
     from prediccion.v2.day import geometry_for_trip, read_day, segment_vehicles
     from prediccion.v2.shapes import LineShapes
+    cfg = cfg or {}
+    if cfg.get("cache"):
+        from experiments.ramal_bayes.v2_10d import cache_dias
+        return cache_dias.cargar(day, sorted(lines), cfg["geom"], cfg["cache"]), LineShapes(cfg["shapes_dir"])
     li = resolve_label_line_index(load_label_line_data(str(ROOT / "LABEL_LINE_MAP.json")), on_date=day)
     lm = {s: v["line"] for s, v in li.items()}
     vehicles, _, _ = read_day(Path("Z:/grabaciones") / f"{day}.ndjson.gz", lm, set(lines), None, 30, False)
@@ -80,11 +88,13 @@ def consultas_fit(day, lines):
     return out
 
 
-def consultas_medicion(day, lines):
-    cands = CA.candidatos_dia(day, lines)
+def consultas_medicion(day, lines, cfg=None):
+    cfg = cfg or {}
+    cands = CA.candidatos_dia(day, lines, cfg.get("grabs"))
+    e1 = Path(cfg.get("e1") or CA.E1)
     out = {}
     for ln in lines:
-        f = CA.E1 / f"{day}_{ln}.parquet"
+        f = e1 / f"{day}_{ln}.parquet"
         if not f.exists() or ln not in cands:
             continue
         df = pd.read_parquet(f, columns=["vehicle", "t", "in_v", "n_comp"])
@@ -113,8 +123,8 @@ def anterior_expost(v, ts):
     return (prev[-1][2], prev[-1][1]) if prev else (None, np.nan)
 
 
-def procesar_linea(day, ln, vehs, qs, evs, freq, ruido, fit, idx):
-    geo = V.Linea(json.load(open(CA.EXPORT / f"{ln}.json", encoding="utf8")), idx)
+def procesar_linea(day, ln, vehs, qs, evs, freq, ruido, fit, idx, export=None):
+    geo = V.Linea(json.load(open(Path(export or CA.EXPORT) / f"{ln}.json", encoding="utf8")), idx)
     coches = {}
     Q, C, S = [], [], []
     for vid, t, comp in qs:
@@ -200,7 +210,8 @@ def grab_terminada(day):
 
 
 def tarea(a):
-    day, out, esperar = a
+    day, out, esperar = a[:3]
+    cfg = a[3] if len(a) > 3 else {}
     out = Path(out)
     if (out / f"{day}.q.parquet").exists():
         return day, 0, 0.0
@@ -212,10 +223,10 @@ def tarea(a):
     except Exception:
         pass
     t0 = time.time()
-    fit = day not in MEDICION
+    fit = day not in MEDICION and not cfg.get("medicion")
     lines = lineas_multi()
-    qs = consultas_fit(day, lines) if fit else consultas_medicion(day, lines)
-    per, shapes = leer(day, set(qs), fit)
+    qs = consultas_fit(day, lines) if fit else consultas_medicion(day, lines, cfg)
+    per, shapes = leer(day, set(qs), fit, cfg)
     print(f"{day}: lectura {time.time() - t0:.0f}s", flush=True)
     ruido, _ = F.cargar_ajuste()
     freq = CA.freq_fit()
@@ -223,7 +234,8 @@ def tarea(a):
     Q, C, S = [], [], []
     for ln in sorted(qs):
         evs = {vid: x for (L, vid), x in evs_all.items() if L == ln}
-        q, c, s = procesar_linea(day, ln, per.get(ln, {}), qs[ln], evs, freq.get(ln, {}), ruido, fit, shapes.indices(ln))
+        q, c, s = procesar_linea(day, ln, per.get(ln, {}), qs[ln], evs, freq.get(ln, {}), ruido, fit, shapes.indices(ln),
+                                 cfg.get("export"))
         base = sum(1 for _ in Q)
         for x in c:
             x["qid"] += base
@@ -243,9 +255,20 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--out", default=str(OUT))
     ap.add_argument("--esperar", action="store_true", help="dias fit: esperar a que termine su red.grabacion")
+    ap.add_argument("--medicion", action="store_true", help="los dias dados son de medicion (aunque no esten en MEDICION)")
+    ap.add_argument("--e1", default="", help="filas de la capa 1 (replay_e1); por defecto CA.E1 (G1)")
+    ap.add_argument("--grabs", default="", help="carpetas con {dia}_v0.parquet de red.grabacion, separadas por coma")
+    ap.add_argument("--export", default="", help="lines/ del export; por defecto G1")
+    ap.add_argument("--shapes-dir", default="", help="line_shapes para la etiqueta geo3 (con --cache)")
+    ap.add_argument("--cache", default="", help="cache de dias parseados (v2_10d/cache_dias.py)")
+    ap.add_argument("--geom", default="", help="con --cache: subcarpeta de la cache")
     a = ap.parse_args()
+    cfg = {k: v for k, v in dict(medicion=a.medicion, e1=a.e1, grabs=a.grabs.split(",") if a.grabs else None, export=a.export,
+                                 shapes_dir=a.shapes_dir, cache=a.cache, geom=a.geom).items() if v}
+    if a.cache and not a.shapes_dir:
+        ap.error("--cache requiere --shapes-dir (los mismos recorridos con que se parseo)")
     with ProcessPoolExecutor(a.workers) as ex:
-        for day, n, el in ex.map(tarea, [(d, a.out, a.esperar) for d in a.days.split(",")]):
+        for day, n, el in ex.map(tarea, [(d, a.out, a.esperar, cfg) for d in a.days.split(",")]):
             print("hecho", day, n, f"{el:.0f}s", flush=True)
 
 

@@ -1,0 +1,281 @@
+{
+ "simple": {
+  "lineas_oraculo_no_mejora_a_v0": [
+   "2",
+   "10",
+   "17",
+   "22",
+   "25",
+   "34",
+   "41",
+   "42",
+   "49",
+   "61",
+   "62",
+   "74",
+   "79",
+   "84",
+   "92",
+   "102",
+   "111",
+   "114",
+   "117",
+   "133",
+   "143",
+   "146",
+   "153",
+   "154",
+   "158",
+   "164",
+   "166",
+   "177",
+   "184",
+   "194"
+  ],
+  "F2-cal": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.014713023419467897,
+    -0.019474695786333065,
+    -0.010732628624809015
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0574,
+    "62": 0.0104
+   },
+   "3_sin_lineas_oraculo_no_mejora": true,
+   "3b_lineas_que_empeoran_mas_de_0.01": {},
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": true
+  },
+  "F2-mla": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.014207452145413788,
+    -0.019244057810674998,
+    -0.009840667854872845
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0619,
+    "62": 0.0176,
+    "117": 0.0113,
+    "151": 0.01
+   },
+   "3_sin_lineas_oraculo_no_mejora": false,
+   "3b_lineas_que_empeoran_mas_de_0.01": {
+    "151": 0.01
+   },
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": false
+  },
+  "F2-mlb": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.01488273611267886,
+    -0.019986357293921446,
+    -0.010513316234477212
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0625,
+    "62": 0.0188,
+    "93": 0.0123,
+    "151": 0.0113,
+    "117": 0.0109
+   },
+   "3_sin_lineas_oraculo_no_mejora": false,
+   "3b_lineas_que_empeoran_mas_de_0.01": {
+    "93": 0.0123,
+    "151": 0.0113
+   },
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": false
+  },
+  "F2-mlc": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.015027148087303974,
+    -0.020107036982492665,
+    -0.010546997050253203
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0739,
+    "93": 0.0305,
+    "62": 0.0167,
+    "24": 0.0117,
+    "61": 0.0114
+   },
+   "3_sin_lineas_oraculo_no_mejora": false,
+   "3b_lineas_que_empeoran_mas_de_0.01": {
+    "93": 0.0305,
+    "24": 0.0117
+   },
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": false
+  }
+ },
+ "ponderado": {
+  "lineas_oraculo_no_mejora_a_v0": [
+   "2",
+   "10",
+   "17",
+   "22",
+   "25",
+   "34",
+   "41",
+   "42",
+   "49",
+   "61",
+   "62",
+   "74",
+   "79",
+   "84",
+   "92",
+   "102",
+   "114",
+   "117",
+   "133",
+   "143",
+   "146",
+   "154",
+   "158",
+   "164",
+   "166",
+   "177",
+   "184",
+   "194"
+  ],
+  "F2-cal": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.014828488416640417,
+    -0.019380872893000542,
+    -0.011031059378419994
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0576,
+    "62": 0.0102
+   },
+   "3_sin_lineas_oraculo_no_mejora": true,
+   "3b_lineas_que_empeoran_mas_de_0.01": {},
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": true
+  },
+  "F2-mla": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.014323146998146116,
+    -0.019229591151370243,
+    -0.010087110498578815
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0626,
+    "62": 0.0173,
+    "117": 0.011
+   },
+   "3_sin_lineas_oraculo_no_mejora": true,
+   "3b_lineas_que_empeoran_mas_de_0.01": {},
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": true
+  },
+  "F2-mlb": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.01500692978467369,
+    -0.019957421207820743,
+    -0.010846087237933304
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.0632,
+    "62": 0.0185,
+    "93": 0.0123,
+    "151": 0.0112,
+    "117": 0.0106
+   },
+   "3_sin_lineas_oraculo_no_mejora": false,
+   "3b_lineas_que_empeoran_mas_de_0.01": {
+    "93": 0.0123,
+    "151": 0.0112
+   },
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": false
+  },
+  "F2-mlc": {
+   "1_brier_macro_F_menor_A_con_IC": true,
+   "brier_macro_F-A": [
+    -0.015107341801384344,
+    -0.020076783565336393,
+    -0.010778273240822957
+   ],
+   "2_fantasma_no_anunciado_no_empeoran": {
+    "fantasma macro": true,
+    "fantasma micro": true,
+    "no_anunciado macro": true,
+    "no_anunciado micro": true
+   },
+   "3_todas_las_lineas": false,
+   "3_lineas_que_empeoran_mas_de_0.01": {
+    "34": 0.075,
+    "93": 0.031,
+    "62": 0.0163,
+    "24": 0.0115,
+    "61": 0.0112
+   },
+   "3_sin_lineas_oraculo_no_mejora": false,
+   "3b_lineas_que_empeoran_mas_de_0.01": {
+    "93": 0.031,
+    "24": 0.0115
+   },
+   "sigue_forma_todas": false,
+   "sigue_forma_sin_oraculo_no_mejora": false
+  }
+ }
+}
