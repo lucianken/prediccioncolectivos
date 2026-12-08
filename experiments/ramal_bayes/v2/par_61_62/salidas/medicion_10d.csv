@@ -1,0 +1,235 @@
+conjunto,metrica,fuente,macro,macro_lo,macro_hi,micro,micro_lo,micro_hi,n
+principal,fantasma,A0,10.19,4.52,17.26,6.83,3.49,10.91,69673
+principal,fantasma,A1,9.13,3.6,16.11,5.67,2.47,9.82,69673
+principal,fantasma,P,8.62,3.91,13.88,5.87,2.69,9.88,69673
+principal,fantasma,F2par0,9.76,4.62,16.01,6.78,3.48,10.81,69673
+principal,fantasma,F2par,7.93,3.68,13.08,5.58,2.53,9.44,69673
+principal,fantasma,D,8.16,3.38,13.66,5.75,2.47,9.93,69673
+principal,fantasma,A1 - A0,-1.07,-1.6,-0.63,-1.16,-1.81,-0.67,69673
+principal,fantasma,P - A0,-1.57,-3.85,-0.18,-0.95,-1.59,-0.34,69673
+principal,fantasma,F2par0 - A0,-0.44,-1.6,0.26,-0.04,-0.45,0.28,69673
+principal,fantasma,F2par - A0,-2.26,-5.29,-0.52,-1.25,-2.13,-0.6,69673
+principal,fantasma,F2par - F2par0,-1.82,-3.89,-0.6,-1.21,-1.93,-0.6,69673
+principal,fantasma,F2par - P,-0.68,-1.62,0.11,-0.3,-0.8,0.19,69673
+principal,fantasma,D - A0,-2.04,-4.37,-0.65,-1.07,-1.98,-0.29,69673
+principal,no_anunciado,A0,6.99,2.71,13.76,3.57,1.74,6.22,69673
+principal,no_anunciado,A1,10.5,5.39,18.26,5.96,3.42,9.16,69673
+principal,no_anunciado,P,12.77,7.52,18.89,7.45,5.15,9.89,69673
+principal,no_anunciado,F2par0,6.91,2.75,12.12,2.89,1.45,4.47,69673
+principal,no_anunciado,F2par,9.17,4.17,14.44,4.59,2.01,7.63,69673
+principal,no_anunciado,D,3.76,0.21,7.97,1.13,0.11,2.38,69673
+principal,no_anunciado,A1 - A0,3.51,1.82,5.26,2.39,0.83,4.41,69673
+principal,no_anunciado,P - A0,5.77,1.7,9.35,3.88,2.43,5.29,69673
+principal,no_anunciado,F2par0 - A0,-0.09,-4.78,3.54,-0.68,-2.99,1.02,69673
+principal,no_anunciado,F2par - A0,2.18,-3.09,6.83,1.02,-2.11,3.67,69673
+principal,no_anunciado,F2par - F2par0,2.26,0.82,4.3,1.7,0.45,3.61,69673
+principal,no_anunciado,F2par - P,-3.6,-7.41,-1.2,-2.86,-5.46,-1.0,69673
+principal,no_anunciado,D - A0,-3.23,-9.84,1.31,-2.44,-5.3,-0.47,69673
+principal,brier,A0,0.0992,0.0481,0.1613,0.0728,0.0386,0.1107,69673
+principal,brier,A1,0.1043,0.0524,0.1693,0.074,0.0421,0.1097,69673
+principal,brier,P,0.098,0.0487,0.1579,0.0669,0.0375,0.099,69673
+principal,brier,F2par0,0.109,0.0516,0.1747,0.0736,0.0422,0.1087,69673
+principal,brier,F2par,0.1033,0.0507,0.1629,0.0689,0.039,0.1004,69673
+principal,brier,D,0.0872,0.0332,0.1475,0.0574,0.026,0.0971,69673
+principal,brier,A1 - A0,0.0051,-0.0049,0.0159,0.0012,-0.0056,0.0088,69673
+principal,brier,P - A0,-0.0013,-0.036,0.027,-0.0059,-0.0179,0.005,69673
+principal,brier,F2par0 - A0,0.0098,-0.0119,0.0334,0.0008,-0.0083,0.0104,69673
+principal,brier,F2par - A0,0.004,-0.0253,0.0297,-0.0039,-0.0156,0.007,69673
+principal,brier,F2par - F2par0,-0.0057,-0.0155,0.0018,-0.0047,-0.0096,-0.0005,69673
+principal,brier,F2par - P,0.0053,-0.0025,0.0161,0.002,-0.0037,0.0063,69673
+principal,brier,D - A0,-0.0121,-0.0451,0.0158,-0.0153,-0.03,-0.0026,69673
+Constitucion,fantasma,A0,47.36,27.25,66.49,24.25,17.12,44.44,9188
+Constitucion,fantasma,A1,46.04,25.23,66.02,20.56,13.38,43.58,9188
+Constitucion,fantasma,P,43.46,24.37,61.3,20.93,16.01,32.89,9188
+Constitucion,fantasma,F2par0,46.94,26.61,65.53,23.68,17.53,40.97,9188
+Constitucion,fantasma,F2par,38.8,23.0,56.4,15.75,12.46,23.71,9188
+Constitucion,fantasma,D,35.71,18.84,54.17,14.43,10.05,26.4,9188
+Constitucion,fantasma,A1 - A0,-1.32,-3.42,0.23,-3.68,-5.41,-0.11,9188
+Constitucion,fantasma,P - A0,-3.91,-8.03,-0.82,-3.32,-13.93,0.07,9188
+Constitucion,fantasma,F2par0 - A0,-0.43,-3.55,5.07,-0.57,-5.78,1.33,9188
+Constitucion,fantasma,F2par - A0,-8.56,-15.96,-1.89,-8.5,-23.77,-3.97,9188
+Constitucion,fantasma,F2par - F2par0,-8.13,-13.93,-2.46,-7.93,-19.13,-4.24,9188
+Constitucion,fantasma,F2par - P,-4.65,-8.8,1.34,-5.18,-10.81,-2.62,9188
+Constitucion,fantasma,D - A0,-11.65,-17.77,-5.34,-9.82,-20.75,-6.61,9188
+Constitucion,no_anunciado,A0,33.71,18.45,47.04,22.95,15.37,47.8,9188
+Constitucion,no_anunciado,A1,50.77,37.09,62.19,41.84,34.05,63.83,9188
+Constitucion,no_anunciado,P,40.36,30.58,51.22,35.02,30.44,53.18,9188
+Constitucion,no_anunciado,F2par0,29.61,11.26,52.12,19.1,12.78,43.82,9188
+Constitucion,no_anunciado,F2par,44.81,32.32,59.49,34.84,30.61,52.5,9188
+Constitucion,no_anunciado,D,9.8,1.75,21.58,7.62,2.13,25.23,9188
+Constitucion,no_anunciado,A1 - A0,17.06,12.43,22.14,18.89,15.35,21.01,9188
+Constitucion,no_anunciado,P - A0,6.65,-3.1,16.89,12.07,-5.72,17.99,9188
+Constitucion,no_anunciado,F2par0 - A0,-4.1,-17.24,8.94,-3.84,-16.77,4.05,9188
+Constitucion,no_anunciado,F2par - A0,11.1,-4.08,19.7,11.89,-5.9,17.22,9188
+Constitucion,no_anunciado,F2par - F2par0,15.2,6.0,27.07,15.74,7.96,18.71,9188
+Constitucion,no_anunciado,F2par - P,4.45,-9.06,13.82,-0.18,-2.72,1.71,9188
+Constitucion,no_anunciado,D - A0,-23.92,-41.28,-6.39,-15.33,-39.6,-8.46,9188
+Constitucion,brier,A0,0.265,0.1966,0.3303,0.216,0.1779,0.2862,9188
+Constitucion,brier,A1,0.2375,0.1889,0.2911,0.2532,0.2179,0.3253,9188
+Constitucion,brier,P,0.254,0.1943,0.3171,0.1867,0.1527,0.2943,9188
+Constitucion,brier,F2par0,0.3638,0.2404,0.4671,0.2171,0.1686,0.3443,9188
+Constitucion,brier,F2par,0.1927,0.1329,0.2865,0.1842,0.1551,0.2826,9188
+Constitucion,brier,D,0.1793,0.1014,0.3257,0.1139,0.0756,0.2334,9188
+Constitucion,brier,A1 - A0,-0.0275,-0.1161,0.0351,0.0371,0.0038,0.0663,9188
+Constitucion,brier,P - A0,-0.011,-0.0893,0.0678,-0.0294,-0.1079,0.0252,9188
+Constitucion,brier,F2par0 - A0,0.0988,0.0086,0.2073,0.0011,-0.0333,0.0696,9188
+Constitucion,brier,F2par - A0,-0.0722,-0.1523,0.0368,-0.0319,-0.1122,0.0118,9188
+Constitucion,brier,F2par - F2par0,-0.171,-0.295,-0.0432,-0.033,-0.091,-0.0031,9188
+Constitucion,brier,F2par - P,-0.0612,-0.1323,0.0247,-0.0025,-0.0199,0.0102,9188
+Constitucion,brier,D - A0,-0.0857,-0.1869,0.0995,-0.1022,-0.1747,-0.0398,9188
+resto,fantasma,A0,6.47,1.67,12.21,4.83,1.17,9.07,60485
+resto,fantasma,A1,6.12,1.4,11.72,4.43,0.99,8.59,60485
+resto,fantasma,P,6.24,1.46,11.42,4.43,0.79,8.96,60485
+resto,fantasma,F2par0,6.41,1.58,11.99,4.77,0.95,9.15,60485
+resto,fantasma,F2par,6.35,1.57,11.86,4.69,0.94,8.99,60485
+resto,fantasma,D,6.22,1.59,11.27,4.71,1.01,9.09,60485
+resto,fantasma,A1 - A0,-0.35,-0.59,-0.11,-0.4,-0.63,-0.17,60485
+resto,fantasma,P - A0,-0.22,-0.92,0.41,-0.4,-1.0,0.09,60485
+resto,fantasma,F2par0 - A0,-0.05,-0.41,0.29,-0.06,-0.46,0.28,60485
+resto,fantasma,F2par - A0,-0.11,-0.49,0.26,-0.14,-0.48,0.1,60485
+resto,fantasma,F2par - F2par0,-0.06,-0.17,0.0,-0.08,-0.22,0.0,60485
+resto,fantasma,F2par - P,0.11,-0.41,0.58,0.26,-0.18,0.64,60485
+resto,fantasma,D - A0,-0.24,-1.21,0.44,-0.12,-0.58,0.24,60485
+resto,no_anunciado,A0,4.16,0.09,9.72,1.31,0.12,3.0,60485
+resto,no_anunciado,A1,4.83,0.58,10.34,1.78,0.59,3.32,60485
+resto,no_anunciado,P,6.89,2.08,11.27,4.24,2.05,6.4,60485
+resto,no_anunciado,F2par0,3.32,0.57,8.17,1.0,0.41,2.17,60485
+resto,no_anunciado,F2par,3.38,0.59,8.15,1.06,0.49,2.17,60485
+resto,no_anunciado,D,1.74,0.0,7.11,0.37,0.0,1.47,60485
+resto,no_anunciado,A1 - A0,0.67,0.22,1.22,0.47,0.17,0.79,60485
+resto,no_anunciado,P - A0,2.73,-2.16,6.76,2.93,1.89,4.39,60485
+resto,no_anunciado,F2par0 - A0,-0.84,-6.25,4.42,-0.31,-2.21,1.36,60485
+resto,no_anunciado,F2par - A0,-0.78,-6.04,4.38,-0.24,-2.03,1.32,60485
+resto,no_anunciado,F2par - F2par0,0.06,-0.05,0.19,0.06,-0.07,0.23,60485
+resto,no_anunciado,F2par - P,-3.51,-7.41,-1.37,-3.17,-5.71,-1.23,60485
+resto,no_anunciado,D - A0,-2.42,-9.71,3.35,-0.93,-2.99,0.64,60485
+resto,brier,A0,0.075,0.0169,0.1403,0.051,0.0129,0.0938,60485
+resto,brier,A1,0.0701,0.0157,0.1328,0.0468,0.0117,0.0884,60485
+resto,brier,P,0.0642,0.0207,0.1039,0.0487,0.0147,0.086,60485
+resto,brier,F2par0,0.0731,0.0224,0.1206,0.0518,0.0163,0.0895,60485
+resto,brier,F2par,0.0727,0.0226,0.12,0.0514,0.0163,0.0882,60485
+resto,brier,D,0.0652,0.0179,0.1078,0.0489,0.0124,0.089,60485
+resto,brier,A1 - A0,-0.0049,-0.0094,-0.001,-0.0042,-0.0081,-0.0005,60485
+resto,brier,P - A0,-0.0108,-0.0496,0.0258,-0.0023,-0.0122,0.007,60485
+resto,brier,F2par0 - A0,-0.002,-0.0316,0.0314,0.0008,-0.0067,0.0091,60485
+resto,brier,F2par - A0,-0.0023,-0.0321,0.0313,0.0004,-0.0077,0.0091,60485
+resto,brier,F2par - F2par0,-0.0003,-0.0013,0.0003,-0.0004,-0.0016,0.0003,60485
+resto,brier,F2par - P,0.0085,-0.0002,0.0238,0.0027,-0.0026,0.0075,60485
+resto,brier,D - A0,-0.0098,-0.0494,0.0306,-0.0022,-0.0088,0.0058,60485
+detenido en cabecera,fantasma,A0,37.4,20.5,52.81,24.29,16.23,40.43,9073
+detenido en cabecera,fantasma,A1,35.64,19.35,50.97,20.23,12.24,37.28,9073
+detenido en cabecera,fantasma,P,33.78,18.6,47.28,20.49,14.71,29.82,9073
+detenido en cabecera,fantasma,F2par0,33.51,19.52,46.4,23.74,16.97,36.36,9073
+detenido en cabecera,fantasma,F2par,25.4,14.51,36.72,15.06,10.53,19.88,9073
+detenido en cabecera,fantasma,D,29.63,13.89,44.9,15.21,9.94,25.68,9073
+detenido en cabecera,fantasma,A1 - A0,-1.75,-4.37,0.07,-4.05,-5.83,-1.81,9073
+detenido en cabecera,fantasma,P - A0,-3.61,-7.98,-0.59,-3.79,-12.2,-0.56,9073
+detenido en cabecera,fantasma,F2par0 - A0,-3.88,-12.93,0.14,-0.55,-5.54,1.53,9073
+detenido en cabecera,fantasma,F2par - A0,-12.0,-25.25,-1.95,-9.23,-23.7,-3.6,9073
+detenido en cabecera,fantasma,F2par - F2par0,-8.12,-14.92,-1.61,-8.69,-19.29,-4.49,9073
+detenido en cabecera,fantasma,F2par - P,-8.38,-18.71,-0.81,-5.44,-12.78,-2.33,9073
+detenido en cabecera,fantasma,D - A0,-7.77,-12.41,-3.87,-9.07,-16.49,-5.98,9073
+detenido en cabecera,no_anunciado,A0,18.75,10.56,27.82,18.54,10.98,37.52,9073
+detenido en cabecera,no_anunciado,A1,31.6,20.83,42.07,37.75,27.34,54.22,9073
+detenido en cabecera,no_anunciado,P,25.08,17.84,34.53,28.69,20.43,45.36,9073
+detenido en cabecera,no_anunciado,F2par0,15.71,9.66,27.0,17.51,11.69,38.14,9073
+detenido en cabecera,no_anunciado,F2par,31.43,23.99,39.88,34.15,26.49,48.19,9073
+detenido en cabecera,no_anunciado,D,5.52,0.68,13.38,6.72,1.71,21.38,9073
+detenido en cabecera,no_anunciado,A1 - A0,12.85,6.1,19.98,19.21,11.8,23.47,9073
+detenido en cabecera,no_anunciado,P - A0,6.33,0.53,12.62,10.16,-2.71,15.44,9073
+detenido en cabecera,no_anunciado,F2par0 - A0,-3.03,-9.71,3.78,-1.02,-10.43,6.26,9073
+detenido en cabecera,no_anunciado,F2par - A0,12.68,7.3,18.77,15.61,2.3,20.37,9073
+detenido en cabecera,no_anunciado,F2par - F2par0,15.71,10.22,22.64,16.63,9.53,21.03,9073
+detenido en cabecera,no_anunciado,F2par - P,6.35,3.06,10.87,5.45,2.33,7.22,9073
+detenido en cabecera,no_anunciado,D - A0,-13.23,-22.16,-5.17,-11.82,-29.64,-6.18,9073
+detenido en cabecera,brier,A0,0.2718,0.1381,0.4268,0.2093,0.1583,0.2844,9073
+detenido en cabecera,brier,A1,0.2007,0.1356,0.27,0.2413,0.1928,0.3,9073
+detenido en cabecera,brier,P,0.2103,0.1296,0.3181,0.1706,0.1302,0.267,9073
+detenido en cabecera,brier,F2par0,0.2386,0.1624,0.3172,0.2109,0.1627,0.3068,9073
+detenido en cabecera,brier,F2par,0.1358,0.0891,0.1883,0.175,0.1323,0.2509,9073
+detenido en cabecera,brier,D,0.1914,0.0743,0.3437,0.1126,0.0727,0.2198,9073
+detenido en cabecera,brier,A1 - A0,-0.071,-0.1919,0.0237,0.0319,-0.0203,0.0642,9073
+detenido en cabecera,brier,P - A0,-0.0615,-0.174,0.0401,-0.0387,-0.1046,0.0073,9073
+detenido en cabecera,brier,F2par0 - A0,-0.0332,-0.2177,0.1104,0.0016,-0.038,0.0436,9073
+detenido en cabecera,brier,F2par - A0,-0.1359,-0.3198,-0.0031,-0.0343,-0.1191,0.0041,9073
+detenido en cabecera,brier,F2par - F2par0,-0.1027,-0.1783,-0.0313,-0.0359,-0.0905,-0.0026,9073
+detenido en cabecera,brier,F2par - P,-0.0744,-0.1865,0.0161,0.0044,-0.0283,0.0243,9073
+detenido en cabecera,brier,D - A0,-0.0803,-0.1686,0.0293,-0.0968,-0.1522,-0.0414,9073
+"Constitucion, detenido",fantasma,A0,51.76,29.52,70.84,28.68,20.77,48.43,7460
+"Constitucion, detenido",fantasma,A1,51.36,27.31,71.36,25.91,17.3,49.17,7460
+"Constitucion, detenido",fantasma,P,47.54,27.85,65.6,25.2,19.8,35.61,7460
+"Constitucion, detenido",fantasma,F2par0,51.58,28.68,71.21,28.34,21.31,45.36,7460
+"Constitucion, detenido",fantasma,F2par,43.16,24.89,62.19,19.71,15.96,26.08,7460
+"Constitucion, detenido",fantasma,D,39.04,19.61,59.53,17.58,12.39,29.13,7460
+"Constitucion, detenido",fantasma,A1 - A0,-0.41,-3.22,1.67,-2.77,-5.29,1.58,7460
+"Constitucion, detenido",fantasma,P - A0,-4.22,-9.25,-0.7,-3.48,-15.44,0.41,7460
+"Constitucion, detenido",fantasma,F2par0 - A0,-0.18,-3.57,7.36,-0.34,-5.28,1.77,7460
+"Constitucion, detenido",fantasma,F2par - A0,-8.6,-17.04,-1.14,-8.97,-25.97,-3.55,7460
+"Constitucion, detenido",fantasma,F2par - F2par0,-8.42,-15.47,-2.65,-8.63,-21.81,-4.19,7460
+"Constitucion, detenido",fantasma,F2par - P,-4.38,-8.93,2.62,-5.49,-11.87,-2.65,7460
+"Constitucion, detenido",fantasma,D - A0,-12.73,-19.88,-5.79,-11.1,-21.95,-7.72,7460
+"Constitucion, detenido",no_anunciado,A0,34.23,16.45,49.21,23.21,14.32,48.35,7460
+"Constitucion, detenido",no_anunciado,A1,55.91,40.09,67.47,47.83,38.87,67.47,7460
+"Constitucion, detenido",no_anunciado,P,38.45,30.59,51.19,35.42,30.97,55.37,7460
+"Constitucion, detenido",no_anunciado,F2par0,30.92,10.87,58.96,20.47,13.0,48.59,7460
+"Constitucion, detenido",no_anunciado,F2par,50.21,36.54,69.04,41.19,36.5,58.05,7460
+"Constitucion, detenido",no_anunciado,D,8.1,1.16,19.7,8.65,2.37,29.68,7460
+"Constitucion, detenido",no_anunciado,A1 - A0,21.68,17.66,27.02,24.62,18.66,27.49,7460
+"Constitucion, detenido",no_anunciado,P - A0,4.22,-6.4,15.49,12.21,-7.19,18.34,7460
+"Constitucion, detenido",no_anunciado,F2par0 - A0,-3.31,-17.17,14.2,-2.75,-14.29,6.42,7460
+"Constitucion, detenido",no_anunciado,F2par - A0,15.98,0.77,24.57,17.98,-1.2,23.5,7460
+"Constitucion, detenido",no_anunciado,F2par - F2par0,19.29,8.64,30.97,20.73,8.99,25.01,7460
+"Constitucion, detenido",no_anunciado,F2par - P,11.76,2.19,22.86,5.78,2.55,7.94,7460
+"Constitucion, detenido",no_anunciado,D - A0,-26.13,-44.11,-8.76,-14.56,-39.92,-7.81,7460
+"Constitucion, detenido",brier,A0,0.2739,0.2026,0.3421,0.2339,0.1949,0.2963,7460
+"Constitucion, detenido",brier,A1,0.247,0.1963,0.3045,0.2788,0.2407,0.3381,7460
+"Constitucion, detenido",brier,P,0.2463,0.187,0.3139,0.1954,0.1584,0.3076,7460
+"Constitucion, detenido",brier,F2par0,0.3759,0.2321,0.4866,0.24,0.189,0.362,7460
+"Constitucion, detenido",brier,F2par,0.1876,0.1276,0.2971,0.1994,0.1608,0.2952,7460
+"Constitucion, detenido",brier,D,0.171,0.0983,0.3137,0.1241,0.0843,0.2549,7460
+"Constitucion, detenido",brier,A1 - A0,-0.0269,-0.1224,0.0418,0.0449,0.0018,0.0808,7460
+"Constitucion, detenido",brier,P - A0,-0.0275,-0.1023,0.0508,-0.0385,-0.1193,0.0258,7460
+"Constitucion, detenido",brier,F2par0 - A0,0.1021,-0.0003,0.2204,0.0061,-0.0294,0.0829,7460
+"Constitucion, detenido",brier,F2par - A0,-0.0863,-0.1731,0.0302,-0.0345,-0.1183,0.0149,7460
+"Constitucion, detenido",brier,F2par - F2par0,-0.1883,-0.3047,-0.0479,-0.0406,-0.1039,-0.0039,7460
+"Constitucion, detenido",brier,F2par - P,-0.0588,-0.1259,0.0412,0.004,-0.017,0.0206,7460
+"Constitucion, detenido",brier,D - A0,-0.1028,-0.2052,0.0626,-0.1098,-0.18,-0.0324,7460
+todo,fantasma,A0,10.19,4.31,16.91,6.83,3.7,10.88,77993
+todo,fantasma,A1,54.28,43.73,63.78,10.89,5.33,19.27,77993
+todo,fantasma,P,53.66,43.16,62.88,5.94,2.83,9.99,77993
+todo,fantasma,F2par0,54.51,44.03,64.1,10.83,5.96,17.88,77993
+todo,fantasma,F2par,53.57,42.9,63.03,8.63,4.62,14.58,77993
+todo,fantasma,D,47.74,33.07,59.72,7.38,3.49,13.02,77993
+todo,fantasma,A1 - A0,44.09,31.44,56.61,4.06,0.85,10.0,77993
+todo,fantasma,P - A0,43.47,30.19,56.32,-0.88,-1.48,-0.3,77993
+todo,fantasma,F2par0 - A0,44.32,31.58,56.69,4.01,1.5,8.57,77993
+todo,fantasma,F2par - A0,43.37,29.84,56.22,1.81,-0.09,4.87,77993
+todo,fantasma,F2par - F2par0,-0.95,-1.91,-0.29,-2.2,-3.74,-1.19,77993
+todo,fantasma,F2par - P,-0.1,-0.77,0.84,2.69,0.96,5.71,77993
+todo,fantasma,D - A0,37.54,25.82,47.06,0.56,-1.16,3.15,77993
+todo,no_anunciado,A0,24.57,8.99,35.04,3.65,1.88,6.2,77993
+todo,no_anunciado,A1,19.18,9.53,25.13,6.0,3.52,8.73,77993
+todo,no_anunciado,P,28.87,13.82,39.74,7.53,5.24,10.08,77993
+todo,no_anunciado,F2par0,13.61,5.64,20.88,2.94,1.61,4.62,77993
+todo,no_anunciado,F2par,17.67,8.2,23.59,4.64,2.19,7.63,77993
+todo,no_anunciado,D,18.74,4.11,30.09,1.2,0.23,2.56,77993
+todo,no_anunciado,A1 - A0,-5.38,-11.2,2.38,2.34,0.82,4.2,77993
+todo,no_anunciado,P - A0,4.31,1.49,7.91,3.88,2.36,5.38,77993
+todo,no_anunciado,F2par0 - A0,-10.96,-22.86,-0.84,-0.72,-2.83,1.03,77993
+todo,no_anunciado,F2par - A0,-6.9,-16.4,1.08,0.99,-2.06,3.68,77993
+todo,no_anunciado,F2par - F2par0,4.06,0.84,8.38,1.7,0.5,3.39,77993
+todo,no_anunciado,F2par - P,-11.21,-19.99,-4.18,-2.89,-5.54,-1.05,77993
+todo,no_anunciado,D - A0,-5.82,-10.56,-0.91,-2.45,-5.16,-0.49,77993
+todo,brier,A0,0.055,0.0238,0.0958,0.0657,0.039,0.0956,77993
+todo,brier,A1,0.2111,0.1683,0.2851,0.0941,0.0573,0.1383,77993
+todo,brier,P,0.0542,0.0243,0.0919,0.0605,0.0375,0.0874,77993
+todo,brier,F2par0,0.1683,0.1198,0.266,0.0943,0.06,0.1369,77993
+todo,brier,F2par,0.1389,0.0925,0.2432,0.0793,0.0522,0.1091,77993
+todo,brier,D,0.0913,0.0397,0.1392,0.0606,0.0304,0.096,77993
+todo,brier,A1 - A0,0.1561,0.106,0.246,0.0284,0.0128,0.0552,77993
+todo,brier,P - A0,-0.0008,-0.0181,0.0128,-0.0052,-0.0147,0.0051,77993
+todo,brier,F2par0 - A0,0.1133,0.0648,0.23,0.0286,0.012,0.0551,77993
+todo,brier,F2par - A0,0.0839,0.0323,0.2099,0.0135,0.0024,0.0284,77993
+todo,brier,F2par - F2par0,-0.0294,-0.055,-0.0139,-0.015,-0.0301,-0.0052,77993
+todo,brier,F2par - P,0.0846,0.0411,0.2003,0.0188,0.009,0.0327,77993
+todo,brier,D - A0,0.0362,0.0117,0.0645,-0.0052,-0.0202,0.0116,77993

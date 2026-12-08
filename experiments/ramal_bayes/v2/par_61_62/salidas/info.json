@@ -1,0 +1,18 @@
+{
+ "salidas_fit": 3114,
+ "viajes_fit": 3980,
+ "pi": 0.03636340462856647,
+ "freq": {
+  "9263981": 1738,
+  "9263959": 1618,
+  "19526097": 371,
+  "19526096": 253
+ },
+ "memoria_cabeceras": [
+  "Constitución"
+ ],
+ "filas_principal": 69673,
+ "filas_detenido": 9073,
+ "p_salida_media_detenido": 0.6758520233603206,
+ "y_media_detenido": 0.7203791469194313
+}
