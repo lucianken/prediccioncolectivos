@@ -1,0 +1,80 @@
+por,caso,filas,exceso,brier_A,brier_D,% filas,% del exceso neto,ramal_expost,revela_34A,posicion,tramo
+caso,"fantasma del oraculo (pD 1, y 0)",24033,18255.0554,0.2404,1.0,11.8677,261.8229,,,,
+caso,"no anunciado del oraculo (pD 0, y 1)",759,671.3611,0.1155,1.0,0.3748,9.629,,,,
+caso,oraculo acierta,172152,-11954.1257,0.0694,0.0,85.01,-171.4519,,,,
+caso,pD NaN (= pA),5564,0.0,0.5491,0.5491,2.7475,0.0,,,,
+ramal_expost,,5564,0.0,0.5491,0.5491,2.7475,0.0,(sin ex post),,,
+ramal_expost,,151745,9944.065,0.0859,0.1514,74.9328,142.6226,34-B,,,
+ramal_expost,,12625,-1096.8923,0.1166,0.0297,6.2343,-15.7322,34A,,,
+ramal_expost,,32574,-1874.8819,0.1016,0.0441,16.0853,-26.8905,34TB-C,,,
+ramal_expost x revela_34A,,4350,0.0,0.5983,0.5983,2.1481,0.0,(sin ex post),False,,
+ramal_expost x revela_34A,,1214,0.0,0.3729,0.3729,0.5995,0.0,(sin ex post),True,,
+ramal_expost x revela_34A,,112008,5292.6359,0.0911,0.1384,55.3104,75.9096,34-B,False,,
+ramal_expost x revela_34A,,39737,4651.429,0.0713,0.1883,19.6224,66.7131,34-B,True,,
+ramal_expost x revela_34A,,8320,-714.5734,0.1215,0.0356,4.1085,-10.2488,34A,False,,
+ramal_expost x revela_34A,,4305,-382.3189,0.1072,0.0184,2.1258,-5.4834,34A,True,,
+ramal_expost x revela_34A,,31376,-1840.6319,0.1036,0.0449,15.4937,-26.3992,34TB-C,False,,
+ramal_expost x revela_34A,,1198,-34.25,0.0503,0.0217,0.5916,-0.4912,34TB-C,True,,
+revela_34A x caso,"fantasma del oraculo (pD 1, y 0)",16496,12265.7499,0.2564,1.0,8.1459,175.9214,,False,,
+revela_34A x caso,"no anunciado del oraculo (pD 0, y 1)",708,621.8611,0.1217,1.0,0.3496,8.919,,False,,
+revela_34A x caso,oraculo acierta,134500,-10150.1804,0.0755,0.0,66.4171,-145.5788,,False,,
+revela_34A x caso,pD NaN (= pA),4350,0.0,0.5983,0.5983,2.1481,0.0,,False,,
+revela_34A x caso,"fantasma del oraculo (pD 1, y 0)",7537,5989.3055,0.2053,1.0,3.7218,85.9015,,True,,
+revela_34A x caso,"no anunciado del oraculo (pD 0, y 1)",51,49.5,0.0294,1.0,0.0252,0.71,,True,,
+revela_34A x caso,oraculo acierta,37652,-1803.9454,0.0479,0.0,18.5928,-25.8731,,True,,
+revela_34A x caso,pD NaN (= pA),1214,0.0,0.3729,0.3729,0.5995,0.0,,True,,
+posicion,,39407,248.1875,0.0896,0.0959,19.4595,3.5596,,,cabecera Liniers (<= 600 m),
+posicion,,162866,6724.3533,0.1059,0.1472,80.4245,96.444,,,en ruta,
+posicion,,235,-0.25,0.4138,0.4128,0.116,-0.0036,,,"lazo CU (<= 1,5 km del final del 34B)",
+tramo,,126353,302.1413,0.0617,0.0641,62.3941,4.3335,,,,"parada < 13,8 km"
+tramo,,76155,6670.1494,0.1718,0.2594,37.6059,95.6665,,,,"parada >= 13,8 km"
+posicion x caso,"fantasma del oraculo (pD 1, y 0)",215,0.0,1.0,1.0,0.1062,0.0,,,cabecera Liniers (<= 600 m),
+posicion x caso,"no anunciado del oraculo (pD 0, y 1)",543,541.0,0.0037,1.0,0.2681,7.7593,,,cabecera Liniers (<= 600 m),
+posicion x caso,oraculo acierta,33222,-292.8125,0.0088,0.0,16.4053,-4.1997,,,cabecera Liniers (<= 600 m),
+posicion x caso,pD NaN (= pA),5427,0.0,0.5566,0.5566,2.6799,0.0,,,cabecera Liniers (<= 600 m),
+posicion x caso,"fantasma del oraculo (pD 1, y 0)",23721,18255.0554,0.2304,1.0,11.7136,261.8229,,,en ruta,
+posicion x caso,"no anunciado del oraculo (pD 0, y 1)",216,130.3611,0.3965,1.0,0.1067,1.8697,,,en ruta,
+posicion x caso,oraculo acierta,138792,-11661.0632,0.084,0.0,68.5366,-167.2487,,,en ruta,
+posicion x caso,pD NaN (= pA),137,0.0,0.2526,0.2526,0.0677,0.0,,,en ruta,
+posicion x caso,"fantasma del oraculo (pD 1, y 0)",97,0.0,1.0,1.0,0.0479,0.0,,,"lazo CU (<= 1,5 km del final del 34B)",
+posicion x caso,oraculo acierta,138,-0.25,0.0018,0.0,0.0681,-0.0036,,,"lazo CU (<= 1,5 km del final del 34B)",
+tramo x caso,"fantasma del oraculo (pD 1, y 0)",4462,1714.9721,0.6156,1.0,2.2034,24.597,,,,"parada < 13,8 km"
+tramo x caso,"no anunciado del oraculo (pD 0, y 1)",587,575.8056,0.0191,1.0,0.2899,8.2585,,,,"parada < 13,8 km"
+tramo x caso,oraculo acierta,115834,-1988.6364,0.0172,0.0,57.1997,-28.522,,,,"parada < 13,8 km"
+tramo x caso,pD NaN (= pA),5470,0.0,0.557,0.557,2.7011,0.0,,,,"parada < 13,8 km"
+tramo x caso,"fantasma del oraculo (pD 1, y 0)",19571,16540.0832,0.1549,1.0,9.6643,237.226,,,,"parada >= 13,8 km"
+tramo x caso,"no anunciado del oraculo (pD 0, y 1)",172,95.5556,0.4444,1.0,0.0849,1.3705,,,,"parada >= 13,8 km"
+tramo x caso,oraculo acierta,56318,-9965.4893,0.177,0.0,27.8103,-142.9299,,,,"parada >= 13,8 km"
+tramo x caso,pD NaN (= pA),94,0.0,0.0927,0.0927,0.0464,0.0,,,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,pD NaN (= pA),4256,0.0,0.6095,0.6095,2.1016,0.0,(sin ex post),False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,pD NaN (= pA),94,0.0,0.0927,0.0927,0.0464,0.0,(sin ex post),False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,pD NaN (= pA),1214,0.0,0.3729,0.3729,0.5995,0.0,(sin ex post),True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",2827,1114.9166,0.6056,1.0,1.396,15.9907,34-B,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",352,347.25,0.0135,1.0,0.1738,4.9804,34-B,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,66709,-922.7614,0.0138,0.0,32.9414,-13.2347,34-B,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",12203,10531.7499,0.137,1.0,6.0259,151.0515,34-B,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",116,64.4444,0.4444,1.0,0.0573,0.9243,34-B,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,29801,-5842.9637,0.1961,0.0,14.716,-83.8026,34-B,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",1375,585.5278,0.5742,1.0,0.679,8.3979,34-B,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",51,49.5,0.0294,1.0,0.0252,0.71,34-B,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,23558,-383.0975,0.0163,0.0,11.6331,-5.4946,34-B,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",6057,5382.4444,0.1114,1.0,2.991,77.1976,34-B,True,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,8696,-982.9456,0.113,0.0,4.2942,-14.0979,34-B,True,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",141,6.75,0.9521,1.0,0.0696,0.0968,34A,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",103,98.0556,0.048,1.0,0.0509,1.4064,34A,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,3485,-337.33,0.0968,0.0,1.7209,-4.8382,34A,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",52,28.8889,0.4444,1.0,0.0257,0.4143,34A,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,4539,-510.9378,0.1126,0.0,2.2414,-7.3281,34A,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",79,0.0,1.0,1.0,0.039,0.0,34A,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,2150,-153.2878,0.0713,0.0,1.0617,-2.1985,34A,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,2076,-229.0311,0.1103,0.0,1.0251,-3.2849,34A,True,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",39,7.7778,0.8006,1.0,0.0193,0.1116,34TB-C,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",81,81.0,0.0,1.0,0.04,1.1617,34TB-C,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,18885,-160.6042,0.0085,0.0,9.3256,-2.3035,34TB-C,False,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",1286,604.5556,0.5299,1.0,0.635,8.6708,34TB-C,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"no anunciado del oraculo (pD 0, y 1)",4,2.2222,0.4444,1.0,0.002,0.0319,34TB-C,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,11081,-2375.5833,0.2144,0.0,5.4719,-34.0718,34TB-C,False,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",1,0.0,1.0,1.0,0.0005,0.0,34TB-C,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,1047,-31.5556,0.0301,0.0,0.517,-0.4526,34TB-C,True,,"parada < 13,8 km"
+ramal_expost x revela_34A x tramo x caso,"fantasma del oraculo (pD 1, y 0)",25,21.3333,0.1467,1.0,0.0123,0.306,34TB-C,True,,"parada >= 13,8 km"
+ramal_expost x revela_34A x tramo x caso,oraculo acierta,125,-24.0278,0.1922,0.0,0.0617,-0.3446,34TB-C,True,,"parada >= 13,8 km"
