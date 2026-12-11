@@ -47,6 +47,21 @@ Matriz, todos (filas CuandoSubo, columnas pipeline). Los recuentos de desacuerdo
 
 De los 4.575 desacuerdos, 3.587 no tienen ningún ping en un tramo exclusivo de B o C. De los 3.652 «CuandoSubo B/C, pipeline A», 3.527 nunca pisan el tramo propio: son sobre todo viajes parciales (mediana 32 pings en los desacuerdos, contra 61 en general) que el pipeline manda a A. En los 50.465 viajes B/C de foto confirmados por tramo exclusivo el acuerdo es 1,000.
 
+### Con los 12 recorridos de la 39 (2026-12-11; `acuerdo_12.py`, `acuerdo_12_out.txt`)
+Etiqueta ex post recalculada (geo2 + geo3, misma receta que `extraer.py`, `red` 0.2.0) en los 186 días, con dos juegos de recorridos de la rama `recorridos-39DEF` de proyectoconsola (632dee3): **6** = 39A/B/C ida y vuelta; **12** = los 6 más `propio_39D/E/F_ida/vuelta` (Plaza Constitución – Chacarita). Con 6 recorridos la etiqueta es idéntica a `pipe_shape_id` (138 375 de 138 375 viajes con shape). Con 12 cambia la segmentación de 10 252 viajes (Constitución pasa a ser cabecera); se comparan los 104 296 usables que empatan (coche, `t_ini`, `t_fin`) en los dos juegos.
+
+| Usables que empatan | n | Ramal A/B/C (D/E/F como A/B/C), 6 rec | Ídem, 12 rec | A | B | C | Ramal A–F, 12 rec |
+|---|---|---|---|---|---|---|---|
+| Todos | 104 296 | 0,960 | 0,960 | 0,974 | 0,940 | 0,968 | 0,859 |
+| Mapa de foto | 69 667 | 0,962 | 0,962 | 0,974 | 0,944 | 0,970 | 0,864 |
+| Mapa inferido | 34 629 | 0,956 | 0,956 | 0,975 | 0,933 | 0,964 | 0,848 |
+
+A, B, C: fracción de los viajes con ese ramal base según CuandoSubo en que el ex post coincide (igual con 6 y 12). Al revés, todos: A 0,888, B 0,981, C 0,998.
+- **Los 12 recorridos no cambian el acuerdo en el ramal base** (0,9599 con los dos juegos). geo3 casi nunca elige un fraccionado: de los viajes que CuandoSubo llama 39D / 39E / 39F, el ex post dice 39D / 39E / 39F en 1,0 / 0,1 / 0,1 % (6 131 / 2 321 / 2 580 viajes); el resto lo etiqueta A, B o C. El fraccionado recorre un tramo de la geometría de su ramal completo y geo3 elige entre recorridos compatibles por ajuste (`best_shape_for_trip`), que no los separa. Cuando el ex post dice 39D (65 viajes), CuandoSubo coincide en 92 %.
+- Contando 39D/E/F como ramales propios el acuerdo es 0,859; de lo que el ex post llama 39A, CuandoSubo confirma 0,698 (la mayor parte del resto es 39D).
+- Matriz (todos, filas CuandoSubo, columnas ex post con 12): 39A 21 312 / 389 / 39 / 5 / 0 / 0; 39B 2 099 / 32 699 / 33 / 0 / 1 / 0; 39C 1 210 / 7 / 35 461 / 0 / 0 / 1; 39D 5 790 / 276 / 5 / 60 / 0 / 0; 39E 79 / 2 239 / 1 / 0 / 2 / 0; 39F 33 / 0 / 2 543 / 0 / 0 / 3 (columnas 39A–39F).
+- Datos (fuera de git): `data/ml/verdad_39_12/{6,12}/{día}.parquet` (un viaje por fila). Cómputo: 186 días, 4 procesos, ~12 min.
+
 ## Contra la afirmación «no tiene error»
 No vale para todos los días, y fuera de los días malos queda un residuo chico.
 

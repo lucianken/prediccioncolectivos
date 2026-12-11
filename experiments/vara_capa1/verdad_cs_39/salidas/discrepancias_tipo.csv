@@ -1,0 +1,7 @@
+mapa,tipo,filas
+foto,"ex 0, CS 1 (el ex post descarto un cruce que CS acepta)",63
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",269
+foto,igual,95089
+inferido,"ex 0, CS 1 (el ex post descarto un cruce que CS acepta)",12
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",155
+inferido,igual,37680

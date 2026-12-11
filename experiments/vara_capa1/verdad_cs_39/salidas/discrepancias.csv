@@ -1,0 +1,26 @@
+mapa,tipo,ramal ex (cruce),ramal CS (cruce),stop_class,filas
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39A,compartido,88
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39B,39A,exclusivo,74
+foto,"ex 0, CS 1 (el ex post descarto un cruce que CS acepta)",39A,39B,exclusivo,62
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39B,39D,exclusivo,47
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39D,compartido,42
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39C,39F,compartido,6
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39C,compartido,3
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39F,compartido,3
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39C,39D,compartido,3
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39E,compartido,2
+foto,"ex 0, CS 1 (el ex post descarto un cruce que CS acepta)",39A,39C,exclusivo,1
+foto,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39C,39F,exclusivo,1
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39A,compartido,37
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39B,39B,compartido,32
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39D,compartido,26
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39C,39C,compartido,15
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39B,39B,exclusivo,13
+inferido,"ex 0, CS 1 (el ex post descarto un cruce que CS acepta)",39A,39B,exclusivo,8
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39B,39D,exclusivo,8
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39C,39C,exclusivo,8
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39F,compartido,6
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39B,39A,exclusivo,6
+inferido,"ex 0, CS 1 (el ex post descarto un cruce que CS acepta)",39A,39E,exclusivo,4
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39C,compartido,3
+inferido,"ex 1, CS 0 (CS: el viaje no sirve la parada)",39A,39B,compartido,1

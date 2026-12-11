@@ -1,0 +1,69 @@
+recorridos 6: viajes nuevos 145708; viajes de verdad_39 sin par (coche, t_ini, t_fin) 7318 de 145708
+recorridos 12: viajes nuevos 145755; viajes de verdad_39 sin par (coche, t_ini, t_fin) 10252 de 145708
+6 recorridos contra pipe_shape_id de verdad_39 (misma receta, geometria A/B/C de la rama): 1.0000 iguales de 138375
+
+## todos: n 104296
+ramal base (D/E/F como A/B/C): acuerdo 6 rec 0.9599 | 12 rec 0.9599
+  CS=A (n 27881): 6 rec 0.9744 | 12 rec 0.9744; de los ex post=A, CS coincide: 6 rec 0.8882 | 12 rec 0.8882
+  CS=B (n 37154): 6 rec 0.9404 | 12 rec 0.9404; de los ex post=B, CS coincide: 6 rec 0.9811 | 12 rec 0.9811
+  CS=C (n 39261): 6 rec 0.9681 | 12 rec 0.9681; de los ex post=C, CS coincide: 6 rec 0.9980 | 12 rec 0.9980
+ramal con fraccionados (39A-39F, solo 12 rec): acuerdo 0.8585
+  CS=39A (n 21750): 12 rec acierta 0.9799; ex post=39A: n 30523, CS coincide 0.6982
+  CS=39B (n 34833): 12 rec acierta 0.9387; ex post=39B: n 35610, CS coincide 0.9183
+  CS=39C (n 36681): 12 rec acierta 0.9667; ex post=39C: n 38082, CS coincide 0.9312
+  CS=39D (n 6131): 12 rec acierta 0.0098; ex post=39D: n 65, CS coincide 0.9231
+  CS=39E (n 2321): 12 rec acierta 0.0009; ex post=39E: n 3, CS coincide 0.6667
+  CS=39F (n 2580): 12 rec acierta 0.0012; ex post=39F: n 4, CS coincide 0.7500
+matriz 12 rec (filas CS, columnas ex post):
+c12         39A    39B    39C  39D  39E  39F
+ramal_cs                                    
+39A       21312    389     39    5    0    0
+39B        2099  32699     33    0    1    0
+39C        1210      7  35461    0    0    1
+39D        5790    276      5   60    0    0
+39E          79   2239      1    0    2    0
+39F          33      0   2543    0    0    3
+
+## mapa de foto: n 69667
+ramal base (D/E/F como A/B/C): acuerdo 6 rec 0.9619 | 12 rec 0.9619
+  CS=A (n 18509): 6 rec 0.9742 | 12 rec 0.9743; de los ex post=A, CS coincide: 6 rec 0.8937 | 12 rec 0.8937
+  CS=B (n 24844): 6 rec 0.9441 | 12 rec 0.9441; de los ex post=B, CS coincide: 6 rec 0.9811 | 12 rec 0.9811
+  CS=C (n 26314): 6 rec 0.9701 | 12 rec 0.9701; de los ex post=C, CS coincide: 6 rec 0.9980 | 12 rec 0.9980
+ramal con fraccionados (39A-39F, solo 12 rec): acuerdo 0.8636
+  CS=39A (n 14572): 12 rec acierta 0.9798; ex post=39A: n 20137, CS coincide 0.7090
+  CS=39B (n 23324): 12 rec acierta 0.9427; ex post=39B: n 23905, CS coincide 0.9198
+  CS=39C (n 24633): 12 rec acierta 0.9685; ex post=39C: n 25574, CS coincide 0.9328
+  CS=39D (n 3937): 12 rec acierta 0.0094; ex post=39D: n 41, CS coincide 0.9024
+  CS=39E (n 1520): 12 rec acierta 0.0013; ex post=39E: n 3, CS coincide 0.6667
+  CS=39F (n 1681): 12 rec acierta 0.0012; ex post=39F: n 2, CS coincide 1.0000
+matriz 12 rec (filas CS, columnas ex post):
+c12         39A    39B    39C  39D  39E  39F
+ramal_cs                                    
+39A       14277    267     21    4    0    0
+39B        1310  21988     25    0    1    0
+39C         773      3  23856    0    0    0
+39D        3715    182      3   37    0    0
+39E          52   1465      1    0    2    0
+39F          10      0   1668    0    0    2
+
+## mapa inferido: n 34629
+ramal base (D/E/F como A/B/C): acuerdo 6 rec 0.9559 | 12 rec 0.9559
+  CS=A (n 9372): 6 rec 0.9746 | 12 rec 0.9746; de los ex post=A, CS coincide: 6 rec 0.8774 | 12 rec 0.8774
+  CS=B (n 12310): 6 rec 0.9330 | 12 rec 0.9330; de los ex post=B, CS coincide: 6 rec 0.9812 | 12 rec 0.9812
+  CS=C (n 12947): 6 rec 0.9641 | 12 rec 0.9641; de los ex post=C, CS coincide: 6 rec 0.9978 | 12 rec 0.9978
+ramal con fraccionados (39A-39F, solo 12 rec): acuerdo 0.8483
+  CS=39A (n 7178): 12 rec acierta 0.9801; ex post=39A: n 10386, CS coincide 0.6774
+  CS=39B (n 11509): 12 rec acierta 0.9307; ex post=39B: n 11705, CS coincide 0.9151
+  CS=39C (n 12048): 12 rec acierta 0.9632; ex post=39C: n 12508, CS coincide 0.9278
+  CS=39D (n 2194): 12 rec acierta 0.0105; ex post=39D: n 24, CS coincide 0.9583
+  CS=39E (n 801): 12 rec acierta 0.0000; ex post=39E: n 0, CS coincide nan
+  CS=39F (n 899): 12 rec acierta 0.0011; ex post=39F: n 2, CS coincide 0.5000
+matriz 12 rec (filas CS, columnas ex post):
+c12        39A    39B    39C  39D  39F
+ramal_cs                              
+39A       7035    122     18    1    0
+39B        789  10711      8    0    0
+39C        437      4  11605    0    1
+39D       2075     94      2   23    0
+39E         27    774      0    0    0
+39F         23      0    875    0    1
