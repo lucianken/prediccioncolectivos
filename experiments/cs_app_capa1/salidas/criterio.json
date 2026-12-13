@@ -1,0 +1,46 @@
+{
+ "lineas_oraculo_no_mejora_a_v0": [
+  "42"
+ ],
+ "CS": {
+  "1": false,
+  "brier_macro_F-A": [
+   -0.016792723074729343,
+   -0.03635244945798026,
+   0.0010475407223338648
+  ],
+  "2": {
+   "fantasma macro": true,
+   "fantasma micro": true,
+   "no_anunciado macro": true,
+   "no_anunciado micro": true
+  },
+  "3_todas": [
+   [
+    "42",
+    0.025
+   ]
+  ],
+  "3_sin_oraculo_no_mejora": [],
+  "pasa_3b": false,
+  "pasa_3a": false
+ },
+ "F2-cal": {
+  "1": true,
+  "brier_macro_F-A": [
+   -0.007913103337787136,
+   -0.01780674756661407,
+   -0.0009352238382332918
+  ],
+  "2": {
+   "fantasma macro": true,
+   "fantasma micro": true,
+   "no_anunciado macro": true,
+   "no_anunciado micro": true
+  },
+  "3_todas": [],
+  "3_sin_oraculo_no_mejora": [],
+  "pasa_3b": true,
+  "pasa_3a": true
+ }
+}
