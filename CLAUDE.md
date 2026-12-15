@@ -1,6 +1,6 @@
 # prediccion-colectivos
 
-Predicción de ETA de colectivos AMBA: grabador en la NUC → NDJSON diarios → pipeline v2 (Python, RTX 3080) → modelo por tramos `.onnx` → proyectoconsola (producción: `path_v4_l1_s1_r20261215` desde 2026-12-15, mismo checkpoint que `path_v4_l1_s1` reexportado con los recorridos del 2026-12-15 (base OSM + capa propia: 34A, 39D/E/F, 177A/B, 132C y 12B); 129 líneas).
+Predicción de ETA de colectivos AMBA: grabador en la NUC → NDJSON diarios → pipeline v2 (Python, RTX 3080) → modelo por tramos `.onnx` → proyectoconsola (producción: `path_v4_l1_s1_r20261215b` desde 2026-12-15, mismo checkpoint que `path_v4_l1_s1` reexportado con los recorridos del 2026-12-15 (base OSM + capa propia: 34A, 39D/E/F, 177A/B, 132C, 12B y 151C); 129 líneas).
 
 ## Documento rector
 `ARQUITECTURA.md` manda sobre cualquier otro doc: objetivo, reglas, datos, pipeline, asignación, varas de medida, estado de producción, cómo correr y pendientes priorizados (§11).
