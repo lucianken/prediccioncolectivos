@@ -1,0 +1,510 @@
+unidad,recorrido,categoria,n
+ping,17305731,JNAMBA129|129 (A)|Por Centenario: a La Plata,5424
+ping,17305731,JNAMBA129|129 (D)|Por Autopista: a La Plata,2144
+ping,17305731,SIN_DATO,721
+ping,17305731,JNAMBA129|129 (B)|Por Centenario: a La Plata,417
+ping,17305731,OTRA_LINEA:197,122
+ping,17305731,JNAMBA129|129 (F)|Por Autopista: a La Plata,120
+ping,17305731,JNAMBA129|129 (A)|Por Centenario: a Once,62
+ping,17305731,JNAMBA129|129 (C)|Por Centenario: a La Plata,46
+ping,17305731,JNAMBA129|129 (B)|Por Centenario: a Retiro,32
+ping,17305731,OTRA_LINEA:143,28
+ping,17305731,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,9
+ping,17305731,JNAMBA129|129 (D)|Por Autopista: a Once,7
+ping,17305731,JNAMBA129|129 (E)|Por Autopista: a Retiro,4
+ping,18870278,JNAMBA129|129 (A)|Por Centenario: a Once,3574
+ping,18870278,JNAMBA129|129 (B)|Por Centenario: a Retiro,2315
+ping,18870278,SIN_DATO,343
+ping,18870278,JNAMBA129|129 (D)|Por Autopista: a Once,231
+ping,18870278,OTRA_LINEA:197,216
+ping,18870278,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,174
+ping,18870278,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,41
+ping,18870278,JNAMBA129|129 (B)|Por Centenario: a La Plata,37
+ping,18870278,JNAMBA129|129 (E)|Por Autopista: a Retiro,31
+ping,18870278,OTRA_LINEA:143,31
+ping,18870278,JNAMBA129|129 (A)|Por Centenario: a La Plata,21
+ping,18870278,JNAMBA129|129 (E)|Por Autopista: a La Plata,3
+ping,18870279,JNAMBA129|129 (D)|Por Autopista: a La Plata,12876
+ping,18870279,JNAMBA129|129 (F)|Por Autopista: a La Plata,675
+ping,18870279,SIN_DATO,616
+ping,18870279,JNAMBA129|129 (A)|Por Centenario: a La Plata,343
+ping,18870279,OTRA_LINEA:197,197
+ping,18870279,JNAMBA129|129 (E)|Por Autopista: a La Plata,144
+ping,18870279,JNAMBA129|129 (B)|Por Centenario: a Retiro,45
+ping,18870279,JNAMBA129|129 (B)|Por Centenario: a La Plata,31
+ping,18870279,JNAMBA129|129 (D)|Por Autopista: a Once,29
+ping,18870279,JNAMBA129|129 (A)|Por Centenario: a Once,14
+ping,18870279,OTRA_LINEA:143,13
+ping,18870279,JNAMBA129|129 (C)|Por Centenario: a La Plata,12
+ping,18870279,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,6
+ping,18870279,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+ping,18934090,JNAMBA129|129 (D)|Por Autopista: a Once,13156
+ping,18934090,SIN_DATO,1452
+ping,18934090,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,873
+ping,18934090,JNAMBA129|129 (D)|Por Autopista: a La Plata,178
+ping,18934090,JNAMBA129|129 (F)|Por Autopista: a La Plata,95
+ping,18934090,JNAMBA129|129 (E)|Por Autopista: a Retiro,94
+ping,18934090,OTRA_LINEA:197,91
+ping,18934090,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,29
+ping,18934090,JNAMBA129|129 (B)|Por Centenario: a Retiro,25
+ping,18934090,JNAMBA129|129 (A)|Por Centenario: a Once,23
+ping,18934090,JNAMBA129|129 (B)|Por Centenario: a La Plata,20
+ping,18934090,JNAMBA129|129 (A)|Por Centenario: a La Plata,10
+ping,18934090,JNAMBA129|129 (E)|Por Autopista: a La Plata,4
+ping,18934091,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,14121
+ping,18934091,SIN_DATO,2245
+ping,18934091,JNAMBA129|129 (E)|Por Autopista: a Retiro,449
+ping,18934091,OTRA_LINEA:197,246
+ping,18934091,JNAMBA129|129 (D)|Por Autopista: a Once,243
+ping,18934091,OTRA_LINEA:143,164
+ping,18934091,JNAMBA129|129 (B)|Por Centenario: a Retiro,108
+ping,18934091,JNAMBA129|129 (F)|Por Autopista: a La Plata,84
+ping,18934091,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,26
+ping,18934091,JNAMBA129|129 (A)|Por Centenario: a Once,14
+ping,18934091,JNAMBA129|129 (B)|Por Centenario: a La Plata,7
+ping,18934091,JNAMBA129|129 (D)|Por Autopista: a La Plata,4
+ping,18934091,JNAMBA129|129 (E)|Por Autopista: a La Plata,2
+ping,3781500,OTRA_LINEA:197,9655
+ping,3781500,JNAMBA129|129 (F)|Por Autopista: a La Plata,3639
+ping,3781500,SIN_DATO,971
+ping,3781500,JNAMBA129|129 (E)|Por Autopista: a La Plata,581
+ping,3781500,JNAMBA129|129 (D)|Por Autopista: a La Plata,468
+ping,3781500,OTRA_LINEA:143,290
+ping,3781500,JNAMBA129|129 (C)|Por Centenario: a La Plata,148
+ping,3781500,JNAMBA129|129 (B)|Por Centenario: a La Plata,108
+ping,3781500,JNAMBA129|129 (B)|Por Centenario: a Retiro,29
+ping,3781500,JNAMBA129|129 (E)|Por Autopista: a Retiro,22
+ping,3781500,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,22
+ping,3781500,JNAMBA129|129 (D)|Por Autopista: a Once,15
+ping,3781501,JNAMBA129|129 (B)|Por Centenario: a Retiro,5799
+ping,3781501,SIN_DATO,905
+ping,3781501,JNAMBA129|129 (A)|Por Centenario: a Once,827
+ping,3781501,OTRA_LINEA:197,567
+ping,3781501,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,567
+ping,3781501,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,547
+ping,3781501,JNAMBA129|129 (D)|Por Autopista: a Once,122
+ping,3781501,OTRA_LINEA:143,72
+ping,3781501,JNAMBA129|129 (B)|Por Centenario: a La Plata,62
+ping,3781501,JNAMBA129|129 (D)|Por Autopista: a La Plata,14
+ping,3781501,JNAMBA129|129 (E)|Por Autopista: a Retiro,9
+ping,3781501,JNAMBA129|129 (A)|Por Centenario: a La Plata,7
+ping,3781501,JNAMBA129|129 (C)|Por Centenario: a La Plata,3
+ping,3781501,JNAMBA129|129 (F)|Por Autopista: a La Plata,1
+ping,3781502,OTRA_LINEA:197,7018
+ping,3781502,JNAMBA129|129 (B)|Por Centenario: a La Plata,3304
+ping,3781502,JNAMBA129|129 (F)|Por Autopista: a La Plata,1489
+ping,3781502,SIN_DATO,731
+ping,3781502,JNAMBA129|129 (A)|Por Centenario: a La Plata,658
+ping,3781502,JNAMBA129|129 (D)|Por Autopista: a La Plata,317
+ping,3781502,OTRA_LINEA:143,239
+ping,3781502,JNAMBA129|129 (E)|Por Autopista: a La Plata,204
+ping,3781502,JNAMBA129|129 (B)|Por Centenario: a Retiro,100
+ping,3781502,JNAMBA129|129 (E)|Por Autopista: a Retiro,10
+ping,3781502,JNAMBA129|129 (C)|Por Centenario: a La Plata,8
+ping,3781502,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,6
+ping,3781502,JNAMBA129|129 (A)|Por Centenario: a Once,4
+ping,3781502,JNAMBA129|129 (D)|Por Autopista: a Once,1
+ping_ini,17305731,JNAMBA129|129 (A)|Por Centenario: a La Plata,241
+ping_ini,17305731,SIN_DATO,171
+ping_ini,17305731,JNAMBA129|129 (D)|Por Autopista: a La Plata,169
+ping_ini,17305731,OTRA_LINEA:197,46
+ping_ini,17305731,JNAMBA129|129 (A)|Por Centenario: a Once,34
+ping_ini,17305731,JNAMBA129|129 (B)|Por Centenario: a La Plata,27
+ping_ini,17305731,JNAMBA129|129 (F)|Por Autopista: a La Plata,14
+ping_ini,17305731,OTRA_LINEA:143,12
+ping_ini,17305731,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,9
+ping_ini,17305731,JNAMBA129|129 (D)|Por Autopista: a Once,7
+ping_ini,17305731,JNAMBA129|129 (E)|Por Autopista: a Retiro,4
+ping_ini,18870278,SIN_DATO,206
+ping_ini,18870278,JNAMBA129|129 (A)|Por Centenario: a Once,141
+ping_ini,18870278,JNAMBA129|129 (B)|Por Centenario: a Retiro,71
+ping_ini,18870278,JNAMBA129|129 (B)|Por Centenario: a La Plata,22
+ping_ini,18870278,JNAMBA129|129 (D)|Por Autopista: a Once,12
+ping_ini,18870278,OTRA_LINEA:197,12
+ping_ini,18870278,JNAMBA129|129 (A)|Por Centenario: a La Plata,11
+ping_ini,18870278,JNAMBA129|129 (E)|Por Autopista: a Retiro,9
+ping_ini,18870278,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,8
+ping_ini,18870278,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,5
+ping_ini,18870278,JNAMBA129|129 (E)|Por Autopista: a La Plata,3
+ping_ini,18870279,JNAMBA129|129 (D)|Por Autopista: a La Plata,813
+ping_ini,18870279,SIN_DATO,388
+ping_ini,18870279,JNAMBA129|129 (F)|Por Autopista: a La Plata,91
+ping_ini,18870279,OTRA_LINEA:197,59
+ping_ini,18870279,JNAMBA129|129 (A)|Por Centenario: a La Plata,54
+ping_ini,18870279,JNAMBA129|129 (D)|Por Autopista: a Once,22
+ping_ini,18870279,JNAMBA129|129 (E)|Por Autopista: a La Plata,15
+ping_ini,18870279,JNAMBA129|129 (B)|Por Centenario: a La Plata,12
+ping_ini,18870279,JNAMBA129|129 (B)|Por Centenario: a Retiro,9
+ping_ini,18870279,JNAMBA129|129 (A)|Por Centenario: a Once,6
+ping_ini,18870279,JNAMBA129|129 (C)|Por Centenario: a La Plata,5
+ping_ini,18870279,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,5
+ping_ini,18870279,OTRA_LINEA:143,1
+ping_ini,18870279,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+ping_ini,18934090,SIN_DATO,1019
+ping_ini,18934090,JNAMBA129|129 (D)|Por Autopista: a Once,627
+ping_ini,18934090,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,130
+ping_ini,18934090,JNAMBA129|129 (D)|Por Autopista: a La Plata,114
+ping_ini,18934090,JNAMBA129|129 (F)|Por Autopista: a La Plata,76
+ping_ini,18934090,JNAMBA129|129 (E)|Por Autopista: a Retiro,30
+ping_ini,18934090,JNAMBA129|129 (B)|Por Centenario: a Retiro,23
+ping_ini,18934090,JNAMBA129|129 (B)|Por Centenario: a La Plata,17
+ping_ini,18934090,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,11
+ping_ini,18934090,JNAMBA129|129 (A)|Por Centenario: a La Plata,10
+ping_ini,18934090,JNAMBA129|129 (E)|Por Autopista: a La Plata,4
+ping_ini,18934090,OTRA_LINEA:197,1
+ping_ini,18934091,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,675
+ping_ini,18934091,SIN_DATO,662
+ping_ini,18934091,JNAMBA129|129 (F)|Por Autopista: a La Plata,44
+ping_ini,18934091,JNAMBA129|129 (B)|Por Centenario: a Retiro,41
+ping_ini,18934091,JNAMBA129|129 (E)|Por Autopista: a Retiro,17
+ping_ini,18934091,JNAMBA129|129 (D)|Por Autopista: a Once,15
+ping_ini,18934091,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,4
+ping_ini,18934091,JNAMBA129|129 (D)|Por Autopista: a La Plata,4
+ping_ini,18934091,JNAMBA129|129 (B)|Por Centenario: a La Plata,1
+ping_ini,3781500,SIN_DATO,514
+ping_ini,3781500,OTRA_LINEA:197,298
+ping_ini,3781500,OTRA_LINEA:143,234
+ping_ini,3781500,JNAMBA129|129 (E)|Por Autopista: a La Plata,75
+ping_ini,3781500,JNAMBA129|129 (F)|Por Autopista: a La Plata,52
+ping_ini,3781500,JNAMBA129|129 (D)|Por Autopista: a La Plata,25
+ping_ini,3781500,JNAMBA129|129 (B)|Por Centenario: a La Plata,21
+ping_ini,3781500,JNAMBA129|129 (E)|Por Autopista: a Retiro,17
+ping_ini,3781500,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,14
+ping_ini,3781500,JNAMBA129|129 (B)|Por Centenario: a Retiro,9
+ping_ini,3781500,JNAMBA129|129 (D)|Por Autopista: a Once,6
+ping_ini,3781501,JNAMBA129|129 (B)|Por Centenario: a Retiro,279
+ping_ini,3781501,SIN_DATO,220
+ping_ini,3781501,JNAMBA129|129 (B)|Por Centenario: a La Plata,42
+ping_ini,3781501,JNAMBA129|129 (A)|Por Centenario: a Once,39
+ping_ini,3781501,OTRA_LINEA:197,24
+ping_ini,3781501,JNAMBA129|129 (D)|Por Autopista: a La Plata,7
+ping_ini,3781501,JNAMBA129|129 (A)|Por Centenario: a La Plata,4
+ping_ini,3781501,JNAMBA129|129 (C)|Por Centenario: a La Plata,3
+ping_ini,3781501,JNAMBA129|129 (D)|Por Autopista: a Once,2
+ping_ini,3781501,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,1
+ping_ini,3781501,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+ping_ini,3781502,SIN_DATO,465
+ping_ini,3781502,OTRA_LINEA:197,199
+ping_ini,3781502,JNAMBA129|129 (B)|Por Centenario: a La Plata,91
+ping_ini,3781502,OTRA_LINEA:143,78
+ping_ini,3781502,JNAMBA129|129 (E)|Por Autopista: a La Plata,21
+ping_ini,3781502,JNAMBA129|129 (B)|Por Centenario: a Retiro,17
+ping_ini,3781502,JNAMBA129|129 (F)|Por Autopista: a La Plata,13
+ping_ini,3781502,JNAMBA129|129 (E)|Por Autopista: a Retiro,6
+ping_ini,3781502,JNAMBA129|129 (D)|Por Autopista: a La Plata,5
+ping_ini,3781502,JNAMBA129|129 (A)|Por Centenario: a La Plata,4
+ping_ini,3781502,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,4
+ping_ini,3781502,JNAMBA129|129 (A)|Por Centenario: a Once,1
+ping_post,17305731,JNAMBA129|129 (A)|Por Centenario: a La Plata,5183
+ping_post,17305731,JNAMBA129|129 (D)|Por Autopista: a La Plata,1975
+ping_post,17305731,SIN_DATO,550
+ping_post,17305731,JNAMBA129|129 (B)|Por Centenario: a La Plata,390
+ping_post,17305731,JNAMBA129|129 (F)|Por Autopista: a La Plata,106
+ping_post,17305731,OTRA_LINEA:197,76
+ping_post,17305731,JNAMBA129|129 (C)|Por Centenario: a La Plata,46
+ping_post,17305731,JNAMBA129|129 (B)|Por Centenario: a Retiro,32
+ping_post,17305731,JNAMBA129|129 (A)|Por Centenario: a Once,28
+ping_post,17305731,OTRA_LINEA:143,16
+ping_post,18870278,JNAMBA129|129 (A)|Por Centenario: a Once,3433
+ping_post,18870278,JNAMBA129|129 (B)|Por Centenario: a Retiro,2244
+ping_post,18870278,JNAMBA129|129 (D)|Por Autopista: a Once,219
+ping_post,18870278,OTRA_LINEA:197,204
+ping_post,18870278,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,166
+ping_post,18870278,SIN_DATO,137
+ping_post,18870278,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,36
+ping_post,18870278,OTRA_LINEA:143,31
+ping_post,18870278,JNAMBA129|129 (E)|Por Autopista: a Retiro,22
+ping_post,18870278,JNAMBA129|129 (B)|Por Centenario: a La Plata,15
+ping_post,18870278,JNAMBA129|129 (A)|Por Centenario: a La Plata,10
+ping_post,18870279,JNAMBA129|129 (D)|Por Autopista: a La Plata,12063
+ping_post,18870279,JNAMBA129|129 (F)|Por Autopista: a La Plata,584
+ping_post,18870279,JNAMBA129|129 (A)|Por Centenario: a La Plata,289
+ping_post,18870279,SIN_DATO,228
+ping_post,18870279,OTRA_LINEA:197,138
+ping_post,18870279,JNAMBA129|129 (E)|Por Autopista: a La Plata,129
+ping_post,18870279,JNAMBA129|129 (B)|Por Centenario: a Retiro,36
+ping_post,18870279,JNAMBA129|129 (B)|Por Centenario: a La Plata,19
+ping_post,18870279,OTRA_LINEA:143,12
+ping_post,18870279,JNAMBA129|129 (A)|Por Centenario: a Once,8
+ping_post,18870279,JNAMBA129|129 (C)|Por Centenario: a La Plata,7
+ping_post,18870279,JNAMBA129|129 (D)|Por Autopista: a Once,7
+ping_post,18870279,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+ping_post,18934090,JNAMBA129|129 (D)|Por Autopista: a Once,12529
+ping_post,18934090,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,743
+ping_post,18934090,SIN_DATO,433
+ping_post,18934090,OTRA_LINEA:197,90
+ping_post,18934090,JNAMBA129|129 (E)|Por Autopista: a Retiro,64
+ping_post,18934090,JNAMBA129|129 (D)|Por Autopista: a La Plata,64
+ping_post,18934090,JNAMBA129|129 (A)|Por Centenario: a Once,23
+ping_post,18934090,JNAMBA129|129 (F)|Por Autopista: a La Plata,19
+ping_post,18934090,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,18
+ping_post,18934090,JNAMBA129|129 (B)|Por Centenario: a La Plata,3
+ping_post,18934090,JNAMBA129|129 (B)|Por Centenario: a Retiro,2
+ping_post,18934091,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,13446
+ping_post,18934091,SIN_DATO,1583
+ping_post,18934091,JNAMBA129|129 (E)|Por Autopista: a Retiro,432
+ping_post,18934091,OTRA_LINEA:197,246
+ping_post,18934091,JNAMBA129|129 (D)|Por Autopista: a Once,228
+ping_post,18934091,OTRA_LINEA:143,164
+ping_post,18934091,JNAMBA129|129 (B)|Por Centenario: a Retiro,67
+ping_post,18934091,JNAMBA129|129 (F)|Por Autopista: a La Plata,40
+ping_post,18934091,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,22
+ping_post,18934091,JNAMBA129|129 (A)|Por Centenario: a Once,14
+ping_post,18934091,JNAMBA129|129 (B)|Por Centenario: a La Plata,6
+ping_post,18934091,JNAMBA129|129 (E)|Por Autopista: a La Plata,2
+ping_post,3781500,OTRA_LINEA:197,9357
+ping_post,3781500,JNAMBA129|129 (F)|Por Autopista: a La Plata,3587
+ping_post,3781500,JNAMBA129|129 (E)|Por Autopista: a La Plata,506
+ping_post,3781500,SIN_DATO,457
+ping_post,3781500,JNAMBA129|129 (D)|Por Autopista: a La Plata,443
+ping_post,3781500,JNAMBA129|129 (C)|Por Centenario: a La Plata,148
+ping_post,3781500,JNAMBA129|129 (B)|Por Centenario: a La Plata,87
+ping_post,3781500,OTRA_LINEA:143,56
+ping_post,3781500,JNAMBA129|129 (B)|Por Centenario: a Retiro,20
+ping_post,3781500,JNAMBA129|129 (D)|Por Autopista: a Once,9
+ping_post,3781500,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,8
+ping_post,3781500,JNAMBA129|129 (E)|Por Autopista: a Retiro,5
+ping_post,3781501,JNAMBA129|129 (B)|Por Centenario: a Retiro,5520
+ping_post,3781501,JNAMBA129|129 (A)|Por Centenario: a Once,788
+ping_post,3781501,SIN_DATO,685
+ping_post,3781501,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,567
+ping_post,3781501,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,546
+ping_post,3781501,OTRA_LINEA:197,543
+ping_post,3781501,JNAMBA129|129 (D)|Por Autopista: a Once,120
+ping_post,3781501,OTRA_LINEA:143,72
+ping_post,3781501,JNAMBA129|129 (B)|Por Centenario: a La Plata,20
+ping_post,3781501,JNAMBA129|129 (E)|Por Autopista: a Retiro,8
+ping_post,3781501,JNAMBA129|129 (D)|Por Autopista: a La Plata,7
+ping_post,3781501,JNAMBA129|129 (A)|Por Centenario: a La Plata,3
+ping_post,3781501,JNAMBA129|129 (F)|Por Autopista: a La Plata,1
+ping_post,3781502,OTRA_LINEA:197,6819
+ping_post,3781502,JNAMBA129|129 (B)|Por Centenario: a La Plata,3213
+ping_post,3781502,JNAMBA129|129 (F)|Por Autopista: a La Plata,1476
+ping_post,3781502,JNAMBA129|129 (A)|Por Centenario: a La Plata,654
+ping_post,3781502,JNAMBA129|129 (D)|Por Autopista: a La Plata,312
+ping_post,3781502,SIN_DATO,266
+ping_post,3781502,JNAMBA129|129 (E)|Por Autopista: a La Plata,183
+ping_post,3781502,OTRA_LINEA:143,161
+ping_post,3781502,JNAMBA129|129 (B)|Por Centenario: a Retiro,83
+ping_post,3781502,JNAMBA129|129 (C)|Por Centenario: a La Plata,8
+ping_post,3781502,JNAMBA129|129 (E)|Por Autopista: a Retiro,4
+ping_post,3781502,JNAMBA129|129 (A)|Por Centenario: a Once,3
+ping_post,3781502,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,2
+ping_post,3781502,JNAMBA129|129 (D)|Por Autopista: a Once,1
+viaje,17305731,JNAMBA129|129 (A)|Por Centenario: a La Plata,86
+viaje,17305731,JNAMBA129|129 (D)|Por Autopista: a La Plata,48
+viaje,17305731,JNAMBA129|129 (B)|Por Centenario: a La Plata,12
+viaje,17305731,JNAMBA129|129 (F)|Por Autopista: a La Plata,5
+viaje,17305731,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,3
+viaje,17305731,SIN_DATO,3
+viaje,17305731,JNAMBA129|129 (A)|Por Centenario: a Once,2
+viaje,17305731,JNAMBA129|129 (B)|Por Centenario: a Retiro,2
+viaje,17305731,JNAMBA129|129 (C)|Por Centenario: a La Plata,1
+viaje,17305731,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+viaje,17305731,OTRA_LINEA:197,1
+viaje,18870278,JNAMBA129|129 (A)|Por Centenario: a Once,56
+viaje,18870278,JNAMBA129|129 (B)|Por Centenario: a Retiro,46
+viaje,18870278,OTRA_LINEA:197,4
+viaje,18870278,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,3
+viaje,18870278,JNAMBA129|129 (A)|Por Centenario: a La Plata,1
+viaje,18870278,JNAMBA129|129 (B)|Por Centenario: a La Plata,1
+viaje,18870279,JNAMBA129|129 (D)|Por Autopista: a La Plata,266
+viaje,18870279,JNAMBA129|129 (F)|Por Autopista: a La Plata,36
+viaje,18870279,JNAMBA129|129 (A)|Por Centenario: a La Plata,14
+viaje,18870279,SIN_DATO,13
+viaje,18870279,JNAMBA129|129 (E)|Por Autopista: a La Plata,7
+viaje,18870279,JNAMBA129|129 (B)|Por Centenario: a Retiro,3
+viaje,18870279,JNAMBA129|129 (B)|Por Centenario: a La Plata,2
+viaje,18870279,OTRA_LINEA:197,2
+viaje,18870279,JNAMBA129|129 (C)|Por Centenario: a La Plata,1
+viaje,18870279,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje,18934090,JNAMBA129|129 (D)|Por Autopista: a Once,318
+viaje,18934090,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,75
+viaje,18934090,SIN_DATO,28
+viaje,18934090,JNAMBA129|129 (E)|Por Autopista: a Retiro,17
+viaje,18934090,JNAMBA129|129 (F)|Por Autopista: a La Plata,12
+viaje,18934090,JNAMBA129|129 (D)|Por Autopista: a La Plata,10
+viaje,18934090,JNAMBA129|129 (B)|Por Centenario: a La Plata,3
+viaje,18934090,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,1
+viaje,18934090,JNAMBA129|129 (E)|Por Autopista: a La Plata,1
+viaje,18934090,OTRA_LINEA:197,1
+viaje,18934091,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,318
+viaje,18934091,JNAMBA129|129 (E)|Por Autopista: a Retiro,11
+viaje,18934091,JNAMBA129|129 (D)|Por Autopista: a Once,7
+viaje,18934091,JNAMBA129|129 (B)|Por Centenario: a Retiro,3
+viaje,18934091,JNAMBA129|129 (F)|Por Autopista: a La Plata,1
+viaje,3781500,JNAMBA129|129 (F)|Por Autopista: a La Plata,177
+viaje,3781500,JNAMBA129|129 (D)|Por Autopista: a La Plata,34
+viaje,3781500,JNAMBA129|129 (E)|Por Autopista: a La Plata,31
+viaje,3781500,OTRA_LINEA:197,29
+viaje,3781500,JNAMBA129|129 (B)|Por Centenario: a La Plata,7
+viaje,3781500,JNAMBA129|129 (C)|Por Centenario: a La Plata,5
+viaje,3781500,SIN_DATO,3
+viaje,3781500,JNAMBA129|129 (B)|Por Centenario: a Retiro,2
+viaje,3781500,JNAMBA129|129 (D)|Por Autopista: a Once,2
+viaje,3781500,JNAMBA129|129 (E)|Por Autopista: a Retiro,2
+viaje,3781500,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje,3781500,OTRA_LINEA:143,1
+viaje,3781501,JNAMBA129|129 (B)|Por Centenario: a Retiro,116
+viaje,3781501,JNAMBA129|129 (A)|Por Centenario: a Once,11
+viaje,3781501,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,6
+viaje,3781501,JNAMBA129|129 (B)|Por Centenario: a La Plata,4
+viaje,3781501,OTRA_LINEA:197,3
+viaje,3781501,JNAMBA129|129 (C)|Por Centenario: a La Plata,1
+viaje,3781501,JNAMBA129|129 (D)|Por Autopista: a Once,1
+viaje,3781502,JNAMBA129|129 (B)|Por Centenario: a La Plata,101
+viaje,3781502,JNAMBA129|129 (F)|Por Autopista: a La Plata,48
+viaje,3781502,JNAMBA129|129 (A)|Por Centenario: a La Plata,19
+viaje,3781502,JNAMBA129|129 (D)|Por Autopista: a La Plata,13
+viaje,3781502,OTRA_LINEA:197,13
+viaje,3781502,JNAMBA129|129 (E)|Por Autopista: a La Plata,11
+viaje,3781502,JNAMBA129|129 (B)|Por Centenario: a Retiro,8
+viaje,3781502,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+viaje_ini,17305731,JNAMBA129|129 (A)|Por Centenario: a La Plata,66
+viaje_ini,17305731,JNAMBA129|129 (D)|Por Autopista: a La Plata,41
+viaje_ini,17305731,SIN_DATO,21
+viaje_ini,17305731,JNAMBA129|129 (A)|Por Centenario: a Once,9
+viaje_ini,17305731,JNAMBA129|129 (B)|Por Centenario: a La Plata,6
+viaje_ini,17305731,OTRA_LINEA:197,6
+viaje_ini,17305731,JNAMBA129|129 (D)|Por Autopista: a Once,5
+viaje_ini,17305731,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,4
+viaje_ini,17305731,JNAMBA129|129 (F)|Por Autopista: a La Plata,3
+viaje_ini,17305731,OTRA_LINEA:143,2
+viaje_ini,17305731,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+viaje_ini,18870278,JNAMBA129|129 (A)|Por Centenario: a Once,43
+viaje_ini,18870278,JNAMBA129|129 (B)|Por Centenario: a Retiro,23
+viaje_ini,18870278,SIN_DATO,22
+viaje_ini,18870278,JNAMBA129|129 (B)|Por Centenario: a La Plata,6
+viaje_ini,18870278,OTRA_LINEA:197,4
+viaje_ini,18870278,JNAMBA129|129 (A)|Por Centenario: a La Plata,3
+viaje_ini,18870278,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,3
+viaje_ini,18870278,JNAMBA129|129 (D)|Por Autopista: a Once,3
+viaje_ini,18870278,JNAMBA129|129 (E)|Por Autopista: a Retiro,2
+viaje_ini,18870278,JNAMBA129|129 (E)|Por Autopista: a La Plata,1
+viaje_ini,18870278,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje_ini,18870279,JNAMBA129|129 (D)|Por Autopista: a La Plata,225
+viaje_ini,18870279,SIN_DATO,49
+viaje_ini,18870279,JNAMBA129|129 (F)|Por Autopista: a La Plata,21
+viaje_ini,18870279,JNAMBA129|129 (A)|Por Centenario: a La Plata,15
+viaje_ini,18870279,OTRA_LINEA:197,13
+viaje_ini,18870279,JNAMBA129|129 (D)|Por Autopista: a Once,9
+viaje_ini,18870279,JNAMBA129|129 (B)|Por Centenario: a La Plata,3
+viaje_ini,18870279,JNAMBA129|129 (E)|Por Autopista: a La Plata,3
+viaje_ini,18870279,JNAMBA129|129 (A)|Por Centenario: a Once,2
+viaje_ini,18870279,JNAMBA129|129 (B)|Por Centenario: a Retiro,2
+viaje_ini,18870279,JNAMBA129|129 (C)|Por Centenario: a La Plata,1
+viaje_ini,18870279,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+viaje_ini,18870279,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje_ini,18934090,JNAMBA129|129 (D)|Por Autopista: a Once,227
+viaje_ini,18934090,SIN_DATO,108
+viaje_ini,18934090,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,48
+viaje_ini,18934090,JNAMBA129|129 (D)|Por Autopista: a La Plata,34
+viaje_ini,18934090,JNAMBA129|129 (F)|Por Autopista: a La Plata,20
+viaje_ini,18934090,JNAMBA129|129 (E)|Por Autopista: a Retiro,13
+viaje_ini,18934090,JNAMBA129|129 (B)|Por Centenario: a La Plata,5
+viaje_ini,18934090,JNAMBA129|129 (B)|Por Centenario: a Retiro,4
+viaje_ini,18934090,JNAMBA129|129 (A)|Por Centenario: a La Plata,2
+viaje_ini,18934090,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,2
+viaje_ini,18934090,JNAMBA129|129 (E)|Por Autopista: a La Plata,2
+viaje_ini,18934090,OTRA_LINEA:197,1
+viaje_ini,18934091,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,226
+viaje_ini,18934091,SIN_DATO,73
+viaje_ini,18934091,JNAMBA129|129 (F)|Por Autopista: a La Plata,15
+viaje_ini,18934091,JNAMBA129|129 (B)|Por Centenario: a Retiro,12
+viaje_ini,18934091,JNAMBA129|129 (E)|Por Autopista: a Retiro,7
+viaje_ini,18934091,JNAMBA129|129 (D)|Por Autopista: a Once,5
+viaje_ini,18934091,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,1
+viaje_ini,18934091,JNAMBA129|129 (D)|Por Autopista: a La Plata,1
+viaje_ini,3781500,OTRA_LINEA:197,101
+viaje_ini,3781500,OTRA_LINEA:143,60
+viaje_ini,3781500,SIN_DATO,57
+viaje_ini,3781500,JNAMBA129|129 (E)|Por Autopista: a La Plata,33
+viaje_ini,3781500,JNAMBA129|129 (F)|Por Autopista: a La Plata,13
+viaje_ini,3781500,JNAMBA129|129 (E)|Por Autopista: a Retiro,8
+viaje_ini,3781500,JNAMBA129|129 (B)|Por Centenario: a La Plata,7
+viaje_ini,3781500,JNAMBA129|129 (D)|Por Autopista: a La Plata,6
+viaje_ini,3781500,JNAMBA129|129 (B)|Por Centenario: a Retiro,4
+viaje_ini,3781500,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,3
+viaje_ini,3781500,JNAMBA129|129 (D)|Por Autopista: a Once,2
+viaje_ini,3781501,JNAMBA129|129 (B)|Por Centenario: a Retiro,82
+viaje_ini,3781501,SIN_DATO,26
+viaje_ini,3781501,JNAMBA129|129 (B)|Por Centenario: a La Plata,14
+viaje_ini,3781501,JNAMBA129|129 (A)|Por Centenario: a Once,11
+viaje_ini,3781501,OTRA_LINEA:197,3
+viaje_ini,3781501,JNAMBA129|129 (A)|Por Centenario: a La Plata,2
+viaje_ini,3781501,JNAMBA129|129 (D)|Por Autopista: a La Plata,2
+viaje_ini,3781501,JNAMBA129|129 (C)|Por Centenario: a La Plata,1
+viaje_ini,3781501,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,1
+viaje_ini,3781502,OTRA_LINEA:197,68
+viaje_ini,3781502,SIN_DATO,61
+viaje_ini,3781502,JNAMBA129|129 (B)|Por Centenario: a La Plata,33
+viaje_ini,3781502,OTRA_LINEA:143,22
+viaje_ini,3781502,JNAMBA129|129 (B)|Por Centenario: a Retiro,10
+viaje_ini,3781502,JNAMBA129|129 (E)|Por Autopista: a La Plata,8
+viaje_ini,3781502,JNAMBA129|129 (E)|Por Autopista: a Retiro,4
+viaje_ini,3781502,JNAMBA129|129 (F)|Por Autopista: a La Plata,4
+viaje_ini,3781502,JNAMBA129|129 (A)|Por Centenario: a La Plata,1
+viaje_ini,3781502,JNAMBA129|129 (A)|Por Centenario: a Once,1
+viaje_ini,3781502,JNAMBA129|129 (D)|Por Autopista: a La Plata,1
+viaje_ini,3781502,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje_post,17305731,JNAMBA129|129 (A)|Por Centenario: a La Plata,88
+viaje_post,17305731,JNAMBA129|129 (D)|Por Autopista: a La Plata,37
+viaje_post,17305731,JNAMBA129|129 (B)|Por Centenario: a La Plata,12
+viaje_post,17305731,SIN_DATO,12
+viaje_post,17305731,JNAMBA129|129 (F)|Por Autopista: a La Plata,5
+viaje_post,17305731,OTRA_LINEA:197,5
+viaje_post,17305731,JNAMBA129|129 (A)|Por Centenario: a Once,2
+viaje_post,17305731,JNAMBA129|129 (B)|Por Centenario: a Retiro,2
+viaje_post,17305731,JNAMBA129|129 (C)|Por Centenario: a La Plata,1
+viaje_post,18870278,JNAMBA129|129 (A)|Por Centenario: a Once,56
+viaje_post,18870278,JNAMBA129|129 (B)|Por Centenario: a Retiro,47
+viaje_post,18870278,OTRA_LINEA:197,5
+viaje_post,18870278,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,3
+viaje_post,18870279,JNAMBA129|129 (D)|Por Autopista: a La Plata,265
+viaje_post,18870279,JNAMBA129|129 (F)|Por Autopista: a La Plata,34
+viaje_post,18870279,SIN_DATO,16
+viaje_post,18870279,JNAMBA129|129 (A)|Por Centenario: a La Plata,13
+viaje_post,18870279,JNAMBA129|129 (E)|Por Autopista: a La Plata,9
+viaje_post,18870279,JNAMBA129|129 (B)|Por Centenario: a Retiro,5
+viaje_post,18870279,JNAMBA129|129 (B)|Por Centenario: a La Plata,1
+viaje_post,18870279,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje_post,18870279,OTRA_LINEA:197,1
+viaje_post,18934090,JNAMBA129|129 (D)|Por Autopista: a Once,320
+viaje_post,18934090,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,74
+viaje_post,18934090,SIN_DATO,39
+viaje_post,18934090,JNAMBA129|129 (E)|Por Autopista: a Retiro,16
+viaje_post,18934090,JNAMBA129|129 (F)|Por Autopista: a La Plata,8
+viaje_post,18934090,JNAMBA129|129 (D)|Por Autopista: a La Plata,6
+viaje_post,18934090,JNAMBA129|129 (B)|Por Centenario: a La Plata,1
+viaje_post,18934090,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,1
+viaje_post,18934090,OTRA_LINEA:197,1
+viaje_post,18934091,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,318
+viaje_post,18934091,JNAMBA129|129 (E)|Por Autopista: a Retiro,11
+viaje_post,18934091,JNAMBA129|129 (D)|Por Autopista: a Once,7
+viaje_post,18934091,JNAMBA129|129 (B)|Por Centenario: a Retiro,3
+viaje_post,18934091,JNAMBA129|129 (F)|Por Autopista: a La Plata,1
+viaje_post,3781500,JNAMBA129|129 (F)|Por Autopista: a La Plata,177
+viaje_post,3781500,OTRA_LINEA:197,35
+viaje_post,3781500,JNAMBA129|129 (D)|Por Autopista: a La Plata,34
+viaje_post,3781500,JNAMBA129|129 (E)|Por Autopista: a La Plata,28
+viaje_post,3781500,JNAMBA129|129 (B)|Por Centenario: a La Plata,5
+viaje_post,3781500,JNAMBA129|129 (C)|Por Centenario: a La Plata,5
+viaje_post,3781500,SIN_DATO,5
+viaje_post,3781500,JNAMBA129|129 (B)|Por Centenario: a Retiro,2
+viaje_post,3781500,JNAMBA129|129 (D)|Por Autopista: a Once,1
+viaje_post,3781500,JNAMBA129|129 (E)|Por Autopista: a Retiro,1
+viaje_post,3781500,JNAMBA129|129 (F)|Por Autopista: a Metrobús 9 de Julio,1
+viaje_post,3781501,JNAMBA129|129 (B)|Por Centenario: a Retiro,116
+viaje_post,3781501,JNAMBA129|129 (A)|Por Centenario: a Once,11
+viaje_post,3781501,JNAMBA129|129 (C)|Por Centenario: a Metrobús 9 de Julio,6
+viaje_post,3781501,OTRA_LINEA:197,6
+viaje_post,3781501,JNAMBA129|129 (B)|Por Centenario: a La Plata,2
+viaje_post,3781501,JNAMBA129|129 (D)|Por Autopista: a Once,1
+viaje_post,3781502,JNAMBA129|129 (B)|Por Centenario: a La Plata,99
+viaje_post,3781502,JNAMBA129|129 (F)|Por Autopista: a La Plata,48
+viaje_post,3781502,JNAMBA129|129 (A)|Por Centenario: a La Plata,19
+viaje_post,3781502,OTRA_LINEA:197,19
+viaje_post,3781502,JNAMBA129|129 (D)|Por Autopista: a La Plata,12
+viaje_post,3781502,JNAMBA129|129 (E)|Por Autopista: a La Plata,10
+viaje_post,3781502,JNAMBA129|129 (B)|Por Centenario: a Retiro,6
+viaje_post,3781502,SIN_DATO,1

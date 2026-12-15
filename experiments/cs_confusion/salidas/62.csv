@@ -1,0 +1,37 @@
+unidad,recorrido,categoria,n
+ping,19526097,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,1505
+ping,19526097,SIN_DATO,564
+ping,19526097,OTRA_LINEA:61,151
+ping,9263981,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,27737
+ping,9263981,SIN_DATO,1799
+ping,9263981,OTRA_LINEA:61,249
+ping_ini,19526097,SIN_DATO,328
+ping_ini,19526097,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,212
+ping_ini,19526097,OTRA_LINEA:61,76
+ping_ini,9263981,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,2278
+ping_ini,9263981,SIN_DATO,1276
+ping_ini,9263981,OTRA_LINEA:61,168
+ping_post,19526097,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,1293
+ping_post,19526097,SIN_DATO,236
+ping_post,19526097,OTRA_LINEA:61,75
+ping_post,9263981,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,25459
+ping_post,9263981,SIN_DATO,523
+ping_post,9263981,OTRA_LINEA:61,81
+viaje,19526097,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,135
+viaje,19526097,SIN_DATO,8
+viaje,19526097,OTRA_LINEA:61,3
+viaje,9263981,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,848
+viaje,9263981,OTRA_LINEA:61,4
+viaje,9263981,SIN_DATO,4
+viaje_ini,19526097,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,90
+viaje_ini,19526097,SIN_DATO,43
+viaje_ini,19526097,OTRA_LINEA:61,13
+viaje_ini,9263981,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,703
+viaje_ini,9263981,SIN_DATO,122
+viaje_ini,9263981,OTRA_LINEA:61,31
+viaje_post,19526097,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,130
+viaje_post,19526097,SIN_DATO,13
+viaje_post,19526097,OTRA_LINEA:61,3
+viaje_post,9263981,JCCABA062|62A|Pza. Constitución: Pza Constitución - IDA,845
+viaje_post,9263981,SIN_DATO,9
+viaje_post,9263981,OTRA_LINEA:61,2

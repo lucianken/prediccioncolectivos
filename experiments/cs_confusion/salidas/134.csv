@@ -1,0 +1,35 @@
+unidad,recorrido,categoria,n
+ping,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,71311
+ping,54331,SIN_DATO,2611
+ping,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,73
+ping,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,69554
+ping,54342,SIN_DATO,2089
+ping,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,128
+ping,54342,OTRA_LINEA:100,15
+ping_ini,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,2283
+ping_ini,54331,SIN_DATO,1821
+ping_ini,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,7
+ping_ini,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,3275
+ping_ini,54342,SIN_DATO,856
+ping_ini,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,82
+ping_post,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,69028
+ping_post,54331,SIN_DATO,790
+ping_post,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,66
+ping_post,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,66279
+ping_post,54342,SIN_DATO,1233
+ping_post,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,46
+ping_post,54342,OTRA_LINEA:100,15
+viaje,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,967
+viaje,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,984
+viaje,54342,SIN_DATO,15
+viaje,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,1
+viaje_ini,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,762
+viaje_ini,54331,SIN_DATO,201
+viaje_ini,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,4
+viaje_ini,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,883
+viaje_ini,54342,SIN_DATO,74
+viaje_ini,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,43
+viaje_post,54331,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,967
+viaje_post,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Dock Sud,984
+viaje_post,54342,SIN_DATO,15
+viaje_post,54342,JNAMBA134|134|Estación Devoto - Dock Sud: a Estación Villa Devoto,1

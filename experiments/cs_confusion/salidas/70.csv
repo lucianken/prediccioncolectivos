@@ -1,0 +1,54 @@
+unidad,recorrido,categoria,n
+ping,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,62341
+ping,13824279,SIN_DATO,1726
+ping,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,687
+ping,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,138
+ping,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),4
+ping,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,45837
+ping,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),8684
+ping,13830026,SIN_DATO,4020
+ping,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,638
+ping,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,41
+ping_ini,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,4195
+ping_ini,13824279,SIN_DATO,736
+ping_ini,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,408
+ping_ini,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,4
+ping_ini,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,2221
+ping_ini,13830026,SIN_DATO,1564
+ping_ini,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,556
+ping_ini,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),548
+ping_ini,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,32
+ping_post,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,58146
+ping_post,13824279,SIN_DATO,990
+ping_post,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,279
+ping_post,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,134
+ping_post,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),4
+ping_post,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,43616
+ping_post,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),8136
+ping_post,13830026,SIN_DATO,2456
+ping_post,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,82
+ping_post,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,9
+viaje,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,1128
+viaje,13824279,SIN_DATO,7
+viaje,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,5
+viaje,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,2
+viaje,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,877
+viaje,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),236
+viaje,13830026,SIN_DATO,13
+viaje,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,8
+viaje_ini,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,957
+viaje_ini,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,124
+viaje_ini,13824279,SIN_DATO,60
+viaje_ini,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,1
+viaje_ini,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,705
+viaje_ini,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),166
+viaje_ini,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,140
+viaje_ini,13830026,SIN_DATO,105
+viaje_ini,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,18
+viaje_post,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Terminal de Retiro,1127
+viaje_post,13824279,SIN_DATO,10
+viaje_post,13824279,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,3
+viaje_post,13824279,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Terminal de Retiro,2
+viaje_post,13830026,JNAMBA070|70 V. Alsina|Valentín Alsina - Retiro: a Valentín Alsina,876
+viaje_post,13830026,JNAMBA070|70 Pompeya|Pompeya - Retiro: a Luna y Zepita (Pompeya),236
+viaje_post,13830026,SIN_DATO,22

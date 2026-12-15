@@ -1,0 +1,35 @@
+unidad,recorrido,categoria,n
+ping,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,47412
+ping,13920426,SIN_DATO,2839
+ping,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,158
+ping,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,43392
+ping,14220731,SIN_DATO,2442
+ping,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,90
+ping_ini,13920426,SIN_DATO,1538
+ping_ini,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,1392
+ping_ini,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,120
+ping_ini,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,3211
+ping_ini,14220731,SIN_DATO,211
+ping_ini,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,25
+ping_post,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,46020
+ping_post,13920426,SIN_DATO,1301
+ping_post,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,38
+ping_post,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,40181
+ping_post,14220731,SIN_DATO,2231
+ping_post,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,65
+viaje,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,727
+viaje,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,5
+viaje,13920426,SIN_DATO,3
+viaje,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,725
+viaje,14220731,SIN_DATO,8
+viaje_ini,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,482
+viaje_ini,13920426,SIN_DATO,207
+viaje_ini,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,46
+viaje_ini,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,706
+viaje_ini,14220731,SIN_DATO,20
+viaje_ini,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,7
+viaje_post,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Estadio de Quilmes,728
+viaje_post,13920426,SIN_DATO,6
+viaje_post,13920426,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,1
+viaje_post,14220731,JNAMBA022|22 A|Camino Centenario y Lavalleja (Estadio de Quilmes): a Retiro,724
+viaje_post,14220731,SIN_DATO,9

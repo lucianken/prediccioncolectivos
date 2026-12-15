@@ -1,0 +1,181 @@
+unidad,recorrido,categoria,n
+ping,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,16276
+ping,13890918,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,7840
+ping,13890918,SIN_DATO,5958
+ping,13890918,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,4576
+ping,13890918,OTRA_LINEA:111,1398
+ping,13890918,OTRA_LINEA:87,1203
+ping,13890918,OTRA_LINEA:127,172
+ping,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,6
+ping,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,16775
+ping,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,11707
+ping,13891148,SIN_DATO,6391
+ping,13891148,OTRA_LINEA:87,1025
+ping,13891148,OTRA_LINEA:127,659
+ping,13891148,OTRA_LINEA:111,129
+ping,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,21
+ping,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,19
+ping,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,11073
+ping,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,9890
+ping,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,6859
+ping,14118184,SIN_DATO,5677
+ping,14118184,OTRA_LINEA:111,1419
+ping,14118184,OTRA_LINEA:87,1214
+ping,14118184,OTRA_LINEA:127,206
+ping,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,11
+ping,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,4
+ping,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,3
+ping,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,31168
+ping,14118387,SIN_DATO,3052
+ping,14118387,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,171
+ping,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,49
+ping,14118387,OTRA_LINEA:87,41
+ping,14118387,OTRA_LINEA:111,40
+ping,14118387,OTRA_LINEA:127,28
+ping,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,21
+ping,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,4
+ping_ini,13890918,OTRA_LINEA:87,920
+ping_ini,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,789
+ping_ini,13890918,SIN_DATO,480
+ping_ini,13890918,OTRA_LINEA:111,476
+ping_ini,13890918,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,115
+ping_ini,13890918,OTRA_LINEA:127,100
+ping_ini,13890918,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,70
+ping_ini,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,6
+ping_ini,13891148,SIN_DATO,2973
+ping_ini,13891148,OTRA_LINEA:111,57
+ping_ini,13891148,OTRA_LINEA:87,36
+ping_ini,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,16
+ping_ini,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,15
+ping_ini,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,5
+ping_ini,13891148,OTRA_LINEA:127,2
+ping_ini,14118184,OTRA_LINEA:87,952
+ping_ini,14118184,SIN_DATO,580
+ping_ini,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,543
+ping_ini,14118184,OTRA_LINEA:111,479
+ping_ini,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,320
+ping_ini,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,196
+ping_ini,14118184,OTRA_LINEA:127,133
+ping_ini,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,4
+ping_ini,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,3
+ping_ini,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,1753
+ping_ini,14118387,SIN_DATO,1376
+ping_ini,14118387,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,23
+ping_ini,14118387,OTRA_LINEA:127,16
+ping_ini,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,8
+ping_ini,14118387,OTRA_LINEA:111,3
+ping_ini,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,2
+ping_ini,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,2
+ping_post,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,15487
+ping_post,13890918,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,7770
+ping_post,13890918,SIN_DATO,5478
+ping_post,13890918,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,4461
+ping_post,13890918,OTRA_LINEA:111,922
+ping_post,13890918,OTRA_LINEA:87,283
+ping_post,13890918,OTRA_LINEA:127,72
+ping_post,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,16760
+ping_post,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,11691
+ping_post,13891148,SIN_DATO,3418
+ping_post,13891148,OTRA_LINEA:87,989
+ping_post,13891148,OTRA_LINEA:127,657
+ping_post,13891148,OTRA_LINEA:111,72
+ping_post,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,19
+ping_post,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,16
+ping_post,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,10530
+ping_post,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,9694
+ping_post,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,6539
+ping_post,14118184,SIN_DATO,5097
+ping_post,14118184,OTRA_LINEA:111,940
+ping_post,14118184,OTRA_LINEA:87,262
+ping_post,14118184,OTRA_LINEA:127,73
+ping_post,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,11
+ping_post,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,29415
+ping_post,14118387,SIN_DATO,1676
+ping_post,14118387,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,148
+ping_post,14118387,OTRA_LINEA:87,41
+ping_post,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,41
+ping_post,14118387,OTRA_LINEA:111,37
+ping_post,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,19
+ping_post,14118387,OTRA_LINEA:127,12
+ping_post,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,2
+viaje,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,480
+viaje,13890918,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,84
+viaje,13890918,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,71
+viaje,13890918,OTRA_LINEA:111,6
+viaje,13890918,SIN_DATO,5
+viaje,13890918,OTRA_LINEA:87,1
+viaje,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,414
+viaje,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,228
+viaje,13891148,SIN_DATO,34
+viaje,13891148,OTRA_LINEA:127,2
+viaje,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,1
+viaje,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,338
+viaje,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,210
+viaje,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,130
+viaje,14118184,OTRA_LINEA:111,8
+viaje,14118184,SIN_DATO,7
+viaje,14118184,OTRA_LINEA:127,5
+viaje,14118184,OTRA_LINEA:87,3
+viaje,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,674
+viaje,14118387,SIN_DATO,12
+viaje,14118387,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,9
+viaje,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,2
+viaje,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,1
+viaje,14118387,OTRA_LINEA:111,1
+viaje,14118387,OTRA_LINEA:127,1
+viaje_ini,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,273
+viaje_ini,13890918,OTRA_LINEA:87,154
+viaje_ini,13890918,OTRA_LINEA:111,105
+viaje_ini,13890918,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,44
+viaje_ini,13890918,SIN_DATO,39
+viaje_ini,13890918,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,22
+viaje_ini,13890918,OTRA_LINEA:127,8
+viaje_ini,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,2
+viaje_ini,13891148,SIN_DATO,638
+viaje_ini,13891148,OTRA_LINEA:87,16
+viaje_ini,13891148,OTRA_LINEA:111,11
+viaje_ini,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,9
+viaje_ini,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,3
+viaje_ini,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,1
+viaje_ini,13891148,OTRA_LINEA:127,1
+viaje_ini,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,197
+viaje_ini,14118184,OTRA_LINEA:87,152
+viaje_ini,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,115
+viaje_ini,14118184,OTRA_LINEA:111,101
+viaje_ini,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,72
+viaje_ini,14118184,SIN_DATO,38
+viaje_ini,14118184,OTRA_LINEA:127,24
+viaje_ini,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,1
+viaje_ini,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,1
+viaje_ini,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,569
+viaje_ini,14118387,SIN_DATO,121
+viaje_ini,14118387,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,5
+viaje_ini,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,2
+viaje_ini,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,1
+viaje_ini,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,1
+viaje_ini,14118387,OTRA_LINEA:111,1
+viaje_post,13890918,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,477
+viaje_post,13890918,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,85
+viaje_post,13890918,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,71
+viaje_post,13890918,SIN_DATO,9
+viaje_post,13890918,OTRA_LINEA:111,4
+viaje_post,13890918,OTRA_LINEA:87,1
+viaje_post,13891148,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,414
+viaje_post,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,228
+viaje_post,13891148,SIN_DATO,35
+viaje_post,13891148,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,1
+viaje_post,13891148,OTRA_LINEA:127,1
+viaje_post,14118184,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,336
+viaje_post,14118184,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Villa Adelina x Est. Chilavert,208
+viaje_post,14118184,JNAMBA078|78C|Chacarita - Loma Hermosa: a Loma Hermosa,130
+viaje_post,14118184,OTRA_LINEA:87,9
+viaje_post,14118184,SIN_DATO,9
+viaje_post,14118184,OTRA_LINEA:111,5
+viaje_post,14118184,OTRA_LINEA:127,4
+viaje_post,14118387,JNAMBA078|78C|Chacarita - Loma Hermosa: a Chacarita,670
+viaje_post,14118387,SIN_DATO,15
+viaje_post,14118387,JNAMBA078|78B|Chacarita - Villa Adelina x Est. Chilavert: a Chacarita,9
+viaje_post,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Chacarita,3
+viaje_post,14118387,JNAMBA078|78A|Chacarita - Villa Adelina x Est. Ballester: a Villa Adelina x Est. Ballester,1
+viaje_post,14118387,OTRA_LINEA:127,1
+viaje_post,14118387,OTRA_LINEA:87,1

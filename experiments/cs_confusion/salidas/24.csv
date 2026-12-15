@@ -1,0 +1,124 @@
+unidad,recorrido,categoria,n
+ping,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,54467
+ping,373769,SIN_DATO,3682
+ping,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Barracas,2777
+ping,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1975
+ping,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,188
+ping,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,65
+ping,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,6
+ping,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,63996
+ping,373790,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,2655
+ping,373790,SIN_DATO,2136
+ping,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,892
+ping,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,30
+ping,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,12
+ping,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,60612
+ping,373842,SIN_DATO,3645
+ping,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,567
+ping,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,189
+ping,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,55
+ping,373842,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,5
+ping,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,69037
+ping,373845,SIN_DATO,2144
+ping,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,29
+ping,373845,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,9
+ping,373845,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,4
+ping_ini,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,1498
+ping_ini,373769,SIN_DATO,1468
+ping_ini,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,174
+ping_ini,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,150
+ping_ini,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Barracas,124
+ping_ini,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,63
+ping_ini,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,2
+ping_ini,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,2332
+ping_ini,373790,SIN_DATO,818
+ping_ini,373790,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,132
+ping_ini,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,123
+ping_ini,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,17
+ping_ini,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1
+ping_ini,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1572
+ping_ini,373842,SIN_DATO,1423
+ping_ini,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,150
+ping_ini,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,52
+ping_ini,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,18
+ping_ini,373842,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,5
+ping_ini,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,2419
+ping_ini,373845,SIN_DATO,885
+ping_ini,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,14
+ping_ini,373845,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,5
+ping_post,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,52969
+ping_post,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Barracas,2653
+ping_post,373769,SIN_DATO,2214
+ping_post,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1825
+ping_post,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,14
+ping_post,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,4
+ping_post,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,2
+ping_post,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,61664
+ping_post,373790,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,2523
+ping_post,373790,SIN_DATO,1318
+ping_post,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,769
+ping_post,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,13
+ping_post,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,11
+ping_post,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,59040
+ping_post,373842,SIN_DATO,2222
+ping_post,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,549
+ping_post,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,39
+ping_post,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,3
+ping_post,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,66618
+ping_post,373845,SIN_DATO,1259
+ping_post,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,15
+ping_post,373845,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,4
+ping_post,373845,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,4
+viaje,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,675
+viaje,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Barracas,52
+viaje,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,51
+viaje,373769,SIN_DATO,9
+viaje,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,691
+viaje,373790,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,42
+viaje,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,20
+viaje,373790,SIN_DATO,5
+viaje,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,1
+viaje,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1
+viaje,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,717
+viaje,373842,SIN_DATO,9
+viaje,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,8
+viaje,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,722
+viaje,373845,SIN_DATO,6
+viaje_ini,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,480
+viaje_ini,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,98
+viaje_ini,373769,SIN_DATO,90
+viaje_ini,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Barracas,42
+viaje_ini,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,38
+viaje_ini,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,37
+viaje_ini,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,2
+viaje_ini,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,623
+viaje_ini,373790,SIN_DATO,64
+viaje_ini,373790,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,38
+viaje_ini,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,27
+viaje_ini,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,7
+viaje_ini,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1
+viaje_ini,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,483
+viaje_ini,373842,SIN_DATO,111
+viaje_ini,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,95
+viaje_ini,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,37
+viaje_ini,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,6
+viaje_ini,373842,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,2
+viaje_ini,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,644
+viaje_ini,373845,SIN_DATO,78
+viaje_ini,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,5
+viaje_ini,373845,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,1
+viaje_post,373769,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,676
+viaje_post,373769,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Barracas,52
+viaje_post,373769,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,50
+viaje_post,373769,SIN_DATO,9
+viaje_post,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Villa del Parque,691
+viaje_post,373790,JNAMBA024|24 3 Barracas|Barracas - Villa del Parque: a Villa del Parque,42
+viaje_post,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,20
+viaje_post,373790,SIN_DATO,5
+viaje_post,373790,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,1
+viaje_post,373790,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,1
+viaje_post,373842,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Wilde,717
+viaje_post,373842,SIN_DATO,9
+viaje_post,373842,JNAMBA024|24 1 Cem. Avellaneda|Por Cementerio de Avellaneda: a Wilde,8
+viaje_post,373845,JNAMBA024|24 2 Lynch|Por Av. Gral. Belgrano: a Villa del Parque,722
+viaje_post,373845,SIN_DATO,6

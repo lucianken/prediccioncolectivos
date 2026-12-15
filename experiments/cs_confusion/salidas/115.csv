@@ -1,0 +1,77 @@
+unidad,recorrido,categoria,n
+ping,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,2656
+ping,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,289
+ping,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Pza. Miserere,88
+ping,11179287,SIN_DATO,78
+ping,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Retiro,46
+ping,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,2895
+ping,11181959,SIN_DATO,890
+ping,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,23
+ping,11181959,JCCABA115|115B|Retiro - Pza. Miserere: a Retiro,10
+ping,11181959,JCCABA115|115B|Retiro - Pza. Miserere: a Pza. Miserere,4
+ping,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,68150
+ping,8075909,SIN_DATO,10932
+ping,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,1636
+ping,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,67536
+ping,8126449,SIN_DATO,3375
+ping,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,565
+ping_ini,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,201
+ping_ini,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,92
+ping_ini,11179287,SIN_DATO,47
+ping_ini,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Pza. Miserere,40
+ping_ini,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Retiro,21
+ping_ini,11181959,SIN_DATO,205
+ping_ini,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,157
+ping_ini,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,23
+ping_ini,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,4331
+ping_ini,8075909,SIN_DATO,3667
+ping_ini,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,978
+ping_ini,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,4485
+ping_ini,8126449,SIN_DATO,1238
+ping_ini,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,285
+ping_post,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,2564
+ping_post,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,88
+ping_post,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Pza. Miserere,48
+ping_post,11179287,SIN_DATO,31
+ping_post,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Retiro,25
+ping_post,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,2738
+ping_post,11181959,SIN_DATO,685
+ping_post,11181959,JCCABA115|115B|Retiro - Pza. Miserere: a Retiro,10
+ping_post,11181959,JCCABA115|115B|Retiro - Pza. Miserere: a Pza. Miserere,4
+ping_post,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,63819
+ping_post,8075909,SIN_DATO,7265
+ping_post,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,658
+ping_post,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,63051
+ping_post,8126449,SIN_DATO,2137
+ping_post,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,280
+viaje,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,95
+viaje,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,90
+viaje,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,1861
+viaje,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,54
+viaje,8075909,SIN_DATO,52
+viaje,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,1342
+viaje,8126449,SIN_DATO,26
+viaje,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,22
+viaje_ini,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,57
+viaje_ini,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,20
+viaje_ini,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Pza. Miserere,10
+viaje_ini,11179287,JCCABA115|115B|Retiro - Pza. Miserere: a Retiro,5
+viaje_ini,11179287,SIN_DATO,3
+viaje_ini,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,50
+viaje_ini,11181959,SIN_DATO,31
+viaje_ini,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,9
+viaje_ini,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,1459
+viaje_ini,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,307
+viaje_ini,8075909,SIN_DATO,201
+viaje_ini,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,1224
+viaje_ini,8126449,SIN_DATO,95
+viaje_ini,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,71
+viaje_post,11179287,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,94
+viaje_post,11179287,SIN_DATO,1
+viaje_post,11181959,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,90
+viaje_post,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,1797
+viaje_post,8075909,SIN_DATO,146
+viaje_post,8075909,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,24
+viaje_post,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a B° Gral. Manuel Savio,1341
+viaje_post,8126449,SIN_DATO,26
+viaje_post,8126449,JCCABA115|115A|Retiro - Bº Gral. Manuel Savio: a Retiro,23

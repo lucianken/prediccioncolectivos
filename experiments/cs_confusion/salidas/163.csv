@@ -1,0 +1,109 @@
+unidad,recorrido,categoria,n
+ping,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,15501
+ping,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,1519
+ping,16161366,OTRA_LINEA:136,1296
+ping,16161366,SIN_DATO,441
+ping,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,362
+ping,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,26
+ping,16161366,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C - Expreso a San Miguel,12
+ping,16161366,OTRA_LINEA:182,12
+ping,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,118
+ping,16161367,OTRA_LINEA:136,51
+ping,16161367,SIN_DATO,5
+ping,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,1
+ping,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,16653
+ping,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,2602
+ping,17900657,SIN_DATO,908
+ping,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,158
+ping,17900657,OTRA_LINEA:182,104
+ping,17900657,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C-Expreso - Pra. Junta,90
+ping,17900657,OTRA_LINEA:136,65
+ping,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,14
+ping,17900657,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C - Expreso a San Miguel,1
+ping,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,35
+ping,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,10
+ping_ini,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,515
+ping_ini,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,239
+ping_ini,16161366,SIN_DATO,125
+ping_ini,16161366,OTRA_LINEA:136,112
+ping_ini,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,48
+ping_ini,16161366,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C - Expreso a San Miguel,7
+ping_ini,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,7
+ping_ini,16161366,OTRA_LINEA:182,3
+ping_ini,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,14
+ping_ini,16161367,OTRA_LINEA:136,6
+ping_ini,16161367,SIN_DATO,5
+ping_ini,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,1
+ping_ini,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,638
+ping_ini,17900657,SIN_DATO,213
+ping_ini,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,99
+ping_ini,17900657,OTRA_LINEA:182,59
+ping_ini,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,51
+ping_ini,17900657,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C-Expreso - Pra. Junta,9
+ping_ini,17900657,OTRA_LINEA:136,7
+ping_ini,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,2
+ping_ini,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,6
+ping_ini,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,4
+ping_post,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,14986
+ping_post,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,1471
+ping_post,16161366,OTRA_LINEA:136,1184
+ping_post,16161366,SIN_DATO,316
+ping_post,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,123
+ping_post,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,19
+ping_post,16161366,OTRA_LINEA:182,9
+ping_post,16161366,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C - Expreso a San Miguel,5
+ping_post,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,104
+ping_post,16161367,OTRA_LINEA:136,45
+ping_post,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,16015
+ping_post,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,2503
+ping_post,17900657,SIN_DATO,695
+ping_post,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,107
+ping_post,17900657,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C-Expreso - Pra. Junta,81
+ping_post,17900657,OTRA_LINEA:136,58
+ping_post,17900657,OTRA_LINEA:182,45
+ping_post,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,12
+ping_post,17900657,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C - Expreso a San Miguel,1
+ping_post,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,31
+ping_post,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,4
+viaje,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,205
+viaje,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,21
+viaje,16161366,OTRA_LINEA:136,5
+viaje,16161366,OTRA_LINEA:182,1
+viaje,16161366,SIN_DATO,1
+viaje,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,6
+viaje,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,194
+viaje,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,32
+viaje,17900657,SIN_DATO,7
+viaje,17900657,OTRA_LINEA:136,1
+viaje,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,2
+viaje_ini,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,114
+viaje_ini,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,69
+viaje_ini,16161366,OTRA_LINEA:136,26
+viaje_ini,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,13
+viaje_ini,16161366,SIN_DATO,7
+viaje_ini,16161366,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C - Expreso a San Miguel,2
+viaje_ini,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,1
+viaje_ini,16161366,OTRA_LINEA:182,1
+viaje_ini,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,4
+viaje_ini,16161367,OTRA_LINEA:136,2
+viaje_ini,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,169
+viaje_ini,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,27
+viaje_ini,17900657,SIN_DATO,18
+viaje_ini,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,10
+viaje_ini,17900657,OTRA_LINEA:182,5
+viaje_ini,17900657,JNAMBA163|163C|C-Expreso - Pra. Junta - San Miguel: C-Expreso - Pra. Junta,3
+viaje_ini,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,1
+viaje_ini,17900657,OTRA_LINEA:136,1
+viaje_ini,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,1
+viaje_ini,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,1
+viaje_post,16161366,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,205
+viaje_post,16161366,JNAMBA163|163B|Ramal B - Liniers - San Miguel: B - a San Miguel,21
+viaje_post,16161366,OTRA_LINEA:136,4
+viaje_post,16161366,SIN_DATO,2
+viaje_post,16161366,OTRA_LINEA:182,1
+viaje_post,16161367,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: A - a San Miguel,6
+viaje_post,17900657,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,194
+viaje_post,17900657,JNAMBA163|163B|Ramal B - Liniers - San Miguel: Ramal B - Liniers,32
+viaje_post,17900657,SIN_DATO,7
+viaje_post,17900657,OTRA_LINEA:136,1
+viaje_post,17900658,JNAMBA163|163A|Ramal A - Pra. Junta - San Miguel: Ramal A - Pra. Junta,2

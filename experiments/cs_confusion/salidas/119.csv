@@ -1,0 +1,36 @@
+unidad,recorrido,categoria,n
+ping,10099911,JNAMBA119|119|Lanús - Chacarita: a Chacarita,37615
+ping,10099911,SIN_DATO,2538
+ping,10099911,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,4
+ping,10099911,OTRA_LINEA:45,2
+ping,10099912,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,33998
+ping,10099912,SIN_DATO,3349
+ping,10099912,JNAMBA119|119|Lanús - Chacarita: a Chacarita,120
+ping,10099912,OTRA_LINEA:45,15
+ping_ini,10099911,SIN_DATO,1664
+ping_ini,10099911,JNAMBA119|119|Lanús - Chacarita: a Chacarita,1449
+ping_ini,10099911,OTRA_LINEA:45,2
+ping_ini,10099912,SIN_DATO,1683
+ping_ini,10099912,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,1092
+ping_ini,10099912,JNAMBA119|119|Lanús - Chacarita: a Chacarita,118
+ping_post,10099911,JNAMBA119|119|Lanús - Chacarita: a Chacarita,36166
+ping_post,10099911,SIN_DATO,874
+ping_post,10099911,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,4
+ping_post,10099912,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,32906
+ping_post,10099912,SIN_DATO,1666
+ping_post,10099912,OTRA_LINEA:45,15
+ping_post,10099912,JNAMBA119|119|Lanús - Chacarita: a Chacarita,2
+viaje,10099911,JNAMBA119|119|Lanús - Chacarita: a Chacarita,636
+viaje,10099911,SIN_DATO,15
+viaje,10099912,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,639
+viaje,10099912,SIN_DATO,10
+viaje,10099912,JNAMBA119|119|Lanús - Chacarita: a Chacarita,2
+viaje_ini,10099911,JNAMBA119|119|Lanús - Chacarita: a Chacarita,544
+viaje_ini,10099911,SIN_DATO,107
+viaje_ini,10099912,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,412
+viaje_ini,10099912,SIN_DATO,154
+viaje_ini,10099912,JNAMBA119|119|Lanús - Chacarita: a Chacarita,85
+viaje_post,10099911,JNAMBA119|119|Lanús - Chacarita: a Chacarita,636
+viaje_post,10099911,SIN_DATO,15
+viaje_post,10099912,JNAMBA119|119|Lanús - Chacarita: a Estación Lanús,639
+viaje_post,10099912,SIN_DATO,12

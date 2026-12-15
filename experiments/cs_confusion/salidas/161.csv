@@ -1,0 +1,157 @@
+unidad,recorrido,categoria,n
+ping,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,67459
+ping,3884761,SIN_DATO,3120
+ping,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,1235
+ping,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,1160
+ping,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,1109
+ping,3884761,OTRA_LINEA:117,452
+ping,3884761,OTRA_LINEA:421,138
+ping,3884761,OTRA_LINEA:188,4
+ping,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,57698
+ping,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,4024
+ping,3884794,SIN_DATO,2544
+ping,3884794,OTRA_LINEA:188,933
+ping,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,278
+ping,3884794,OTRA_LINEA:117,52
+ping,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,43
+ping,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,49103
+ping,3886542,SIN_DATO,2505
+ping,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,689
+ping,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,627
+ping,3886542,OTRA_LINEA:117,243
+ping,3886542,OTRA_LINEA:421,56
+ping,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,49
+ping,3886542,OTRA_LINEA:188,12
+ping,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,47399
+ping,3886543,SIN_DATO,1616
+ping,3886543,OTRA_LINEA:188,1020
+ping,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,470
+ping,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,187
+ping,3886543,OTRA_LINEA:117,179
+ping,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,100
+ping_ini,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,2059
+ping_ini,3884761,SIN_DATO,1460
+ping_ini,3884761,OTRA_LINEA:117,238
+ping_ini,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,228
+ping_ini,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,158
+ping_ini,3884761,OTRA_LINEA:421,101
+ping_ini,3884761,OTRA_LINEA:188,3
+ping_ini,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,2
+ping_ini,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,2021
+ping_ini,3884794,OTRA_LINEA:188,711
+ping_ini,3884794,SIN_DATO,523
+ping_ini,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,224
+ping_ini,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,43
+ping_ini,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,38
+ping_ini,3884794,OTRA_LINEA:117,2
+ping_ini,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,2106
+ping_ini,3886542,SIN_DATO,1514
+ping_ini,3886542,OTRA_LINEA:117,96
+ping_ini,3886542,OTRA_LINEA:421,48
+ping_ini,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,34
+ping_ini,3886542,OTRA_LINEA:188,11
+ping_ini,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,5
+ping_ini,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,2
+ping_ini,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,2004
+ping_ini,3886543,OTRA_LINEA:188,742
+ping_ini,3886543,SIN_DATO,539
+ping_ini,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,252
+ping_ini,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,94
+ping_ini,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,51
+ping_ini,3886543,OTRA_LINEA:117,29
+ping_post,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,65400
+ping_post,3884761,SIN_DATO,1660
+ping_post,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,1107
+ping_post,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,1077
+ping_post,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,932
+ping_post,3884761,OTRA_LINEA:117,214
+ping_post,3884761,OTRA_LINEA:421,37
+ping_post,3884761,OTRA_LINEA:188,1
+ping_post,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,55677
+ping_post,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,3986
+ping_post,3884794,SIN_DATO,2021
+ping_post,3884794,OTRA_LINEA:188,222
+ping_post,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,54
+ping_post,3884794,OTRA_LINEA:117,50
+ping_post,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,46997
+ping_post,3886542,SIN_DATO,991
+ping_post,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,687
+ping_post,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,622
+ping_post,3886542,OTRA_LINEA:117,147
+ping_post,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,15
+ping_post,3886542,OTRA_LINEA:421,8
+ping_post,3886542,OTRA_LINEA:188,1
+ping_post,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,45395
+ping_post,3886543,SIN_DATO,1077
+ping_post,3886543,OTRA_LINEA:188,278
+ping_post,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,218
+ping_post,3886543,OTRA_LINEA:117,150
+ping_post,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,136
+ping_post,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,6
+viaje,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,902
+viaje,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,30
+viaje,3884761,SIN_DATO,12
+viaje,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,1
+viaje,3884761,OTRA_LINEA:117,1
+viaje,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,798
+viaje,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,4
+viaje,3884794,OTRA_LINEA:188,2
+viaje,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,1
+viaje,3884794,SIN_DATO,1
+viaje,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,802
+viaje,3886542,SIN_DATO,10
+viaje,3886542,OTRA_LINEA:117,8
+viaje,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,4
+viaje,3886542,OTRA_LINEA:421,1
+viaje,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,806
+viaje,3886543,SIN_DATO,8
+viaje,3886543,OTRA_LINEA:117,6
+viaje,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,3
+viaje,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,3
+viaje,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,1
+viaje_ini,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,575
+viaje_ini,3884761,SIN_DATO,159
+viaje_ini,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,89
+viaje_ini,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,56
+viaje_ini,3884761,OTRA_LINEA:117,47
+viaje_ini,3884761,OTRA_LINEA:421,18
+viaje_ini,3884761,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,2
+viaje_ini,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,563
+viaje_ini,3884794,OTRA_LINEA:188,92
+viaje_ini,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,64
+viaje_ini,3884794,SIN_DATO,45
+viaje_ini,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,29
+viaje_ini,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,13
+viaje_ini,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,657
+viaje_ini,3886542,SIN_DATO,146
+viaje_ini,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,9
+viaje_ini,3886542,OTRA_LINEA:117,9
+viaje_ini,3886542,OTRA_LINEA:421,2
+viaje_ini,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,1
+viaje_ini,3886542,OTRA_LINEA:188,1
+viaje_ini,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,545
+viaje_ini,3886543,OTRA_LINEA:188,111
+viaje_ini,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,74
+viaje_ini,3886543,SIN_DATO,42
+viaje_ini,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,32
+viaje_ini,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,17
+viaje_ini,3886543,OTRA_LINEA:117,6
+viaje_post,3884761,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,897
+viaje_post,3884761,SIN_DATO,48
+viaje_post,3884761,OTRA_LINEA:117,1
+viaje_post,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,797
+viaje_post,3884794,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,4
+viaje_post,3884794,SIN_DATO,3
+viaje_post,3884794,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,1
+viaje_post,3884794,OTRA_LINEA:188,1
+viaje_post,3886542,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,799
+viaje_post,3886542,SIN_DATO,14
+viaje_post,3886542,OTRA_LINEA:117,6
+viaje_post,3886542,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,5
+viaje_post,3886542,OTRA_LINEA:421,1
+viaje_post,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Ciudadela,809
+viaje_post,3886543,SIN_DATO,9
+viaje_post,3886543,OTRA_LINEA:117,5
+viaje_post,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Ciudadela,2
+viaje_post,3886543,JNAMBA161|161 Liniers x Florid|por Florida: a Palermo,1
+viaje_post,3886543,JNAMBA161|161 Liniers x Martel|por Villa Martelli: a Palermo,1

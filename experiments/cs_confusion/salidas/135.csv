@@ -1,0 +1,37 @@
+unidad,recorrido,categoria,n
+ping,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,75726
+ping,9715355,SIN_DATO,5344
+ping,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,609
+ping,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,79431
+ping,9717648,SIN_DATO,4199
+ping,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,467
+ping_ini,9715355,SIN_DATO,3335
+ping_ini,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,1916
+ping_ini,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,551
+ping_ini,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,3196
+ping_ini,9717648,SIN_DATO,2613
+ping_ini,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,405
+ping_post,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,73810
+ping_post,9715355,SIN_DATO,2009
+ping_post,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,58
+ping_post,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,76235
+ping_post,9717648,SIN_DATO,1586
+ping_post,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,62
+viaje,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,1352
+viaje,9715355,SIN_DATO,14
+viaje,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,2
+viaje,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,1344
+viaje,9717648,SIN_DATO,14
+viaje,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,4
+viaje_ini,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,750
+viaje_ini,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,379
+viaje_ini,9715355,SIN_DATO,239
+viaje_ini,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,1066
+viaje_ini,9717648,SIN_DATO,175
+viaje_ini,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,121
+viaje_post,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,1352
+viaje_post,9715355,SIN_DATO,15
+viaje_post,9715355,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,1
+viaje_post,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Hospital Posadas,1344
+viaje_post,9717648,SIN_DATO,14
+viaje_post,9717648,JNAMBA135|135|Hospital Posadas - Puente Alsina: a Puente Alsina,4

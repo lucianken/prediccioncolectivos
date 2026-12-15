@@ -1,0 +1,124 @@
+unidad,recorrido,categoria,n
+ping,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,40288
+ping,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,7152
+ping,3012077,SIN_DATO,1464
+ping,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,93
+ping,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,52
+ping,3012077,OTRA_LINEA:63,14
+ping,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,42216
+ping,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,4052
+ping,5335747,SIN_DATO,1672
+ping,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,890
+ping,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,183
+ping,5335747,OTRA_LINEA:63,157
+ping,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,22147
+ping,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,5009
+ping,5422661,SIN_DATO,554
+ping,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,438
+ping,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,246
+ping,5422661,OTRA_LINEA:63,65
+ping,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,19464
+ping,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,7683
+ping,5422662,SIN_DATO,336
+ping,5422662,OTRA_LINEA:63,34
+ping,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,24
+ping,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,23
+ping_ini,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,1632
+ping_ini,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,603
+ping_ini,3012077,SIN_DATO,393
+ping_ini,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,30
+ping_ini,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,17
+ping_ini,3012077,OTRA_LINEA:63,4
+ping_ini,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,1070
+ping_ini,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,770
+ping_ini,5335747,SIN_DATO,439
+ping_ini,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,359
+ping_ini,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,124
+ping_ini,5335747,OTRA_LINEA:63,45
+ping_ini,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,479
+ping_ini,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,395
+ping_ini,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,352
+ping_ini,5422661,SIN_DATO,231
+ping_ini,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,191
+ping_ini,5422661,OTRA_LINEA:63,29
+ping_ini,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,689
+ping_ini,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,688
+ping_ini,5422662,SIN_DATO,151
+ping_ini,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,12
+ping_ini,5422662,OTRA_LINEA:63,9
+ping_ini,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,4
+ping_post,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,38656
+ping_post,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,6549
+ping_post,3012077,SIN_DATO,1071
+ping_post,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,63
+ping_post,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,35
+ping_post,3012077,OTRA_LINEA:63,10
+ping_post,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,41146
+ping_post,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,3693
+ping_post,5335747,SIN_DATO,1233
+ping_post,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,120
+ping_post,5335747,OTRA_LINEA:63,112
+ping_post,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,59
+ping_post,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,21668
+ping_post,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,4614
+ping_post,5422661,SIN_DATO,323
+ping_post,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,86
+ping_post,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,55
+ping_post,5422661,OTRA_LINEA:63,36
+ping_post,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,18775
+ping_post,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,6995
+ping_post,5422662,SIN_DATO,185
+ping_post,5422662,OTRA_LINEA:63,25
+ping_post,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,20
+ping_post,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,11
+viaje,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,486
+viaje,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,141
+viaje,3012077,SIN_DATO,7
+viaje,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,634
+viaje,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,12
+viaje,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,5
+viaje,5335747,SIN_DATO,2
+viaje,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,1
+viaje,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,349
+viaje,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,39
+viaje,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,1
+viaje,5422661,SIN_DATO,1
+viaje,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,195
+viaje,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,164
+viaje_ini,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,418
+viaje_ini,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,153
+viaje_ini,3012077,SIN_DATO,30
+viaje_ini,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,19
+viaje_ini,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,13
+viaje_ini,3012077,OTRA_LINEA:63,1
+viaje_ini,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,267
+viaje_ini,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,222
+viaje_ini,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,89
+viaje_ini,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,33
+viaje_ini,5335747,SIN_DATO,31
+viaje_ini,5335747,OTRA_LINEA:63,12
+viaje_ini,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,121
+viaje_ini,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,112
+viaje_ini,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,94
+viaje_ini,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,49
+viaje_ini,5422661,SIN_DATO,10
+viaje_ini,5422661,OTRA_LINEA:63,4
+viaje_ini,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,174
+viaje_ini,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,167
+viaje_ini,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,7
+viaje_ini,5422662,SIN_DATO,7
+viaje_ini,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,3
+viaje_ini,5422662,OTRA_LINEA:63,1
+viaje_post,3012077,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,513
+viaje_post,3012077,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,114
+viaje_post,3012077,SIN_DATO,7
+viaje_post,5335747,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,636
+viaje_post,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,11
+viaje_post,5335747,SIN_DATO,6
+viaje_post,5335747,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,1
+viaje_post,5422661,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a San Justo,349
+viaje_post,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a San Justo,39
+viaje_post,5422661,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,1
+viaje_post,5422661,SIN_DATO,1
+viaje_post,5422662,JNAMBA113|113 Artigas|Por General Gervasio José Artigas / Bolivia: a Barrancas de Belgrano,207
+viaje_post,5422662,JNAMBA113|113 Boyacá|Por Av. Boyacá / Gavilán: a Barrancas de Belgrano,152

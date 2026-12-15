@@ -1,0 +1,719 @@
+unidad,recorrido,categoria,n
+ping,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,656
+ping,18870277,SIN_DATO,72
+ping,18870277,JNAMBA197|197 Expreso Once|Por Autopista: a Once,56
+ping,18870277,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,32
+ping,18870277,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,19
+ping,18870277,JNAMBA197|197 A|Allan - Once: a Once,13
+ping,18870277,JNAMBA197|197 C|Por Sarandí: a Retiro,6
+ping,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,4
+ping,18870277,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+ping,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,2340
+ping,19550722,SIN_DATO,267
+ping,19550722,OTRA_LINEA:129,211
+ping,19550722,JNAMBA197|197 Expreso Once|Por Autopista: a Once,109
+ping,19550722,JNAMBA197|197 A|Allan - Once: a Once,96
+ping,19550722,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,43
+ping,19550722,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,41
+ping,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,21
+ping,19550722,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,8
+ping,19550722,OTRA_LINEA:143,8
+ping,19550722,JNAMBA197|197 C|Por Sarandí: a Retiro,3
+ping,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Once,3618
+ping,19550724,OTRA_LINEA:129,1552
+ping,19550724,JNAMBA197|197 A|Allan - Once: a Once,489
+ping,19550724,SIN_DATO,384
+ping,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,323
+ping,19550724,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,64
+ping,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,16
+ping,19550724,OTRA_LINEA:143,15
+ping,19550724,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,13
+ping,19550724,JNAMBA197|197 C|Por Sarandí: a Retiro,10
+ping,19550724,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,3
+ping,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+ping,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,4422
+ping,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1504
+ping,19550725,SIN_DATO,225
+ping,19550725,OTRA_LINEA:129,187
+ping,19550725,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,73
+ping,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Once,48
+ping,19550725,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,48
+ping,19550725,OTRA_LINEA:143,36
+ping,19550725,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,22
+ping,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,15
+ping,19550725,JNAMBA197|197 A|Allan - Once: a Once,1
+ping,19550725,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,1
+ping,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2214
+ping,19550726,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,285
+ping,19550726,JNAMBA197|197 A|Allan - Once: a Once,259
+ping,19550726,JNAMBA197|197 C|Por Sarandí: a Retiro,159
+ping,19550726,SIN_DATO,122
+ping,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,29
+ping,19550726,OTRA_LINEA:129,15
+ping,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+ping,19550726,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,2
+ping,19550726,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+ping,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+ping,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,2006
+ping,19550727,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,1299
+ping,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,680
+ping,19550727,SIN_DATO,168
+ping,19550727,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,160
+ping,19550727,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,125
+ping,19550727,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,29
+ping,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,22
+ping,19550727,JNAMBA197|197 A|Allan - Once: a Once,7
+ping,19550727,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,6
+ping,19550727,OTRA_LINEA:143,5
+ping,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+ping,19550728,JNAMBA197|197 C|Por Sarandí: a Retiro,5806
+ping,19550728,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1455
+ping,19550728,JNAMBA197|197 A|Allan - Once: a Once,1333
+ping,19550728,SIN_DATO,186
+ping,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,65
+ping,19550728,OTRA_LINEA:129,51
+ping,19550728,OTRA_LINEA:143,28
+ping,19550728,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,26
+ping,19550728,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,12
+ping,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,10
+ping,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,8
+ping,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Once,5
+ping,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,3
+ping,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+ping,19550729,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,5884
+ping,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,2197
+ping,19550729,SIN_DATO,399
+ping,19550729,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,309
+ping,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,148
+ping,19550729,JNAMBA197|197 C|Por Sarandí: a Retiro,41
+ping,19550729,JNAMBA197|197 A|Allan - Once: a Once,22
+ping,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,14
+ping,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,8
+ping,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,6
+ping,19550729,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,4
+ping,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,3
+ping,19550729,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,2
+ping,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,20231
+ping,3781498,SIN_DATO,316
+ping,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,21
+ping,3781498,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,12
+ping,3781498,JNAMBA197|197 C|Por Sarandí: a Retiro,10
+ping,3781498,JNAMBA197|197 A|Allan - Once: a Once,10
+ping,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,19458
+ping,3781499,SIN_DATO,635
+ping,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,153
+ping,3781499,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,95
+ping,3781499,OTRA_LINEA:129,31
+ping,3781499,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,18
+ping,3781499,JNAMBA197|197 A|Allan - Once: a Once,11
+ping,3781499,JNAMBA197|197 C|Por Sarandí: a Retiro,6
+ping,3781499,OTRA_LINEA:143,4
+ping,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,18500
+ping,3783291,SIN_DATO,383
+ping,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,95
+ping,3783291,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,63
+ping,3783291,JNAMBA197|197 C|Por Sarandí: a Retiro,50
+ping,3783291,JNAMBA197|197 A|Allan - Once: a Once,31
+ping,3783291,OTRA_LINEA:143,7
+ping,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,18042
+ping,3783292,SIN_DATO,459
+ping,3783292,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,251
+ping,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,86
+ping,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,36
+ping,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,29
+ping,3783292,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,21
+ping,3783292,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,6
+ping,3783292,OTRA_LINEA:143,1
+ping,3783292,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1
+ping,3783293,JNAMBA197|197 A|Allan - Once: a Once,29690
+ping,3783293,SIN_DATO,583
+ping,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,301
+ping,3783293,JNAMBA197|197 C|Por Sarandí: a Retiro,157
+ping,3783293,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,146
+ping,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,108
+ping,3783293,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,61
+ping,3783293,OTRA_LINEA:129,15
+ping,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,14
+ping,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,5
+ping,3783293,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,3
+ping,3783293,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,3
+ping,3783293,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+ping,3783293,JNAMBA197|197 Expreso Once|Por Autopista: a Once,2
+ping,3783294,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,25491
+ping,3783294,SIN_DATO,1433
+ping,3783294,JNAMBA197|197 A|Allan - Once: a Once,215
+ping,3783294,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,212
+ping,3783294,OTRA_LINEA:129,30
+ping,3783294,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,17
+ping,3783294,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,16
+ping,3783294,OTRA_LINEA:143,8
+ping,3783294,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,8
+ping,3783294,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,6
+ping,3783294,JNAMBA197|197 Expreso Once|Por Autopista: a Once,5
+ping,3783294,JNAMBA197|197 C|Por Sarandí: a Retiro,4
+ping,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1007
+ping,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,143
+ping,6071989,SIN_DATO,68
+ping,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,44
+ping,6071989,OTRA_LINEA:129,33
+ping,6071989,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,29
+ping,6071989,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,14
+ping,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,11
+ping_ini,18870277,SIN_DATO,47
+ping_ini,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,26
+ping_ini,18870277,JNAMBA197|197 A|Allan - Once: a Once,7
+ping_ini,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,4
+ping_ini,18870277,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,4
+ping_ini,18870277,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+ping_ini,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,139
+ping_ini,19550722,SIN_DATO,76
+ping_ini,19550722,OTRA_LINEA:129,34
+ping_ini,19550722,JNAMBA197|197 A|Allan - Once: a Once,34
+ping_ini,19550722,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,12
+ping_ini,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,10
+ping_ini,19550722,JNAMBA197|197 Expreso Once|Por Autopista: a Once,7
+ping_ini,19550722,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,5
+ping_ini,19550722,JNAMBA197|197 C|Por Sarandí: a Retiro,3
+ping_ini,19550722,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1
+ping_ini,19550724,SIN_DATO,212
+ping_ini,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Once,181
+ping_ini,19550724,JNAMBA197|197 A|Allan - Once: a Once,111
+ping_ini,19550724,OTRA_LINEA:129,74
+ping_ini,19550724,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,28
+ping_ini,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,24
+ping_ini,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,14
+ping_ini,19550724,JNAMBA197|197 C|Por Sarandí: a Retiro,7
+ping_ini,19550724,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,3
+ping_ini,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+ping_ini,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,348
+ping_ini,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,187
+ping_ini,19550725,SIN_DATO,132
+ping_ini,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Once,45
+ping_ini,19550725,OTRA_LINEA:129,11
+ping_ini,19550725,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,11
+ping_ini,19550725,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,10
+ping_ini,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,10
+ping_ini,19550725,JNAMBA197|197 A|Allan - Once: a Once,1
+ping_ini,19550725,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,1
+ping_ini,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,135
+ping_ini,19550726,JNAMBA197|197 A|Allan - Once: a Once,22
+ping_ini,19550726,SIN_DATO,21
+ping_ini,19550726,OTRA_LINEA:129,5
+ping_ini,19550726,JNAMBA197|197 C|Por Sarandí: a Retiro,4
+ping_ini,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+ping_ini,19550726,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,2
+ping_ini,19550726,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+ping_ini,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+ping_ini,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,194
+ping_ini,19550727,SIN_DATO,121
+ping_ini,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,63
+ping_ini,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,13
+ping_ini,19550727,JNAMBA197|197 A|Allan - Once: a Once,5
+ping_ini,19550727,OTRA_LINEA:143,5
+ping_ini,19550727,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,3
+ping_ini,19550727,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,2
+ping_ini,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+ping_ini,19550727,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1
+ping_ini,19550728,JNAMBA197|197 C|Por Sarandí: a Retiro,381
+ping_ini,19550728,JNAMBA197|197 A|Allan - Once: a Once,127
+ping_ini,19550728,SIN_DATO,99
+ping_ini,19550728,OTRA_LINEA:129,44
+ping_ini,19550728,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,21
+ping_ini,19550728,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,11
+ping_ini,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,8
+ping_ini,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,7
+ping_ini,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,6
+ping_ini,19550728,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,4
+ping_ini,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,3
+ping_ini,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Once,1
+ping_ini,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+ping_ini,19550729,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,246
+ping_ini,19550729,SIN_DATO,224
+ping_ini,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,129
+ping_ini,19550729,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,35
+ping_ini,19550729,JNAMBA197|197 C|Por Sarandí: a Retiro,28
+ping_ini,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,23
+ping_ini,19550729,JNAMBA197|197 A|Allan - Once: a Once,14
+ping_ini,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,6
+ping_ini,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,6
+ping_ini,19550729,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,3
+ping_ini,19550729,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,2
+ping_ini,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+ping_ini,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,1
+ping_ini,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,998
+ping_ini,3781498,SIN_DATO,235
+ping_ini,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,20
+ping_ini,3781498,JNAMBA197|197 C|Por Sarandí: a Retiro,5
+ping_ini,3781498,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,5
+ping_ini,3781498,JNAMBA197|197 A|Allan - Once: a Once,5
+ping_ini,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,690
+ping_ini,3781499,SIN_DATO,339
+ping_ini,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,141
+ping_ini,3781499,JNAMBA197|197 A|Allan - Once: a Once,9
+ping_ini,3781499,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,8
+ping_ini,3781499,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,7
+ping_ini,3781499,JNAMBA197|197 C|Por Sarandí: a Retiro,6
+ping_ini,3781499,OTRA_LINEA:129,3
+ping_ini,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,909
+ping_ini,3783291,SIN_DATO,309
+ping_ini,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,79
+ping_ini,3783291,JNAMBA197|197 A|Allan - Once: a Once,12
+ping_ini,3783291,JNAMBA197|197 C|Por Sarandí: a Retiro,10
+ping_ini,3783291,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,10
+ping_ini,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,1094
+ping_ini,3783292,SIN_DATO,177
+ping_ini,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,36
+ping_ini,3783292,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,28
+ping_ini,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,18
+ping_ini,3783292,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,4
+ping_ini,3783292,OTRA_LINEA:143,1
+ping_ini,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+ping_ini,3783292,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1
+ping_ini,3783292,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+ping_ini,3783293,JNAMBA197|197 A|Allan - Once: a Once,1496
+ping_ini,3783293,SIN_DATO,373
+ping_ini,3783293,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,61
+ping_ini,3783293,JNAMBA197|197 C|Por Sarandí: a Retiro,34
+ping_ini,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,21
+ping_ini,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,15
+ping_ini,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,5
+ping_ini,3783293,OTRA_LINEA:129,4
+ping_ini,3783293,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,3
+ping_ini,3783293,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+ping_ini,3783293,JNAMBA197|197 Expreso Once|Por Autopista: a Once,2
+ping_ini,3783294,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1020
+ping_ini,3783294,SIN_DATO,462
+ping_ini,3783294,JNAMBA197|197 A|Allan - Once: a Once,184
+ping_ini,3783294,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,24
+ping_ini,3783294,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,17
+ping_ini,3783294,OTRA_LINEA:129,10
+ping_ini,3783294,JNAMBA197|197 Expreso Once|Por Autopista: a Once,5
+ping_ini,3783294,JNAMBA197|197 C|Por Sarandí: a Retiro,4
+ping_ini,3783294,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+ping_ini,6071989,SIN_DATO,52
+ping_ini,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,32
+ping_ini,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,31
+ping_ini,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,10
+ping_ini,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,6
+ping_ini,6071989,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,6
+ping_ini,6071989,OTRA_LINEA:129,2
+ping_post,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,630
+ping_post,18870277,JNAMBA197|197 Expreso Once|Por Autopista: a Once,56
+ping_post,18870277,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,32
+ping_post,18870277,SIN_DATO,25
+ping_post,18870277,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,15
+ping_post,18870277,JNAMBA197|197 C|Por Sarandí: a Retiro,6
+ping_post,18870277,JNAMBA197|197 A|Allan - Once: a Once,6
+ping_post,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,2201
+ping_post,19550722,SIN_DATO,191
+ping_post,19550722,OTRA_LINEA:129,177
+ping_post,19550722,JNAMBA197|197 Expreso Once|Por Autopista: a Once,102
+ping_post,19550722,JNAMBA197|197 A|Allan - Once: a Once,62
+ping_post,19550722,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,38
+ping_post,19550722,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,29
+ping_post,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,11
+ping_post,19550722,OTRA_LINEA:143,8
+ping_post,19550722,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,7
+ping_post,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Once,3437
+ping_post,19550724,OTRA_LINEA:129,1478
+ping_post,19550724,JNAMBA197|197 A|Allan - Once: a Once,378
+ping_post,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,299
+ping_post,19550724,SIN_DATO,172
+ping_post,19550724,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,36
+ping_post,19550724,OTRA_LINEA:143,15
+ping_post,19550724,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,10
+ping_post,19550724,JNAMBA197|197 C|Por Sarandí: a Retiro,3
+ping_post,19550724,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,3
+ping_post,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,2
+ping_post,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,4074
+ping_post,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1317
+ping_post,19550725,OTRA_LINEA:129,176
+ping_post,19550725,SIN_DATO,93
+ping_post,19550725,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,62
+ping_post,19550725,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,38
+ping_post,19550725,OTRA_LINEA:143,36
+ping_post,19550725,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,22
+ping_post,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,5
+ping_post,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Once,3
+ping_post,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2079
+ping_post,19550726,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,285
+ping_post,19550726,JNAMBA197|197 A|Allan - Once: a Once,237
+ping_post,19550726,JNAMBA197|197 C|Por Sarandí: a Retiro,155
+ping_post,19550726,SIN_DATO,101
+ping_post,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,29
+ping_post,19550726,OTRA_LINEA:129,10
+ping_post,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1812
+ping_post,19550727,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,1296
+ping_post,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,617
+ping_post,19550727,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,160
+ping_post,19550727,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,124
+ping_post,19550727,SIN_DATO,47
+ping_post,19550727,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,29
+ping_post,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,9
+ping_post,19550727,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,4
+ping_post,19550727,JNAMBA197|197 A|Allan - Once: a Once,2
+ping_post,19550728,JNAMBA197|197 C|Por Sarandí: a Retiro,5425
+ping_post,19550728,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1444
+ping_post,19550728,JNAMBA197|197 A|Allan - Once: a Once,1206
+ping_post,19550728,SIN_DATO,87
+ping_post,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,57
+ping_post,19550728,OTRA_LINEA:143,28
+ping_post,19550728,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,8
+ping_post,19550728,OTRA_LINEA:129,7
+ping_post,19550728,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,5
+ping_post,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Once,4
+ping_post,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,3
+ping_post,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+ping_post,19550729,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,5638
+ping_post,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,2068
+ping_post,19550729,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,274
+ping_post,19550729,SIN_DATO,175
+ping_post,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,125
+ping_post,19550729,JNAMBA197|197 C|Por Sarandí: a Retiro,13
+ping_post,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,8
+ping_post,19550729,JNAMBA197|197 A|Allan - Once: a Once,8
+ping_post,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,6
+ping_post,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,2
+ping_post,19550729,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+ping_post,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,19233
+ping_post,3781498,SIN_DATO,81
+ping_post,3781498,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,7
+ping_post,3781498,JNAMBA197|197 C|Por Sarandí: a Retiro,5
+ping_post,3781498,JNAMBA197|197 A|Allan - Once: a Once,5
+ping_post,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,1
+ping_post,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,18768
+ping_post,3781499,SIN_DATO,296
+ping_post,3781499,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,87
+ping_post,3781499,OTRA_LINEA:129,28
+ping_post,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,12
+ping_post,3781499,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,11
+ping_post,3781499,OTRA_LINEA:143,4
+ping_post,3781499,JNAMBA197|197 A|Allan - Once: a Once,2
+ping_post,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,17591
+ping_post,3783291,SIN_DATO,74
+ping_post,3783291,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,53
+ping_post,3783291,JNAMBA197|197 C|Por Sarandí: a Retiro,40
+ping_post,3783291,JNAMBA197|197 A|Allan - Once: a Once,19
+ping_post,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,16
+ping_post,3783291,OTRA_LINEA:143,7
+ping_post,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,16948
+ping_post,3783292,SIN_DATO,282
+ping_post,3783292,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,223
+ping_post,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,85
+ping_post,3783292,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,20
+ping_post,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,11
+ping_post,3783292,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,2
+ping_post,3783293,JNAMBA197|197 A|Allan - Once: a Once,28194
+ping_post,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,286
+ping_post,3783293,SIN_DATO,210
+ping_post,3783293,JNAMBA197|197 C|Por Sarandí: a Retiro,123
+ping_post,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,87
+ping_post,3783293,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,85
+ping_post,3783293,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,61
+ping_post,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,14
+ping_post,3783293,OTRA_LINEA:129,11
+ping_post,3783293,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,3
+ping_post,3783294,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,24471
+ping_post,3783294,SIN_DATO,971
+ping_post,3783294,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,188
+ping_post,3783294,JNAMBA197|197 A|Allan - Once: a Once,31
+ping_post,3783294,OTRA_LINEA:129,20
+ping_post,3783294,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,16
+ping_post,3783294,OTRA_LINEA:143,8
+ping_post,3783294,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,8
+ping_post,3783294,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+ping_post,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,975
+ping_post,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,137
+ping_post,6071989,OTRA_LINEA:129,31
+ping_post,6071989,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,23
+ping_post,6071989,SIN_DATO,16
+ping_post,6071989,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,14
+ping_post,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,13
+ping_post,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1
+viaje,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,20
+viaje,18870277,JNAMBA197|197 Expreso Once|Por Autopista: a Once,2
+viaje,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,63
+viaje,19550722,OTRA_LINEA:129,4
+viaje,19550722,JNAMBA197|197 Expreso Once|Por Autopista: a Once,3
+viaje,19550722,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Once,124
+viaje,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,16
+viaje,19550724,OTRA_LINEA:129,10
+viaje,19550724,JNAMBA197|197 A|Allan - Once: a Once,3
+viaje,19550724,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1
+viaje,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,116
+viaje,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,53
+viaje,19550725,OTRA_LINEA:129,3
+viaje,19550725,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje,19550725,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,2
+viaje,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,36
+viaje,19550726,JNAMBA197|197 A|Allan - Once: a Once,7
+viaje,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,1
+viaje,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,36
+viaje,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,33
+viaje,19550727,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,20
+viaje,19550727,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje,19550727,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,1
+viaje,19550727,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje,19550728,JNAMBA197|197 C|Por Sarandí: a Retiro,99
+viaje,19550728,JNAMBA197|197 A|Allan - Once: a Once,31
+viaje,19550728,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,15
+viaje,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje,19550728,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1
+viaje,19550728,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje,19550729,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,113
+viaje,19550729,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,26
+viaje,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,6
+viaje,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,5
+viaje,19550729,JNAMBA197|197 A|Allan - Once: a Once,3
+viaje,19550729,SIN_DATO,3
+viaje,19550729,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,1
+viaje,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje,19550729,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1
+viaje,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,269
+viaje,3781498,SIN_DATO,2
+viaje,3781498,JNAMBA197|197 A|Allan - Once: a Once,1
+viaje,3781498,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,259
+viaje,3781499,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje,3781499,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje,3781499,SIN_DATO,2
+viaje,3781499,JNAMBA197|197 A|Allan - Once: a Once,1
+viaje,3781499,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,302
+viaje,3783291,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje,3783291,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,306
+viaje,3783292,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,7
+viaje,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+viaje,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1
+viaje,3783292,SIN_DATO,1
+viaje,3783293,JNAMBA197|197 A|Allan - Once: a Once,402
+viaje,3783293,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,10
+viaje,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,5
+viaje,3783293,JNAMBA197|197 C|Por Sarandí: a Retiro,2
+viaje,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,2
+viaje,3783293,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje,3783293,SIN_DATO,1
+viaje,3783294,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,352
+viaje,3783294,SIN_DATO,8
+viaje,3783294,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,6
+viaje,3783294,JNAMBA197|197 A|Allan - Once: a Once,4
+viaje,3783294,OTRA_LINEA:129,3
+viaje,3783294,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje,3783294,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+viaje,3783294,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,29
+viaje,6071989,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,2
+viaje,6071989,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,1
+viaje,6071989,OTRA_LINEA:129,1
+viaje_ini,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,9
+viaje_ini,18870277,SIN_DATO,7
+viaje_ini,18870277,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje_ini,18870277,JNAMBA197|197 A|Allan - Once: a Once,2
+viaje_ini,18870277,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+viaje_ini,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,36
+viaje_ini,19550722,SIN_DATO,10
+viaje_ini,19550722,JNAMBA197|197 A|Allan - Once: a Once,9
+viaje_ini,19550722,OTRA_LINEA:129,7
+viaje_ini,19550722,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,3
+viaje_ini,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+viaje_ini,19550722,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje_ini,19550722,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_ini,19550722,JNAMBA197|197 Expreso Once|Por Autopista: a Once,1
+viaje_ini,19550722,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,1
+viaje_ini,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Once,59
+viaje_ini,19550724,JNAMBA197|197 A|Allan - Once: a Once,33
+viaje_ini,19550724,SIN_DATO,19
+viaje_ini,19550724,OTRA_LINEA:129,18
+viaje_ini,19550724,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,7
+viaje_ini,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,6
+viaje_ini,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,6
+viaje_ini,19550724,JNAMBA197|197 C|Por Sarandí: a Retiro,3
+viaje_ini,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+viaje_ini,19550724,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,1
+viaje_ini,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,94
+viaje_ini,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,47
+viaje_ini,19550725,SIN_DATO,12
+viaje_ini,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Once,10
+viaje_ini,19550725,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,4
+viaje_ini,19550725,OTRA_LINEA:129,4
+viaje_ini,19550725,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,2
+viaje_ini,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,2
+viaje_ini,19550725,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,1
+viaje_ini,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,34
+viaje_ini,19550726,JNAMBA197|197 A|Allan - Once: a Once,5
+viaje_ini,19550726,SIN_DATO,2
+viaje_ini,19550726,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje_ini,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+viaje_ini,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,51
+viaje_ini,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,24
+viaje_ini,19550727,SIN_DATO,10
+viaje_ini,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,3
+viaje_ini,19550727,JNAMBA197|197 A|Allan - Once: a Once,1
+viaje_ini,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_ini,19550727,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,19550727,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,1
+viaje_ini,19550727,OTRA_LINEA:143,1
+viaje_ini,19550728,JNAMBA197|197 C|Por Sarandí: a Retiro,92
+viaje_ini,19550728,JNAMBA197|197 A|Allan - Once: a Once,35
+viaje_ini,19550728,SIN_DATO,6
+viaje_ini,19550728,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,3
+viaje_ini,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,3
+viaje_ini,19550728,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,3
+viaje_ini,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje_ini,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,2
+viaje_ini,19550728,OTRA_LINEA:129,2
+viaje_ini,19550728,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje_ini,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+viaje_ini,19550728,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,1
+viaje_ini,19550729,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,67
+viaje_ini,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,36
+viaje_ini,19550729,SIN_DATO,23
+viaje_ini,19550729,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,10
+viaje_ini,19550729,JNAMBA197|197 C|Por Sarandí: a Retiro,7
+viaje_ini,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,7
+viaje_ini,19550729,JNAMBA197|197 A|Allan - Once: a Once,4
+viaje_ini,19550729,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+viaje_ini,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,2
+viaje_ini,19550729,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,1
+viaje_ini,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_ini,19550729,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,252
+viaje_ini,3781498,SIN_DATO,14
+viaje_ini,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,4
+viaje_ini,3781498,JNAMBA197|197 A|Allan - Once: a Once,1
+viaje_ini,3781498,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje_ini,3781498,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_ini,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,181
+viaje_ini,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,41
+viaje_ini,3781499,SIN_DATO,38
+viaje_ini,3781499,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje_ini,3781499,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje_ini,3781499,JNAMBA197|197 A|Allan - Once: a Once,1
+viaje_ini,3781499,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje_ini,3781499,OTRA_LINEA:129,1
+viaje_ini,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,234
+viaje_ini,3783291,SIN_DATO,43
+viaje_ini,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,21
+viaje_ini,3783291,JNAMBA197|197 A|Allan - Once: a Once,2
+viaje_ini,3783291,JNAMBA197|197 C|Por Sarandí: a Retiro,2
+viaje_ini,3783291,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje_ini,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,277
+viaje_ini,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,16
+viaje_ini,3783292,SIN_DATO,12
+viaje_ini,3783292,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,6
+viaje_ini,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,4
+viaje_ini,3783292,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje_ini,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,3783293,JNAMBA197|197 A|Allan - Once: a Once,367
+viaje_ini,3783293,SIN_DATO,21
+viaje_ini,3783293,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,15
+viaje_ini,3783293,JNAMBA197|197 C|Por Sarandí: a Retiro,9
+viaje_ini,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,4
+viaje_ini,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,4
+viaje_ini,3783293,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,3
+viaje_ini,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,1
+viaje_ini,3783293,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,3783294,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,268
+viaje_ini,3783294,JNAMBA197|197 A|Allan - Once: a Once,51
+viaje_ini,3783294,SIN_DATO,32
+viaje_ini,3783294,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,13
+viaje_ini,3783294,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,5
+viaje_ini,3783294,OTRA_LINEA:129,4
+viaje_ini,3783294,JNAMBA197|197 C|Por Sarandí: a Retiro,1
+viaje_ini,3783294,JNAMBA197|197 Expreso Once|Por Autopista: a Once,1
+viaje_ini,3783294,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_ini,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,10
+viaje_ini,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,8
+viaje_ini,6071989,SIN_DATO,6
+viaje_ini,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,5
+viaje_ini,6071989,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,2
+viaje_ini,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,2
+viaje_ini,6071989,OTRA_LINEA:129,1
+viaje_post,18870277,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,20
+viaje_post,18870277,JNAMBA197|197 Expreso Once|Por Autopista: a Once,2
+viaje_post,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,63
+viaje_post,19550722,OTRA_LINEA:129,4
+viaje_post,19550722,JNAMBA197|197 Expreso Once|Por Autopista: a Once,3
+viaje_post,19550722,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_post,19550722,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_post,19550724,JNAMBA197|197 Expreso Once|Por Autopista: a Once,122
+viaje_post,19550724,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,16
+viaje_post,19550724,OTRA_LINEA:129,12
+viaje_post,19550724,JNAMBA197|197 A|Allan - Once: a Once,3
+viaje_post,19550724,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_post,19550725,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,116
+viaje_post,19550725,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,53
+viaje_post,19550725,OTRA_LINEA:129,3
+viaje_post,19550725,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje_post,19550725,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,2
+viaje_post,19550726,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,36
+viaje_post,19550726,JNAMBA197|197 A|Allan - Once: a Once,7
+viaje_post,19550726,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Retiro,1
+viaje_post,19550727,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,33
+viaje_post,19550727,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,28
+viaje_post,19550727,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,28
+viaje_post,19550727,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje_post,19550727,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,1
+viaje_post,19550727,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje_post,19550728,JNAMBA197|197 C|Por Sarandí: a Retiro,98
+viaje_post,19550728,JNAMBA197|197 A|Allan - Once: a Once,28
+viaje_post,19550728,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,16
+viaje_post,19550728,SIN_DATO,4
+viaje_post,19550728,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje_post,19550728,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,1
+viaje_post,19550728,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje_post,19550728,OTRA_LINEA:129,1
+viaje_post,19550729,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,113
+viaje_post,19550729,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,26
+viaje_post,19550729,SIN_DATO,8
+viaje_post,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,5
+viaje_post,19550729,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,5
+viaje_post,19550729,JNAMBA197|197 A|Allan - Once: a Once,2
+viaje_post,19550729,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_post,19550729,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje_post,3781498,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,266
+viaje_post,3781498,SIN_DATO,5
+viaje_post,3781498,JNAMBA197|197 A|Allan - Once: a Once,1
+viaje_post,3781498,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_post,3781499,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,259
+viaje_post,3781499,SIN_DATO,4
+viaje_post,3781499,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,2
+viaje_post,3781499,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje_post,3783291,JNAMBA197|197 E|Por Acceso Sudeste: a Retiro,303
+viaje_post,3783291,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,1
+viaje_post,3783292,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,305
+viaje_post,3783292,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,8
+viaje_post,3783292,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,2
+viaje_post,3783292,SIN_DATO,2
+viaje_post,3783293,JNAMBA197|197 A|Allan - Once: a Once,402
+viaje_post,3783293,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,9
+viaje_post,3783293,JNAMBA197|197 B|Barrio Marítimo - Once: a Once,5
+viaje_post,3783293,JNAMBA197|197 C|Por Sarandí: a Retiro,2
+viaje_post,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Retiro,2
+viaje_post,3783293,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,2
+viaje_post,3783293,SIN_DATO,2
+viaje_post,3783293,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje_post,3783294,JNAMBA197|197 A|Allan - Once: a Ingeniero Allan,351
+viaje_post,3783294,SIN_DATO,10
+viaje_post,3783294,JNAMBA197|197 B|Barrio Marítimo - Once: a Barrio Marítimo,6
+viaje_post,3783294,JNAMBA197|197 A|Allan - Once: a Once,3
+viaje_post,3783294,OTRA_LINEA:129,3
+viaje_post,3783294,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,1
+viaje_post,3783294,JNAMBA197|197 D|Por Acceso Sudeste: a Rotonda Gutiérrez,1
+viaje_post,3783294,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,1
+viaje_post,6071989,JNAMBA197|197 Expreso Retiro -|Por Autopista: a Rotonda Gutiérrez,29
+viaje_post,6071989,JNAMBA197|197 C|Por Sarandí: a Rotonda Gutiérrez,2
+viaje_post,6071989,JNAMBA197|197 Expreso Once|Por Autopista: a Rotonda Gutiérrez,1
+viaje_post,6071989,JNAMBA197|197 E|Por Acceso Sudeste: a Estación Varela,1
+viaje_post,6071989,OTRA_LINEA:129,1

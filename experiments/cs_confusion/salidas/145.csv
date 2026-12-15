@@ -1,0 +1,159 @@
+unidad,recorrido,categoria,n
+ping,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,24268
+ping,12200113,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1789
+ping,12200113,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,828
+ping,12200113,SIN_DATO,281
+ping,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,121
+ping,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,25146
+ping,12200114,SIN_DATO,1552
+ping,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,986
+ping,12200114,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,8
+ping,12200114,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,6
+ping,12200114,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,1
+ping,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,37371
+ping,4249811,SIN_DATO,868
+ping,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,474
+ping,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,274
+ping,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,149
+ping,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,139
+ping,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,23
+ping,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,10010
+ping,5806808,SIN_DATO,122
+ping,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,4
+ping,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,3
+ping,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1
+ping,9997708,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,9370
+ping,9997708,SIN_DATO,536
+ping,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,441
+ping,9997708,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,79
+ping,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,11
+ping,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,33913
+ping,9997709,SIN_DATO,2113
+ping,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,1297
+ping,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,148
+ping,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,135
+ping,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,15
+ping,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,4
+ping_ini,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,1379
+ping_ini,12200113,SIN_DATO,192
+ping_ini,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,45
+ping_ini,12200113,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,6
+ping_ini,12200113,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,4
+ping_ini,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,812
+ping_ini,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,713
+ping_ini,12200114,SIN_DATO,144
+ping_ini,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1908
+ping_ini,4249811,SIN_DATO,344
+ping_ini,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,94
+ping_ini,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,39
+ping_ini,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,17
+ping_ini,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,8
+ping_ini,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,7
+ping_ini,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,792
+ping_ini,5806808,SIN_DATO,81
+ping_ini,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,3
+ping_ini,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1
+ping_ini,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,1
+ping_ini,9997708,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,492
+ping_ini,9997708,SIN_DATO,96
+ping_ini,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,66
+ping_ini,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,2
+ping_ini,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,1791
+ping_ini,9997709,SIN_DATO,420
+ping_ini,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,201
+ping_ini,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,71
+ping_ini,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,6
+ping_ini,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,4
+ping_post,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,22889
+ping_post,12200113,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1783
+ping_post,12200113,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,824
+ping_post,12200113,SIN_DATO,89
+ping_post,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,76
+ping_post,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,24334
+ping_post,12200114,SIN_DATO,1408
+ping_post,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,273
+ping_post,12200114,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,8
+ping_post,12200114,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,6
+ping_post,12200114,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,1
+ping_post,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,35463
+ping_post,4249811,SIN_DATO,524
+ping_post,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,457
+ping_post,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,267
+ping_post,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,100
+ping_post,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,55
+ping_post,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,15
+ping_post,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,9218
+ping_post,5806808,SIN_DATO,41
+ping_post,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,3
+ping_post,9997708,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,8878
+ping_post,9997708,SIN_DATO,440
+ping_post,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,375
+ping_post,9997708,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,79
+ping_post,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,9
+ping_post,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,32122
+ping_post,9997709,SIN_DATO,1693
+ping_post,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,1096
+ping_post,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,142
+ping_post,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,64
+ping_post,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,15
+viaje,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,367
+viaje,12200113,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1
+viaje,12200113,SIN_DATO,1
+viaje,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,372
+viaje,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,1
+viaje,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,546
+viaje,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,9
+viaje,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,3
+viaje,4249811,SIN_DATO,2
+viaje,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,1
+viaje,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,195
+viaje,9997708,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,142
+viaje,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,2
+viaje,9997708,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,1
+viaje,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,562
+viaje,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,13
+viaje,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,2
+viaje_ini,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,328
+viaje_ini,12200113,SIN_DATO,24
+viaje_ini,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,14
+viaje_ini,12200113,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,2
+viaje_ini,12200113,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,1
+viaje_ini,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,206
+viaje_ini,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,157
+viaje_ini,12200114,SIN_DATO,10
+viaje_ini,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,470
+viaje_ini,4249811,SIN_DATO,46
+viaje_ini,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,26
+viaje_ini,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,9
+viaje_ini,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,4
+viaje_ini,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,4
+viaje_ini,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,2
+viaje_ini,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,182
+viaje_ini,5806808,SIN_DATO,11
+viaje_ini,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,1
+viaje_ini,5806808,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,1
+viaje_ini,9997708,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,122
+viaje_ini,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,17
+viaje_ini,9997708,SIN_DATO,4
+viaje_ini,9997708,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,2
+viaje_ini,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,458
+viaje_ini,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,67
+viaje_ini,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,31
+viaje_ini,9997709,SIN_DATO,20
+viaje_ini,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,1
+viaje_post,12200113,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,363
+viaje_post,12200113,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,3
+viaje_post,12200113,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,2
+viaje_post,12200113,SIN_DATO,1
+viaje_post,12200114,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,373
+viaje_post,4249811,JNAMBA145|145 (B)|Por Barrio General Savio: a Villa Albertina,546
+viaje_post,4249811,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,9
+viaje_post,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Mercado Central,3
+viaje_post,4249811,SIN_DATO,2
+viaje_post,4249811,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,1
+viaje_post,5806808,JNAMBA145|145 (A)|Por Piedra Buena: a Villa Albertina,195
+viaje_post,9997708,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,144
+viaje_post,9997708,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,1
+viaje_post,9997709,JNAMBA145|145 (B)|Por Barrio General Savio: a Plaza Italia,562
+viaje_post,9997709,JNAMBA145|145 (A)|Por Piedra Buena: a Plaza Italia,13
+viaje_post,9997709,JNAMBA145|145 (C)|Primera Junta - Plaza Flores - UTN: a Plaza Italia,2

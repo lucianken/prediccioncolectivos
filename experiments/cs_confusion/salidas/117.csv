@@ -1,0 +1,169 @@
+unidad,recorrido,categoria,n
+ping,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,17843
+ping,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,6372
+ping,4088003,SIN_DATO,1588
+ping,4088003,OTRA_LINEA:421,116
+ping,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,97
+ping,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,65
+ping,4088003,OTRA_LINEA:20,18
+ping,4088003,OTRA_LINEA:161,18
+ping,4088003,OTRA_LINEA:188,17
+ping,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,42322
+ping,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,12061
+ping,4090132,SIN_DATO,2664
+ping,4090132,OTRA_LINEA:421,821
+ping,4090132,OTRA_LINEA:188,541
+ping,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,250
+ping,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,159
+ping,4090132,OTRA_LINEA:20,87
+ping,4090132,OTRA_LINEA:161,50
+ping,4090132,JNAMBA117|117|Estación Liniers - Estación Rivadavia: a Estación Rivadavia,28
+ping,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,45074
+ping,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,16203
+ping,4090347,SIN_DATO,3197
+ping,4090347,OTRA_LINEA:188,3013
+ping,4090347,OTRA_LINEA:421,955
+ping,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,499
+ping,4090347,OTRA_LINEA:161,40
+ping,4090347,OTRA_LINEA:20,27
+ping,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,15
+ping,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,11758
+ping,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,3849
+ping,4090348,SIN_DATO,452
+ping,4090348,OTRA_LINEA:188,161
+ping,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,90
+ping,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,3
+ping_ini,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,793
+ping_ini,4088003,SIN_DATO,437
+ping_ini,4088003,OTRA_LINEA:421,68
+ping_ini,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,13
+ping_ini,4088003,OTRA_LINEA:188,9
+ping_ini,4088003,OTRA_LINEA:20,7
+ping_ini,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,1701
+ping_ini,4090132,SIN_DATO,977
+ping_ini,4090132,OTRA_LINEA:421,386
+ping_ini,4090132,OTRA_LINEA:188,175
+ping_ini,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,172
+ping_ini,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,76
+ping_ini,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,71
+ping_ini,4090132,OTRA_LINEA:20,26
+ping_ini,4090132,OTRA_LINEA:161,17
+ping_ini,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,2204
+ping_ini,4090347,SIN_DATO,1050
+ping_ini,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,846
+ping_ini,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,461
+ping_ini,4090347,OTRA_LINEA:421,129
+ping_ini,4090347,OTRA_LINEA:161,14
+ping_ini,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,13
+ping_ini,4090347,OTRA_LINEA:188,7
+ping_ini,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,478
+ping_ini,4090348,SIN_DATO,215
+ping_ini,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,81
+ping_ini,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,48
+ping_ini,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,2
+ping_post,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,17050
+ping_post,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,6372
+ping_post,4088003,SIN_DATO,1151
+ping_post,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,97
+ping_post,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,52
+ping_post,4088003,OTRA_LINEA:421,48
+ping_post,4088003,OTRA_LINEA:161,18
+ping_post,4088003,OTRA_LINEA:20,11
+ping_post,4088003,OTRA_LINEA:188,8
+ping_post,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,42150
+ping_post,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,10360
+ping_post,4090132,SIN_DATO,1687
+ping_post,4090132,OTRA_LINEA:421,435
+ping_post,4090132,OTRA_LINEA:188,366
+ping_post,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,174
+ping_post,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,88
+ping_post,4090132,OTRA_LINEA:20,61
+ping_post,4090132,OTRA_LINEA:161,33
+ping_post,4090132,JNAMBA117|117|Estación Liniers - Estación Rivadavia: a Estación Rivadavia,28
+ping_post,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,42870
+ping_post,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,15357
+ping_post,4090347,OTRA_LINEA:188,3006
+ping_post,4090347,SIN_DATO,2147
+ping_post,4090347,OTRA_LINEA:421,826
+ping_post,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,38
+ping_post,4090347,OTRA_LINEA:20,27
+ping_post,4090347,OTRA_LINEA:161,26
+ping_post,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,2
+ping_post,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,11280
+ping_post,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,3801
+ping_post,4090348,SIN_DATO,237
+ping_post,4090348,OTRA_LINEA:188,161
+ping_post,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,9
+ping_post,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,1
+viaje,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,309
+viaje,4088003,SIN_DATO,3
+viaje,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,2
+viaje,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,1
+viaje,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,699
+viaje,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,72
+viaje,4090132,OTRA_LINEA:421,31
+viaje,4090132,OTRA_LINEA:188,20
+viaje,4090132,SIN_DATO,15
+viaje,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,11
+viaje,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,8
+viaje,4090132,JNAMBA117|117|Estación Liniers - Estación Rivadavia: a Estación Rivadavia,1
+viaje,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,758
+viaje,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,279
+viaje,4090347,OTRA_LINEA:421,15
+viaje,4090347,SIN_DATO,11
+viaje,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,4
+viaje,4090347,OTRA_LINEA:20,3
+viaje,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,1
+viaje,4090347,OTRA_LINEA:188,1
+viaje,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,172
+viaje,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,20
+viaje_ini,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,250
+viaje_ini,4088003,SIN_DATO,42
+viaje_ini,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,11
+viaje_ini,4088003,OTRA_LINEA:421,9
+viaje_ini,4088003,OTRA_LINEA:188,2
+viaje_ini,4088003,OTRA_LINEA:20,1
+viaje_ini,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,506
+viaje_ini,4090132,SIN_DATO,130
+viaje_ini,4090132,OTRA_LINEA:421,65
+viaje_ini,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,52
+viaje_ini,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,49
+viaje_ini,4090132,OTRA_LINEA:188,31
+viaje_ini,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,18
+viaje_ini,4090132,OTRA_LINEA:20,4
+viaje_ini,4090132,OTRA_LINEA:161,2
+viaje_ini,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,574
+viaje_ini,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,235
+viaje_ini,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,158
+viaje_ini,4090347,SIN_DATO,82
+viaje_ini,4090347,OTRA_LINEA:421,14
+viaje_ini,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,5
+viaje_ini,4090347,OTRA_LINEA:161,3
+viaje_ini,4090347,OTRA_LINEA:188,1
+viaje_ini,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,132
+viaje_ini,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,32
+viaje_ini,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,15
+viaje_ini,4090348,SIN_DATO,12
+viaje_ini,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,1
+viaje_post,4088003,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,308
+viaje_post,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,3
+viaje_post,4088003,SIN_DATO,3
+viaje_post,4088003,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,1
+viaje_post,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,696
+viaje_post,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Estación Liniers,71
+viaje_post,4090132,SIN_DATO,36
+viaje_post,4090132,OTRA_LINEA:421,28
+viaje_post,4090132,OTRA_LINEA:188,16
+viaje_post,4090132,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,4
+viaje_post,4090132,OTRA_LINEA:20,4
+viaje_post,4090132,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,1
+viaje_post,4090132,JNAMBA117|117|Estación Liniers - Estación Rivadavia: a Estación Rivadavia,1
+viaje_post,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,701
+viaje_post,4090347,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,253
+viaje_post,4090347,OTRA_LINEA:421,90
+viaje_post,4090347,SIN_DATO,17
+viaje_post,4090347,OTRA_LINEA:188,5
+viaje_post,4090347,OTRA_LINEA:20,5
+viaje_post,4090347,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Rivadavia,1
+viaje_post,4090348,JNAMBA117|117 Ing. Budge|Estación Budge - Estación Rivadavia por Recondo: a Estación Ingeniero Budge,172
+viaje_post,4090348,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta,20

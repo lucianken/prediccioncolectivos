@@ -1,0 +1,75 @@
+unidad,recorrido,categoria,n
+ping,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,22374
+ping,1126183,SIN_DATO,2295
+ping,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,1382
+ping,1126183,JCCABA050|50B|Retiro - Htal. Piñeiro: a Htal. Piñero,433
+ping,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,24034
+ping,1126196,SIN_DATO,1692
+ping,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,17
+ping,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,59802
+ping,4750851,SIN_DATO,4132
+ping,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,2055
+ping,4750851,OTRA_LINEA:107,6
+ping,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,60492
+ping,4750949,SIN_DATO,1703
+ping,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,15
+ping_ini,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,694
+ping_ini,1126183,SIN_DATO,531
+ping_ini,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,416
+ping_ini,1126183,JCCABA050|50B|Retiro - Htal. Piñeiro: a Htal. Piñero,12
+ping_ini,1126196,SIN_DATO,1330
+ping_ini,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,294
+ping_ini,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,2638
+ping_ini,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,1521
+ping_ini,4750851,SIN_DATO,342
+ping_ini,4750851,OTRA_LINEA:107,5
+ping_ini,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,4160
+ping_ini,4750949,SIN_DATO,480
+ping_ini,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,1
+ping_post,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,21958
+ping_post,1126183,SIN_DATO,1764
+ping_post,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,688
+ping_post,1126183,JCCABA050|50B|Retiro - Htal. Piñeiro: a Htal. Piñero,421
+ping_post,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,23740
+ping_post,1126196,SIN_DATO,362
+ping_post,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,17
+ping_post,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,57164
+ping_post,4750851,SIN_DATO,3790
+ping_post,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,534
+ping_post,4750851,OTRA_LINEA:107,1
+ping_post,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,56332
+ping_post,4750949,SIN_DATO,1223
+ping_post,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,14
+viaje,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,368
+viaje,1126183,JCCABA050|50B|Retiro - Htal. Piñeiro: a Htal. Piñero,11
+viaje,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,4
+viaje,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,382
+viaje,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,1015
+viaje,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,13
+viaje,4750851,SIN_DATO,2
+viaje,4750851,OTRA_LINEA:107,1
+viaje,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,1008
+viaje,4750949,SIN_DATO,12
+viaje_ini,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,189
+viaje_ini,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,143
+viaje_ini,1126183,SIN_DATO,46
+viaje_ini,1126183,JCCABA050|50B|Retiro - Htal. Piñeiro: a Htal. Piñero,5
+viaje_ini,1126196,SIN_DATO,235
+viaje_ini,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,147
+viaje_ini,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,573
+viaje_ini,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,435
+viaje_ini,4750851,SIN_DATO,22
+viaje_ini,4750851,OTRA_LINEA:107,1
+viaje_ini,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,956
+viaje_ini,4750949,SIN_DATO,64
+viaje_post,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,368
+viaje_post,1126183,JCCABA050|50B|Retiro - Htal. Piñeiro: a Htal. Piñero,11
+viaje_post,1126183,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,3
+viaje_post,1126183,SIN_DATO,1
+viaje_post,1126196,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,382
+viaje_post,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Eva Peron,1014
+viaje_post,4750851,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,9
+viaje_post,4750851,SIN_DATO,7
+viaje_post,4750851,OTRA_LINEA:107,1
+viaje_post,4750949,JCCABA050|50A|Retiro - Av. E. Peron y colectora Este Av. Gral. Paz: a Retiro,1008
+viaje_post,4750949,SIN_DATO,12

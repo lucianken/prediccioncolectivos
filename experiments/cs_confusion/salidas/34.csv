@@ -1,0 +1,226 @@
+unidad,recorrido,categoria,n
+ping,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,20250
+ping,16774104,SIN_DATO,3491
+ping,16774104,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,109
+ping,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,96
+ping,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,12
+ping,16774104,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,7
+ping,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,3
+ping,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,16784
+ping,16774109,SIN_DATO,3124
+ping,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,2355
+ping,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,210
+ping,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,143
+ping,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,51
+ping,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,7
+ping,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,21871
+ping,3877980,SIN_DATO,2830
+ping,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,2397
+ping,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,853
+ping,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,134
+ping,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,44
+ping,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,23
+ping,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,25120
+ping,3877981,SIN_DATO,2742
+ping,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,664
+ping,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,566
+ping,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,314
+ping,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,170
+ping,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,43
+ping,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,31316
+ping,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,15961
+ping,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,7743
+ping,propio_34A_ida,SIN_DATO,6582
+ping,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,201
+ping,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,116
+ping,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,58
+ping,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,23373
+ping,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,15484
+ping,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,7640
+ping,propio_34A_vuelta,SIN_DATO,3033
+ping,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1993
+ping,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,978
+ping,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,287
+ping_ini,16774104,SIN_DATO,1540
+ping_ini,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,659
+ping_ini,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,41
+ping_ini,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,6
+ping_ini,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,3
+ping_ini,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,1260
+ping_ini,16774109,SIN_DATO,726
+ping_ini,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,199
+ping_ini,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,29
+ping_ini,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,9
+ping_ini,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,7
+ping_ini,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,6
+ping_ini,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1473
+ping_ini,3877980,SIN_DATO,1081
+ping_ini,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,167
+ping_ini,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,142
+ping_ini,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,40
+ping_ini,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,32
+ping_ini,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,19
+ping_ini,3877981,SIN_DATO,1223
+ping_ini,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,1222
+ping_ini,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,278
+ping_ini,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,96
+ping_ini,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,53
+ping_ini,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,44
+ping_ini,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,27
+ping_ini,propio_34A_ida,SIN_DATO,2905
+ping_ini,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,2569
+ping_ini,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,722
+ping_ini,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,389
+ping_ini,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,104
+ping_ini,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,100
+ping_ini,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,48
+ping_ini,propio_34A_vuelta,SIN_DATO,1779
+ping_ini,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,1500
+ping_ini,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1490
+ping_ini,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,854
+ping_ini,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,739
+ping_ini,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,451
+ping_ini,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,257
+ping_post,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,19591
+ping_post,16774104,SIN_DATO,1951
+ping_post,16774104,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,109
+ping_post,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,55
+ping_post,16774104,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,7
+ping_post,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,6
+ping_post,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,15524
+ping_post,16774109,SIN_DATO,2398
+ping_post,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,2156
+ping_post,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,181
+ping_post,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,134
+ping_post,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,45
+ping_post,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,20398
+ping_post,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,2230
+ping_post,3877980,SIN_DATO,1749
+ping_post,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,711
+ping_post,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,94
+ping_post,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,12
+ping_post,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,4
+ping_post,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,23898
+ping_post,3877981,SIN_DATO,1519
+ping_post,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,611
+ping_post,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,522
+ping_post,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,74
+ping_post,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,36
+ping_post,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,16
+ping_post,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,28747
+ping_post,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,15239
+ping_post,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,7354
+ping_post,propio_34A_ida,SIN_DATO,3677
+ping_post,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,97
+ping_post,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,16
+ping_post,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,10
+ping_post,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,21873
+ping_post,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,14630
+ping_post,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,7189
+ping_post,propio_34A_vuelta,SIN_DATO,1254
+ping_post,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,503
+ping_post,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,239
+ping_post,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,30
+viaje,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,481
+viaje,16774104,SIN_DATO,23
+viaje,16774104,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,3
+viaje,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,3
+viaje,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,412
+viaje,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,66
+viaje,16774109,SIN_DATO,16
+viaje,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,6
+viaje,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,1
+viaje,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,551
+viaje,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,73
+viaje,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,38
+viaje,3877980,SIN_DATO,19
+viaje,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,2
+viaje,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,590
+viaje,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,36
+viaje,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,24
+viaje,3877981,SIN_DATO,20
+viaje,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,4
+viaje,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,2
+viaje,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,917
+viaje,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,483
+viaje,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,224
+viaje,propio_34A_ida,SIN_DATO,5
+viaje,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,2
+viaje,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,1
+viaje,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,786
+viaje,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,537
+viaje,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,256
+viaje,propio_34A_vuelta,SIN_DATO,7
+viaje,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1
+viaje,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,1
+viaje_ini,16774104,SIN_DATO,291
+viaje_ini,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,204
+viaje_ini,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,10
+viaje_ini,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,4
+viaje_ini,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1
+viaje_ini,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,316
+viaje_ini,16774109,SIN_DATO,103
+viaje_ini,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,55
+viaje_ini,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,10
+viaje_ini,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,7
+viaje_ini,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,7
+viaje_ini,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,3
+viaje_ini,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,384
+viaje_ini,3877980,SIN_DATO,157
+viaje_ini,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,44
+viaje_ini,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,39
+viaje_ini,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,23
+viaje_ini,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,21
+viaje_ini,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,15
+viaje_ini,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,386
+viaje_ini,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,138
+viaje_ini,3877981,SIN_DATO,99
+viaje_ini,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,25
+viaje_ini,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,11
+viaje_ini,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,10
+viaje_ini,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,7
+viaje_ini,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,648
+viaje_ini,propio_34A_ida,SIN_DATO,472
+viaje_ini,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,216
+viaje_ini,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,113
+viaje_ini,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,82
+viaje_ini,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,66
+viaje_ini,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,35
+viaje_ini,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,514
+viaje_ini,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,330
+viaje_ini,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,220
+viaje_ini,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,160
+viaje_ini,propio_34A_vuelta,SIN_DATO,125
+viaje_ini,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,121
+viaje_ini,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,118
+viaje_post,16774104,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,482
+viaje_post,16774104,SIN_DATO,23
+viaje_post,16774104,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,3
+viaje_post,16774104,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,2
+viaje_post,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,413
+viaje_post,16774109,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,65
+viaje_post,16774109,SIN_DATO,16
+viaje_post,16774109,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,6
+viaje_post,16774109,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,1
+viaje_post,3877980,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,552
+viaje_post,3877980,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,70
+viaje_post,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,39
+viaje_post,3877980,SIN_DATO,20
+viaje_post,3877980,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,2
+viaje_post,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,590
+viaje_post,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,36
+viaje_post,3877981,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,24
+viaje_post,3877981,SIN_DATO,23
+viaje_post,3877981,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,2
+viaje_post,3877981,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1
+viaje_post,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Palermo,917
+viaje_post,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,483
+viaje_post,propio_34A_ida,JCCABA034|34C|Aeroparque - Estación Liniers: a Aeroparque Jorge Newbery,224
+viaje_post,propio_34A_ida,SIN_DATO,6
+viaje_post,propio_34A_ida,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,1
+viaje_post,propio_34A_ida,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,1
+viaje_post,propio_34A_vuelta,JCCABA034|34A|Palermo - Est. Liniers: a Est. Liniers,786
+viaje_post,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Est. Liniers,537
+viaje_post,propio_34A_vuelta,JCCABA034|34C|Aeroparque - Estación Liniers: a Est. Liniers,256
+viaje_post,propio_34A_vuelta,SIN_DATO,8
+viaje_post,propio_34A_vuelta,JCCABA034|34B|Cdad. Universitaria - Est. Liniers: a Cdad. Universitaria,1

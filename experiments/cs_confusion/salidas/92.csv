@@ -1,0 +1,171 @@
+unidad,recorrido,categoria,n
+ping,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,27708
+ping,14103371,SIN_DATO,3986
+ping,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,1016
+ping,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,487
+ping,14103371,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,85
+ping,14103371,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,71
+ping,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,7
+ping,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,19648
+ping,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,3955
+ping,14103372,SIN_DATO,2455
+ping,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,302
+ping,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,152
+ping,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,112
+ping,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,103
+ping,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,27
+ping,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,5
+ping,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,85981
+ping,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,8751
+ping,6750274,SIN_DATO,5114
+ping,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,1710
+ping,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,443
+ping,6750274,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,327
+ping,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,50
+ping,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,27
+ping,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,76005
+ping,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,10017
+ping,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,6879
+ping,6760581,SIN_DATO,5273
+ping,6760581,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,2757
+ping,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,772
+ping,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,135
+ping,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,16
+ping_ini,14103371,SIN_DATO,1801
+ping_ini,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,1128
+ping_ini,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,389
+ping_ini,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,31
+ping_ini,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,6
+ping_ini,14103372,SIN_DATO,1382
+ping_ini,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,981
+ping_ini,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,375
+ping_ini,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,182
+ping_ini,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,79
+ping_ini,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,15
+ping_ini,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,12
+ping_ini,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,10
+ping_ini,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,5
+ping_ini,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,2424
+ping_ini,6750274,SIN_DATO,2206
+ping_ini,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,343
+ping_ini,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,220
+ping_ini,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,28
+ping_ini,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,26
+ping_ini,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,16
+ping_ini,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,2064
+ping_ini,6760581,SIN_DATO,2061
+ping_ini,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,633
+ping_ini,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,448
+ping_ini,6760581,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,138
+ping_ini,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,83
+ping_ini,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,81
+ping_ini,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,13
+ping_post,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,26580
+ping_post,14103371,SIN_DATO,2185
+ping_post,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,985
+ping_post,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,98
+ping_post,14103371,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,85
+ping_post,14103371,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,71
+ping_post,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,1
+ping_post,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,18667
+ping_post,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,3580
+ping_post,14103372,SIN_DATO,1073
+ping_post,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,137
+ping_post,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,120
+ping_post,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,93
+ping_post,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,33
+ping_post,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,15
+ping_post,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,83557
+ping_post,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,8531
+ping_post,6750274,SIN_DATO,2908
+ping_post,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,1682
+ping_post,6750274,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,327
+ping_post,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,100
+ping_post,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,24
+ping_post,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,11
+ping_post,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,73941
+ping_post,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,9384
+ping_post,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,6798
+ping_post,6760581,SIN_DATO,3212
+ping_post,6760581,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,2619
+ping_post,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,324
+ping_post,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,52
+ping_post,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,3
+viaje,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,577
+viaje,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,124
+viaje,14103371,SIN_DATO,65
+viaje,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,15
+viaje,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,2
+viaje,14103371,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,1
+viaje,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,533
+viaje,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,91
+viaje,14103372,SIN_DATO,24
+viaje,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,12
+viaje,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,4
+viaje,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,3
+viaje,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,2
+viaje,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,1029
+viaje,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,126
+viaje,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,20
+viaje,6750274,SIN_DATO,14
+viaje,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,4
+viaje,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,1
+viaje,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,982
+viaje,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,114
+viaje,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,98
+viaje,6760581,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,26
+viaje,6760581,SIN_DATO,9
+viaje,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,3
+viaje,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,1
+viaje_ini,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,357
+viaje_ini,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,236
+viaje_ini,14103371,SIN_DATO,183
+viaje_ini,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,5
+viaje_ini,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,3
+viaje_ini,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,346
+viaje_ini,14103372,SIN_DATO,130
+viaje_ini,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,116
+viaje_ini,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,39
+viaje_ini,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,25
+viaje_ini,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,6
+viaje_ini,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,3
+viaje_ini,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,2
+viaje_ini,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,2
+viaje_ini,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,796
+viaje_ini,6750274,SIN_DATO,163
+viaje_ini,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,125
+viaje_ini,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,84
+viaje_ini,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,16
+viaje_ini,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,5
+viaje_ini,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,5
+viaje_ini,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,605
+viaje_ini,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,234
+viaje_ini,6760581,SIN_DATO,170
+viaje_ini,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,118
+viaje_ini,6760581,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,48
+viaje_ini,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,33
+viaje_ini,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,20
+viaje_ini,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,5
+viaje_post,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,601
+viaje_post,14103371,SIN_DATO,144
+viaje_post,14103371,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,23
+viaje_post,14103371,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,15
+viaje_post,14103371,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,1
+viaje_post,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,527
+viaje_post,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,88
+viaje_post,14103372,SIN_DATO,34
+viaje_post,14103372,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,12
+viaje_post,14103372,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,4
+viaje_post,14103372,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: a B° 9 de Abril,3
+viaje_post,14103372,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,1
+viaje_post,6750274,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,1029
+viaje_post,6750274,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Eva Perón y Gral. Paz,126
+viaje_post,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: a Puente 12,20
+viaje_post,6750274,SIN_DATO,18
+viaje_post,6750274,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,1
+viaje_post,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: Ramal A - Retiro,1000
+viaje_post,6760581,JNAMBA092|92C|C-Expreso - Retiro - Av. Eva Perón y Av. Gral. Paz: Expreso - Retiro,120
+viaje_post,6760581,JNAMBA092|92B|Ramal B - Retiro - Pte. 12: Ramal B - Retiro,79
+viaje_post,6760581,JNAMBA092|92D|D-Expreso - Pza. Flores - Bº 9 de Abril: D-Expreso - Pza. Flores,22
+viaje_post,6760581,SIN_DATO,11
+viaje_post,6760581,JNAMBA092|92A|Ramal A - Retiro - Bº 9 de Abril: a B° 9 de Abril,1

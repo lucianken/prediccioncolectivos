@@ -1,0 +1,56 @@
+unidad,recorrido,categoria,n
+ping,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,66306
+ping,14024123,SIN_DATO,2474
+ping,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,117
+ping,14024123,OTRA_LINEA:127,50
+ping,14024123,OTRA_LINEA:87,12
+ping,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,62234
+ping,14024124,SIN_DATO,3056
+ping,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,251
+ping,14024124,OTRA_LINEA:127,136
+ping,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a Chacarita,90
+ping,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a José León Suárez,1
+ping_ini,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,2892
+ping_ini,14024123,SIN_DATO,714
+ping_ini,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,75
+ping_ini,14024123,OTRA_LINEA:127,13
+ping_ini,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,2873
+ping_ini,14024124,SIN_DATO,725
+ping_ini,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,167
+ping_ini,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a Chacarita,12
+ping_ini,14024124,OTRA_LINEA:127,11
+ping_ini,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a José León Suárez,1
+ping_post,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,63414
+ping_post,14024123,SIN_DATO,1760
+ping_post,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,42
+ping_post,14024123,OTRA_LINEA:127,37
+ping_post,14024123,OTRA_LINEA:87,12
+ping_post,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,59361
+ping_post,14024124,SIN_DATO,2331
+ping_post,14024124,OTRA_LINEA:127,125
+ping_post,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,84
+ping_post,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a Chacarita,78
+viaje,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,786
+viaje,14024123,SIN_DATO,15
+viaje,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,1
+viaje,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,795
+viaje,14024124,OTRA_LINEA:127,4
+viaje,14024124,SIN_DATO,3
+viaje,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a Chacarita,2
+viaje_ini,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,727
+viaje_ini,14024123,SIN_DATO,53
+viaje_ini,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,21
+viaje_ini,14024123,OTRA_LINEA:127,1
+viaje_ini,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,699
+viaje_ini,14024124,SIN_DATO,52
+viaje_ini,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,49
+viaje_ini,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a Chacarita,2
+viaje_ini,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a José León Suárez,1
+viaje_ini,14024124,OTRA_LINEA:127,1
+viaje_post,14024123,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a José León Suárez,786
+viaje_post,14024123,SIN_DATO,15
+viaje_post,14024123,OTRA_LINEA:127,1
+viaje_post,14024124,JNAMBA111|111 J.L.Suárez x Con|Carlos Calvo y Azopardo - José León Suárez: a Carlos Calvo y Azopardo,795
+viaje_post,14024124,OTRA_LINEA:127,4
+viaje_post,14024124,SIN_DATO,3
+viaje_post,14024124,JNAMBA111|111 Chacarita|Chacarita - José León Suárez: a Chacarita,2

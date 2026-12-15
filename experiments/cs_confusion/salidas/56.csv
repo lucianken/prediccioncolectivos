@@ -1,0 +1,45 @@
+unidad,recorrido,categoria,n
+ping,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,22372
+ping,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,1807
+ping,11002767,SIN_DATO,971
+ping,11002767,OTRA_LINEA:91,192
+ping,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,21700
+ping,2658437,SIN_DATO,1443
+ping,2658437,OTRA_LINEA:91,1316
+ping,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,226
+ping_ini,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,1358
+ping_ini,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,1285
+ping_ini,11002767,SIN_DATO,150
+ping_ini,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,2016
+ping_ini,2658437,SIN_DATO,715
+ping_ini,2658437,OTRA_LINEA:91,126
+ping_ini,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,111
+ping_post,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,21014
+ping_post,11002767,SIN_DATO,821
+ping_post,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,522
+ping_post,11002767,OTRA_LINEA:91,192
+ping_post,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,19684
+ping_post,2658437,OTRA_LINEA:91,1190
+ping_post,2658437,SIN_DATO,728
+ping_post,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,115
+viaje,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,619
+viaje,11002767,SIN_DATO,20
+viaje,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,4
+viaje,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,633
+viaje,2658437,SIN_DATO,21
+viaje,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,8
+viaje,2658437,OTRA_LINEA:91,7
+viaje_ini,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,347
+viaje_ini,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,269
+viaje_ini,11002767,SIN_DATO,27
+viaje_ini,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,552
+viaje_ini,2658437,SIN_DATO,84
+viaje_ini,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,21
+viaje_ini,2658437,OTRA_LINEA:91,12
+viaje_post,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,618
+viaje_post,11002767,SIN_DATO,24
+viaje_post,11002767,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,1
+viaje_post,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Retiro,624
+viaje_post,2658437,SIN_DATO,42
+viaje_post,2658437,OTRA_LINEA:91,2
+viaje_post,2658437,JNAMBA056|56|Retiro - Congreso - Mercado Central - Ciudad Evita: a Ciudad Evita,1

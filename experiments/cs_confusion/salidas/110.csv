@@ -1,0 +1,99 @@
+unidad,recorrido,categoria,n
+ping,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,51654
+ping,3882603,SIN_DATO,900
+ping,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,352
+ping,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,14
+ping,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,6
+ping,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,45394
+ping,4107415,SIN_DATO,989
+ping,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,204
+ping,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,11
+ping,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,7
+ping,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,56562
+ping,4115171,SIN_DATO,1627
+ping,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,573
+ping,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,53
+ping,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,20
+ping,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,46005
+ping,4115172,SIN_DATO,1290
+ping,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,333
+ping,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,91
+ping,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,9
+ping_ini,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,2880
+ping_ini,3882603,SIN_DATO,259
+ping_ini,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,39
+ping_ini,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,1
+ping_ini,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,2851
+ping_ini,4107415,SIN_DATO,237
+ping_ini,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,5
+ping_ini,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,4
+ping_ini,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,2653
+ping_ini,4115171,SIN_DATO,434
+ping_ini,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,74
+ping_ini,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,53
+ping_ini,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,10
+ping_ini,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,2490
+ping_ini,4115172,SIN_DATO,355
+ping_ini,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,55
+ping_ini,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,31
+ping_ini,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,9
+ping_post,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,48774
+ping_post,3882603,SIN_DATO,641
+ping_post,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,313
+ping_post,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,14
+ping_post,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,5
+ping_post,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,42543
+ping_post,4107415,SIN_DATO,752
+ping_post,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,199
+ping_post,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,11
+ping_post,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,3
+ping_post,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,53909
+ping_post,4115171,SIN_DATO,1193
+ping_post,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,499
+ping_post,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,10
+ping_post,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,43515
+ping_post,4115172,SIN_DATO,935
+ping_post,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,302
+ping_post,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,36
+viaje,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,694
+viaje,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,10
+viaje,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,685
+viaje,4107415,SIN_DATO,7
+viaje,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,1
+viaje,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,719
+viaje,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,16
+viaje,4115171,SIN_DATO,8
+viaje,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,1
+viaje,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,676
+viaje,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,7
+viaje,4115172,SIN_DATO,6
+viaje,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,2
+viaje,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,1
+viaje_ini,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,681
+viaje_ini,3882603,SIN_DATO,13
+viaje_ini,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,9
+viaje_ini,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,1
+viaje_ini,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,685
+viaje_ini,4107415,SIN_DATO,7
+viaje_ini,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,1
+viaje_ini,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,657
+viaje_ini,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,33
+viaje_ini,4115171,SIN_DATO,27
+viaje_ini,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,22
+viaje_ini,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,5
+viaje_ini,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,626
+viaje_ini,4115172,SIN_DATO,31
+viaje_ini,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,25
+viaje_ini,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,7
+viaje_ini,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,3
+viaje_post,3882603,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,695
+viaje_post,3882603,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,9
+viaje_post,4107415,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Facultad de Derecho,685
+viaje_post,4107415,SIN_DATO,7
+viaje_post,4107415,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Facultad de Derecho,1
+viaje_post,4115171,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,718
+viaje_post,4115171,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,16
+viaje_post,4115171,SIN_DATO,10
+viaje_post,4115172,JNAMBA110|110 2 Artigas|Por Av. de Los Constituyentes: a Villa Martelli,677
+viaje_post,4115172,SIN_DATO,8
+viaje_post,4115172,JNAMBA110|110 1 Nazca|Por Estación Saavedra: a Villa Martelli,7

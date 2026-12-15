@@ -1,0 +1,36 @@
+unidad,recorrido,categoria,n
+ping,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,35603
+ping,2670988,SIN_DATO,1170
+ping,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,236
+ping,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,34981
+ping,382224,SIN_DATO,2018
+ping,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,1095
+ping_ini,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,2451
+ping_ini,2670988,SIN_DATO,432
+ping_ini,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,160
+ping_ini,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,1284
+ping_ini,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,960
+ping_ini,382224,SIN_DATO,903
+ping_post,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,33152
+ping_post,2670988,SIN_DATO,738
+ping_post,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,76
+ping_post,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,33697
+ping_post,382224,SIN_DATO,1115
+ping_post,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,135
+viaje,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,694
+viaje,2670988,SIN_DATO,9
+viaje,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,5
+viaje,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,689
+viaje,382224,SIN_DATO,11
+viaje,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,4
+viaje_ini,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,617
+viaje_ini,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,46
+viaje_ini,2670988,SIN_DATO,45
+viaje_ini,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,364
+viaje_ini,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,305
+viaje_ini,382224,SIN_DATO,35
+viaje_post,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Primera Junta,691
+viaje_post,2670988,SIN_DATO,12
+viaje_post,2670988,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,5
+viaje_post,382224,JNAMBA001|1 B|Av. Eva Perón y 2 De Abril: a Estación Morón,690
+viaje_post,382224,SIN_DATO,14

@@ -1,0 +1,47 @@
+unidad,recorrido,categoria,n
+ping,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,63349
+ping,371543,SIN_DATO,2784
+ping,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,485
+ping,371543,OTRA_LINEA:19,15
+ping,371543,OTRA_LINEA:184,6
+ping,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,74166
+ping,371581,SIN_DATO,2355
+ping,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,248
+ping,371581,OTRA_LINEA:19,6
+ping_ini,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,2578
+ping_ini,371543,SIN_DATO,1416
+ping_ini,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,308
+ping_ini,371543,OTRA_LINEA:184,6
+ping_ini,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,3624
+ping_ini,371581,SIN_DATO,437
+ping_ini,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,171
+ping_ini,371581,OTRA_LINEA:19,3
+ping_post,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,60771
+ping_post,371543,SIN_DATO,1368
+ping_post,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,177
+ping_post,371543,OTRA_LINEA:19,15
+ping_post,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,70542
+ping_post,371581,SIN_DATO,1918
+ping_post,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,77
+ping_post,371581,OTRA_LINEA:19,3
+viaje,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,943
+viaje,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,15
+viaje,371543,SIN_DATO,3
+viaje,371543,OTRA_LINEA:184,2
+viaje,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,942
+viaje,371581,SIN_DATO,4
+viaje,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,1
+viaje_ini,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,747
+viaje_ini,371543,SIN_DATO,117
+viaje_ini,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,97
+viaje_ini,371543,OTRA_LINEA:184,2
+viaje_ini,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,869
+viaje_ini,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,46
+viaje_ini,371581,SIN_DATO,31
+viaje_ini,371581,OTRA_LINEA:19,1
+viaje_post,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Est. Boulogne,948
+viaje_post,371543,SIN_DATO,10
+viaje_post,371543,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,4
+viaje_post,371543,OTRA_LINEA:19,1
+viaje_post,371581,JNAMBA140|140|Puerto Madero - Est. Boulogne: a Puerto Madero,942
+viaje_post,371581,SIN_DATO,5

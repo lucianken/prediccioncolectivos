@@ -1,0 +1,35 @@
+unidad,recorrido,categoria,n
+ping,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,82062
+ping,54235,SIN_DATO,1375
+ping,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,80
+ping,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,67933
+ping,54237,SIN_DATO,4551
+ping,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,2661
+ping_ini,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,6408
+ping_ini,54235,SIN_DATO,529
+ping_ini,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,64
+ping_ini,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,2476
+ping_ini,54237,SIN_DATO,2441
+ping_ini,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,1607
+ping_post,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,75654
+ping_post,54235,SIN_DATO,846
+ping_post,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,16
+ping_post,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,66326
+ping_post,54237,SIN_DATO,2110
+ping_post,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,185
+viaje,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,1527
+viaje,54235,SIN_DATO,14
+viaje,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,1524
+viaje,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,13
+viaje,54237,SIN_DATO,10
+viaje_ini,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,1459
+viaje_ini,54235,SIN_DATO,58
+viaje_ini,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,24
+viaje_ini,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,919
+viaje_ini,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,587
+viaje_ini,54237,SIN_DATO,41
+viaje_post,54235,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,1527
+viaje_post,54235,SIN_DATO,14
+viaje_post,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Pompeya,1525
+viaje_post,54237,SIN_DATO,20
+viaje_post,54237,JCCABA044|44A|Pte. Alsina - Est. Belgrano: a Bcas. de Belgrano,2

@@ -1,0 +1,94 @@
+unidad,recorrido,categoria,n
+ping,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,77087
+ping,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,3082
+ping,3007008,SIN_DATO,3056
+ping,3007008,OTRA_LINEA:50,2406
+ping,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,149
+ping,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,145
+ping,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,25819
+ping,3666592,SIN_DATO,2027
+ping,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,687
+ping,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,159
+ping,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,153
+ping,3666592,OTRA_LINEA:50,36
+ping,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,48958
+ping,3666593,SIN_DATO,3628
+ping,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,1044
+ping,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,562
+ping,3666593,OTRA_LINEA:50,87
+ping,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,23
+ping_ini,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,3462
+ping_ini,3007008,OTRA_LINEA:50,1300
+ping_ini,3007008,SIN_DATO,473
+ping_ini,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,85
+ping_ini,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,1112
+ping_ini,3666592,SIN_DATO,358
+ping_ini,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,126
+ping_ini,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,105
+ping_ini,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,69
+ping_ini,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,2177
+ping_ini,3666593,SIN_DATO,874
+ping_ini,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,398
+ping_ini,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,131
+ping_ini,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,21
+ping_ini,3666593,OTRA_LINEA:50,16
+ping_post,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,73625
+ping_post,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,2997
+ping_post,3007008,SIN_DATO,2583
+ping_post,3007008,OTRA_LINEA:50,1106
+ping_post,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,149
+ping_post,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,145
+ping_post,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,24707
+ping_post,3666592,SIN_DATO,1669
+ping_post,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,618
+ping_post,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,48
+ping_post,3666592,OTRA_LINEA:50,36
+ping_post,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,33
+ping_post,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,46781
+ping_post,3666593,SIN_DATO,2754
+ping_post,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,913
+ping_post,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,164
+ping_post,3666593,OTRA_LINEA:50,71
+ping_post,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,2
+viaje,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,1111
+viaje,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,51
+viaje,3007008,SIN_DATO,15
+viaje,3007008,OTRA_LINEA:50,11
+viaje,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,1
+viaje,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,379
+viaje,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,12
+viaje,3666592,SIN_DATO,5
+viaje,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,778
+viaje,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,25
+viaje,3666593,SIN_DATO,12
+viaje,3666593,OTRA_LINEA:50,4
+viaje,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,2
+viaje,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,1
+viaje_ini,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,1041
+viaje_ini,3007008,OTRA_LINEA:50,84
+viaje_ini,3007008,SIN_DATO,35
+viaje_ini,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,29
+viaje_ini,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,288
+viaje_ini,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,37
+viaje_ini,3666592,SIN_DATO,30
+viaje_ini,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,26
+viaje_ini,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,15
+viaje_ini,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,590
+viaje_ini,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,127
+viaje_ini,3666593,SIN_DATO,59
+viaje_ini,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,33
+viaje_ini,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,9
+viaje_ini,3666593,OTRA_LINEA:50,4
+viaje_post,3007008,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,1108
+viaje_post,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: a Cdad. Universitaria,51
+viaje_post,3007008,SIN_DATO,18
+viaje_post,3007008,OTRA_LINEA:50,11
+viaje_post,3007008,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,1
+viaje_post,3666592,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,379
+viaje_post,3666592,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,12
+viaje_post,3666592,SIN_DATO,5
+viaje_post,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Eva Peron,778
+viaje_post,3666593,JCCABA107|107B|Cdad. Universitaria - Av. La Salle y E. Peron: x Ramsay,25
+viaje_post,3666593,SIN_DATO,15
+viaje_post,3666593,OTRA_LINEA:50,3
+viaje_post,3666593,JCCABA107|107A|Eva Peron - Cdad. Universitaria: a Cdad. Universitaria,1

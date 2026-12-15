@@ -1,0 +1,44 @@
+unidad,recorrido,categoria,n
+ping,391467,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,43111
+ping,391467,SIN_DATO,2107
+ping,391467,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,808
+ping,391467,OTRA_LINEA:140,289
+ping,391467,OTRA_LINEA:19,34
+ping,391468,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,43932
+ping,391468,SIN_DATO,718
+ping,391468,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,227
+ping,391468,OTRA_LINEA:140,41
+ping,391468,OTRA_LINEA:19,3
+ping_ini,391467,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,1610
+ping_ini,391467,SIN_DATO,1114
+ping_ini,391467,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,681
+ping_ini,391467,OTRA_LINEA:19,11
+ping_ini,391468,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,2747
+ping_ini,391468,SIN_DATO,455
+ping_ini,391468,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,131
+ping_ini,391468,OTRA_LINEA:140,22
+ping_post,391467,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,41501
+ping_post,391467,SIN_DATO,993
+ping_post,391467,OTRA_LINEA:140,289
+ping_post,391467,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,127
+ping_post,391467,OTRA_LINEA:19,23
+ping_post,391468,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,41185
+ping_post,391468,SIN_DATO,263
+ping_post,391468,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,96
+ping_post,391468,OTRA_LINEA:140,19
+ping_post,391468,OTRA_LINEA:19,3
+viaje,391467,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,795
+viaje,391467,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,2
+viaje,391467,SIN_DATO,1
+viaje,391468,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,780
+viaje_ini,391467,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,482
+viaje_ini,391467,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,269
+viaje_ini,391467,SIN_DATO,46
+viaje_ini,391467,OTRA_LINEA:19,1
+viaje_ini,391468,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,706
+viaje_ini,391468,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,38
+viaje_ini,391468,SIN_DATO,32
+viaje_ini,391468,OTRA_LINEA:140,4
+viaje_post,391467,JNAMBA184|184|Chacarita - Boulogne: a Boulogne,796
+viaje_post,391467,SIN_DATO,2
+viaje_post,391468,JNAMBA184|184|Chacarita - Boulogne: a Chacarita,780

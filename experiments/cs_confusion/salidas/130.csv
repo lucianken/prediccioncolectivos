@@ -1,0 +1,118 @@
+unidad,recorrido,categoria,n
+ping,20383082,JNAMBA130|130|x Munro: a La Boca,29518
+ping,20383082,SIN_DATO,781
+ping,20383082,JNAMBA130|130|x Panamericana: a La Boca,17
+ping,20383082,JNAMBA130|130|x Panamericana: a Est. Boulogne,4
+ping,20383082,JNAMBA130|130|x Munro: a Est. Boulogne,3
+ping,3402775,JNAMBA130|130|x Munro: a Est. Boulogne,86574
+ping,3402775,SIN_DATO,2932
+ping,3402775,JNAMBA130|130|x Panamericana: a Est. Boulogne,487
+ping,3402775,JNAMBA130|130|x Munro: a La Boca,71
+ping,3402775,JNAMBA130|130|x Panamericana: a La Boca,3
+ping,3414939,JNAMBA130|130|x Munro: a La Boca,69259
+ping,3414939,SIN_DATO,3000
+ping,3414939,JNAMBA130|130|x Panamericana: a La Boca,54
+ping,3414939,JNAMBA130|130|x Munro: a Est. Boulogne,9
+ping,3414939,JNAMBA130|130|x Panamericana: a Est. Boulogne,2
+ping,3741885,JNAMBA130|130|x Panamericana: a La Boca,19317
+ping,3741885,JNAMBA130|130|x Munro: a La Boca,15814
+ping,3741885,SIN_DATO,833
+ping,3741885,JNAMBA130|130|x Panamericana: a Est. Boulogne,302
+ping,3741885,JNAMBA130|130|x Munro: a Est. Boulogne,5
+ping,3741886,JNAMBA130|130|x Panamericana: a Est. Boulogne,27027
+ping,3741886,JNAMBA130|130|x Munro: a Est. Boulogne,8911
+ping,3741886,SIN_DATO,1052
+ping,3741886,JNAMBA130|130|x Munro: a La Boca,677
+ping,3741886,JNAMBA130|130|x Panamericana: a La Boca,61
+ping_ini,20383082,JNAMBA130|130|x Munro: a La Boca,1219
+ping_ini,20383082,SIN_DATO,146
+ping_ini,20383082,JNAMBA130|130|x Panamericana: a La Boca,1
+ping_ini,3402775,JNAMBA130|130|x Munro: a Est. Boulogne,4643
+ping_ini,3402775,SIN_DATO,633
+ping_ini,3402775,JNAMBA130|130|x Panamericana: a Est. Boulogne,85
+ping_ini,3402775,JNAMBA130|130|x Munro: a La Boca,63
+ping_ini,3402775,JNAMBA130|130|x Panamericana: a La Boca,2
+ping_ini,3414939,JNAMBA130|130|x Munro: a La Boca,3649
+ping_ini,3414939,SIN_DATO,389
+ping_ini,3414939,JNAMBA130|130|x Panamericana: a La Boca,20
+ping_ini,3741885,JNAMBA130|130|x Panamericana: a La Boca,1891
+ping_ini,3741885,JNAMBA130|130|x Panamericana: a Est. Boulogne,276
+ping_ini,3741885,SIN_DATO,61
+ping_ini,3741885,JNAMBA130|130|x Munro: a La Boca,38
+ping_ini,3741885,JNAMBA130|130|x Munro: a Est. Boulogne,2
+ping_ini,3741886,JNAMBA130|130|x Panamericana: a Est. Boulogne,2082
+ping_ini,3741886,SIN_DATO,243
+ping_ini,3741886,JNAMBA130|130|x Munro: a Est. Boulogne,63
+ping_ini,3741886,JNAMBA130|130|x Panamericana: a La Boca,24
+ping_ini,3741886,JNAMBA130|130|x Munro: a La Boca,14
+ping_post,20383082,JNAMBA130|130|x Munro: a La Boca,28299
+ping_post,20383082,SIN_DATO,635
+ping_post,20383082,JNAMBA130|130|x Panamericana: a La Boca,16
+ping_post,20383082,JNAMBA130|130|x Panamericana: a Est. Boulogne,4
+ping_post,20383082,JNAMBA130|130|x Munro: a Est. Boulogne,3
+ping_post,3402775,JNAMBA130|130|x Munro: a Est. Boulogne,81931
+ping_post,3402775,SIN_DATO,2299
+ping_post,3402775,JNAMBA130|130|x Panamericana: a Est. Boulogne,402
+ping_post,3402775,JNAMBA130|130|x Munro: a La Boca,8
+ping_post,3402775,JNAMBA130|130|x Panamericana: a La Boca,1
+ping_post,3414939,JNAMBA130|130|x Munro: a La Boca,65610
+ping_post,3414939,SIN_DATO,2611
+ping_post,3414939,JNAMBA130|130|x Panamericana: a La Boca,34
+ping_post,3414939,JNAMBA130|130|x Munro: a Est. Boulogne,9
+ping_post,3414939,JNAMBA130|130|x Panamericana: a Est. Boulogne,2
+ping_post,3741885,JNAMBA130|130|x Panamericana: a La Boca,17426
+ping_post,3741885,JNAMBA130|130|x Munro: a La Boca,15776
+ping_post,3741885,SIN_DATO,772
+ping_post,3741885,JNAMBA130|130|x Panamericana: a Est. Boulogne,26
+ping_post,3741885,JNAMBA130|130|x Munro: a Est. Boulogne,3
+ping_post,3741886,JNAMBA130|130|x Panamericana: a Est. Boulogne,24945
+ping_post,3741886,JNAMBA130|130|x Munro: a Est. Boulogne,8848
+ping_post,3741886,SIN_DATO,809
+ping_post,3741886,JNAMBA130|130|x Munro: a La Boca,663
+ping_post,3741886,JNAMBA130|130|x Panamericana: a La Boca,37
+viaje,20383082,JNAMBA130|130|x Munro: a La Boca,324
+viaje,3402775,JNAMBA130|130|x Munro: a Est. Boulogne,1151
+viaje,3402775,SIN_DATO,17
+viaje,3402775,JNAMBA130|130|x Panamericana: a Est. Boulogne,8
+viaje,3402775,JNAMBA130|130|x Munro: a La Boca,2
+viaje,3414939,JNAMBA130|130|x Munro: a La Boca,832
+viaje,3414939,SIN_DATO,13
+viaje,3414939,JNAMBA130|130|x Panamericana: a La Boca,1
+viaje,3741885,JNAMBA130|130|x Panamericana: a La Boca,356
+viaje,3741885,JNAMBA130|130|x Munro: a La Boca,158
+viaje,3741886,JNAMBA130|130|x Panamericana: a Est. Boulogne,513
+viaje,3741886,JNAMBA130|130|x Munro: a Est. Boulogne,22
+viaje,3741886,SIN_DATO,7
+viaje_ini,20383082,JNAMBA130|130|x Munro: a La Boca,320
+viaje_ini,20383082,SIN_DATO,4
+viaje_ini,3402775,JNAMBA130|130|x Munro: a Est. Boulogne,1074
+viaje_ini,3402775,SIN_DATO,63
+viaje_ini,3402775,JNAMBA130|130|x Panamericana: a Est. Boulogne,23
+viaje_ini,3402775,JNAMBA130|130|x Munro: a La Boca,18
+viaje_ini,3414939,JNAMBA130|130|x Munro: a La Boca,803
+viaje_ini,3414939,SIN_DATO,38
+viaje_ini,3414939,JNAMBA130|130|x Panamericana: a La Boca,5
+viaje_ini,3741885,JNAMBA130|130|x Panamericana: a La Boca,449
+viaje_ini,3741885,JNAMBA130|130|x Panamericana: a Est. Boulogne,56
+viaje_ini,3741885,JNAMBA130|130|x Munro: a La Boca,7
+viaje_ini,3741885,JNAMBA130|130|x Munro: a Est. Boulogne,1
+viaje_ini,3741885,SIN_DATO,1
+viaje_ini,3741886,JNAMBA130|130|x Panamericana: a Est. Boulogne,495
+viaje_ini,3741886,SIN_DATO,18
+viaje_ini,3741886,JNAMBA130|130|x Munro: a Est. Boulogne,16
+viaje_ini,3741886,JNAMBA130|130|x Panamericana: a La Boca,8
+viaje_ini,3741886,JNAMBA130|130|x Munro: a La Boca,5
+viaje_post,20383082,JNAMBA130|130|x Munro: a La Boca,324
+viaje_post,3402775,JNAMBA130|130|x Munro: a Est. Boulogne,1150
+viaje_post,3402775,SIN_DATO,18
+viaje_post,3402775,JNAMBA130|130|x Panamericana: a Est. Boulogne,8
+viaje_post,3402775,JNAMBA130|130|x Munro: a La Boca,2
+viaje_post,3414939,JNAMBA130|130|x Munro: a La Boca,831
+viaje_post,3414939,SIN_DATO,14
+viaje_post,3414939,JNAMBA130|130|x Panamericana: a La Boca,1
+viaje_post,3741885,JNAMBA130|130|x Panamericana: a La Boca,329
+viaje_post,3741885,JNAMBA130|130|x Munro: a La Boca,185
+viaje_post,3741886,JNAMBA130|130|x Panamericana: a Est. Boulogne,511
+viaje_post,3741886,JNAMBA130|130|x Munro: a Est. Boulogne,23
+viaje_post,3741886,SIN_DATO,7
+viaje_post,3741886,JNAMBA130|130|x Munro: a La Boca,1

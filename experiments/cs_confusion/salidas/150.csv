@@ -1,0 +1,102 @@
+unidad,recorrido,categoria,n
+ping,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,15850
+ping,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,2980
+ping,18074594,SIN_DATO,1230
+ping,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,53
+ping,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,12
+ping,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,17331
+ping,18074595,SIN_DATO,1325
+ping,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,1152
+ping,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,43
+ping,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,32
+ping,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,42451
+ping,4756015,SIN_DATO,2601
+ping,4756015,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,1076
+ping,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,73
+ping,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,48068
+ping,4756016,SIN_DATO,4113
+ping,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,547
+ping,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,170
+ping,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,3
+ping_ini,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,1238
+ping_ini,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,433
+ping_ini,18074594,SIN_DATO,267
+ping_ini,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,6
+ping_ini,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,3
+ping_ini,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,814
+ping_ini,18074595,SIN_DATO,499
+ping_ini,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,155
+ping_ini,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,16
+ping_ini,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,4
+ping_ini,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,3235
+ping_ini,4756015,SIN_DATO,247
+ping_ini,4756015,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,96
+ping_ini,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,1893
+ping_ini,4756016,SIN_DATO,1345
+ping_ini,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,44
+ping_ini,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,30
+ping_ini,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,2
+ping_post,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,14612
+ping_post,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,2547
+ping_post,18074594,SIN_DATO,963
+ping_post,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,47
+ping_post,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,9
+ping_post,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,16517
+ping_post,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,997
+ping_post,18074595,SIN_DATO,826
+ping_post,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,39
+ping_post,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,16
+ping_post,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,39216
+ping_post,4756015,SIN_DATO,2354
+ping_post,4756015,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,980
+ping_post,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,73
+ping_post,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,46175
+ping_post,4756016,SIN_DATO,2768
+ping_post,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,517
+ping_post,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,126
+ping_post,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,1
+viaje,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,295
+viaje,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,124
+viaje,18074594,SIN_DATO,11
+viaje,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,1
+viaje,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,293
+viaje,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,45
+viaje,18074595,SIN_DATO,2
+viaje,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,1
+viaje,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,756
+viaje,4756015,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,16
+viaje,4756015,SIN_DATO,14
+viaje,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,780
+viaje,4756016,SIN_DATO,17
+viaje,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,13
+viaje,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,2
+viaje_ini,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,283
+viaje_ini,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,126
+viaje_ini,18074594,SIN_DATO,18
+viaje_ini,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,2
+viaje_ini,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,2
+viaje_ini,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,225
+viaje_ini,18074595,SIN_DATO,73
+viaje_ini,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,38
+viaje_ini,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,4
+viaje_ini,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,1
+viaje_ini,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,723
+viaje_ini,4756015,SIN_DATO,39
+viaje_ini,4756015,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,24
+viaje_ini,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,576
+viaje_ini,4756016,SIN_DATO,211
+viaje_ini,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,15
+viaje_ini,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,10
+viaje_post,18074594,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,291
+viaje_post,18074594,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,93
+viaje_post,18074594,SIN_DATO,47
+viaje_post,18074595,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,294
+viaje_post,18074595,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,44
+viaje_post,18074595,SIN_DATO,3
+viaje_post,4756015,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,758
+viaje_post,4756015,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Retiro,14
+viaje_post,4756015,SIN_DATO,14
+viaje_post,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Lugano I y II,780
+viaje_post,4756016,SIN_DATO,17
+viaje_post,4756016,JNAMBA150|150 Hosp.Aeronáutico|Por Hospital Aeronáutico: a Lugano I y II,13
+viaje_post,4756016,JNAMBA150|150 x Estación Sáenz|Por Estación Sáenz: a Retiro,2

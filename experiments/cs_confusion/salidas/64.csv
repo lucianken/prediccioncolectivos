@@ -1,0 +1,102 @@
+unidad,recorrido,categoria,n
+ping,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,70616
+ping,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,11663
+ping,371763,SIN_DATO,3308
+ping,371763,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,250
+ping,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,99
+ping,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,62
+ping,371763,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,6
+ping,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,68961
+ping,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,3353
+ping,371772,SIN_DATO,2426
+ping,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,427
+ping,371772,JCCABA064|64C|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano: a Av. Paseo Colón y Av. Juan de Garay,154
+ping,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,75
+ping,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,38
+ping,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,16
+ping,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,9739
+ping,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,2680
+ping,4202082,SIN_DATO,528
+ping,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,324
+ping,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,77
+ping,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,12
+ping,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,4
+ping_ini,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,5710
+ping_ini,371763,SIN_DATO,830
+ping_ini,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,597
+ping_ini,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,31
+ping_ini,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,2
+ping_ini,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,4038
+ping_ini,371772,SIN_DATO,864
+ping_ini,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,407
+ping_ini,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,302
+ping_ini,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,68
+ping_ini,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,24
+ping_ini,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,7
+ping_ini,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,444
+ping_ini,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,434
+ping_ini,4202082,SIN_DATO,140
+ping_ini,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,53
+ping_ini,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,9
+ping_ini,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,4
+ping_post,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,64906
+ping_post,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,11066
+ping_post,371763,SIN_DATO,2478
+ping_post,371763,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,250
+ping_post,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,97
+ping_post,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,31
+ping_post,371763,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,6
+ping_post,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,64923
+ping_post,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,2946
+ping_post,371772,SIN_DATO,1562
+ping_post,371772,JCCABA064|64C|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano: a Av. Paseo Colón y Av. Juan de Garay,154
+ping_post,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,125
+ping_post,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,14
+ping_post,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,9
+ping_post,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,7
+ping_post,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,9295
+ping_post,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,2246
+ping_post,4202082,SIN_DATO,388
+ping_post,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,324
+ping_post,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,24
+ping_post,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,3
+viaje,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,1395
+viaje,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,158
+viaje,371763,SIN_DATO,25
+viaje,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,1220
+viaje,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,44
+viaje,371772,SIN_DATO,18
+viaje,371772,JCCABA064|64C|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano: a Av. Paseo Colón y Av. Juan de Garay,3
+viaje,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,184
+viaje,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,50
+viaje,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,8
+viaje,4202082,SIN_DATO,6
+viaje_ini,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,1353
+viaje_ini,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,148
+viaje_ini,371763,SIN_DATO,63
+viaje_ini,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,13
+viaje_ini,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,1
+viaje_ini,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,948
+viaje_ini,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,119
+viaje_ini,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,99
+viaje_ini,371772,SIN_DATO,91
+viaje_ini,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,19
+viaje_ini,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,7
+viaje_ini,371772,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,2
+viaje_ini,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,112
+viaje_ini,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,106
+viaje_ini,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,13
+viaje_ini,4202082,SIN_DATO,12
+viaje_ini,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,3
+viaje_ini,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,2
+viaje_post,371763,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a Est. Belgrano x Htal. Militar,1391
+viaje_post,371763,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a Est. Belgrano x Hipodromo,162
+viaje_post,371763,SIN_DATO,25
+viaje_post,371772,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,1220
+viaje_post,371772,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,44
+viaje_post,371772,SIN_DATO,18
+viaje_post,371772,JCCABA064|64C|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano: a Av. Paseo Colón y Av. Juan de Garay,3
+viaje_post,4202082,JCCABA064|64B|La Boca - Est. Belgrano x Hipodromo: a La Boca,184
+viaje_post,4202082,JCCABA064|64A|La Boca - Est. Belgrano x Htal. Militar: a La Boca,50
+viaje_post,4202082,JCCABA064|64D|Av. Paseo Colón y Av. Juan de Garay - Est. Belgrano x Hipodromo: a Av. Paseo Colón y Av. Juan de Garay,8
+viaje_post,4202082,SIN_DATO,6

@@ -1,0 +1,61 @@
+line,day,evidencia,n_pings,path_m,sh_old,len_old,d0_old,d1_old,sh_new,len_new,d0_new,d1_new,inicio_m,fin_m,n_equiv,T
+101,2026-10-09,0_old_vacio,10,3165.0,,,,,7412593,24855.0,21418.0,21418.0,,,1,
+160,2026-10-08,0_old_vacio,16,585.0,,,,,374908,55074.0,,,,,1,
+160,2026-10-09,0_old_vacio,5,735.0,,,,,374908,55074.0,319.0,319.0,,,1,JNAMBA160|160B Claypole|Claypole - Ciudad Universitaria por AYSA y González: a Ciudad Universitaria
+28,2026-10-10,0_old_vacio,7,737.0,,,,,3899801,30726.0,17.0,17.0,,,1,JNAMBA028|28J|Term. Ómnibus Pte. La Noria - Cdad. Universitaria: a Cdad. Universitaria
+176,2026-10-07,0_old_vacio,31,443.0,,,,,18715735,65793.0,39768.0,39768.0,,,1,JNAMBA176|176A|A - Chacarita - Est. Escobar (ex Linea Mitre) x Puerta 4 Campo de Mayo: A - Chacarita x Puerta 4
+21,2026-10-04,0_old_vacio,6,622.0,,,,,4078791,47865.0,47712.0,47712.0,,,1,JNAMBA021|21 Fca. Ford|Puente de la Noria - Fabrica Ford: a Puente La Noria
+102,2026-10-09,0_old_vacio,9,3935.0,,,,,12941550,15367.0,9787.0,9787.0,,,1,
+28,2026-10-07,0_old_vacio,6,636.0,,,,,3899801,30726.0,26.0,26.0,,,1,JNAMBA028|28J|Term. Ómnibus Pte. La Noria - Cdad. Universitaria: a Cdad. Universitaria
+117,2026-10-05,0_old_vacio,10,7965.0,,,,,4090347,38406.0,29727.0,29727.0,,,1,JNAMBA117|117 Sta. Marta|Santa Marta - Liniers por Baradero: a Arana Goiri y Santa Mónica - Santa Marta
+160,2026-10-07,0_old_vacio,57,748.0,,,,,374908,55074.0,209.0,209.0,,,1,JNAMBA160|160D Claypole|Claypole - Ciudad Universitaria por Aeroparque y González: a Claypole
+160,2026-10-08,0_old_vacio,17,762.0,,,,,374908,55074.0,53.0,53.0,,,1,JNAMBA160|160D Claypole|Claypole - Ciudad Universitaria por Aeroparque y González: a Claypole
+28,2026-10-07,0_old_vacio,6,654.0,,,,,3899802,31376.0,31376.0,31376.0,,,1,JNAMBA028|28J|Term. Ómnibus Pte. La Noria - Cdad. Universitaria: a Cdad. Universitaria
+57,2026-10-12,1_fuerte,72,49938.0,3238344,131831.0,79385.0,131831.0,6559972,52028.0,10.0,52028.0,10.0,0.0,4,JNAMBA057|57B|B - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: x Autop. Mercedes Palermo
+57,2026-10-05,1_fuerte,81,50599.0,3238344,131831.0,79389.0,131648.0,6559972,52028.0,14.0,51845.0,14.0,183.0,3,JNAMBA057|57M|M - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: Expreso Mercedes Palermo
+182,2026-10-08,1_fuerte,18,4871.0,11524601,40063.0,26105.0,31159.0,17437244,5097.0,59.0,5097.0,59.0,0.0,2,JNAMBA182|182B|2 - Pque. Avellaneda - José C. Paz x Guillermo Marconi: 2 - Pque. Avellaneda x Guillermo Marconi
+86,2026-10-10,1_fuerte,87,40234.0,9193902,53932.0,0.0,42930.0,9897603,41254.0,0.0,41155.0,239.0,99.0,3,JNAMBA086|86D|La Boca - Villegas x Pergamino: a La Boca
+151,2026-10-10,1_fuerte,70,16648.0,19481774,24361.0,11.0,17361.0,4020922,17117.0,11.0,17117.0,11.0,249.0,2,
+21,2026-10-08,1_fuerte,88,46171.0,14335810,46876.0,287.0,46647.0,4078793,46964.0,14.0,46735.0,14.0,229.0,4,JNAMBA021|21 R Fca Ford|Puente La Noria - Fábrica Ford (Servicio Expreso): a Fabrica Ford
+105,2026-10-07,1_fuerte,59,22049.0,371139,23561.0,0.0,23311.0,4237083,19718.0,0.0,19699.0,0.0,19.0,2,JNAMBA105|105 S. Lugares|Caseros - Correo Central por Santos Lugares: a Saénz Peña
+28,2026-10-08,1_fuerte,62,20420.0,4039495,29380.0,12.0,22170.0,4040002,21329.0,12.0,21329.0,211.0,0.0,2,JNAMBA028|28A|Retiro - Term. Ómnibus Pte. La Noria: a Pte. La Noria
+57,2026-10-07,1_fuerte,60,50783.0,3236382,226365.0,93936.0,146992.0,6559973,52212.0,155.0,52193.0,155.0,19.0,4,JNAMBA057|57M|M - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: Expreso Palermo Mercedes
+28,2026-10-12,1_fuerte,77,21766.0,4039495,29380.0,0.0,22346.0,4040002,21329.0,0.0,21329.0,38.0,145.0,2,JNAMBA028|28C|Retiro - Bº J. Hernández: a La Salada - B° Hernández
+57,2026-10-08,1_fuerte,47,39122.0,3248197,73514.0,36128.0,73300.0,12101244,40505.0,54.0,40292.0,190.0,214.0,5,JNAMBA057|57Q|Q - Pza. Miserere x Autop. 25deMayo-P. Moreno-del Oeste - Term. Ómnibus de Lujan: Expreso Luján Once
+57,2026-10-05,1_fuerte,84,50289.0,3238344,131831.0,79379.0,131811.0,6559972,52028.0,4.0,52008.0,4.0,20.0,2,JNAMBA057|57B|B - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: x Autop. Mercedes Palermo
+9,2026-10-12,2_media,66,19227.0,1162815,21871.0,2681.0,21682.0,9516613,21647.0,399.0,21458.0,399.0,188.0,2,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro
+28,2026-10-04,2_media,9,1247.0,4037633,34130.0,7289.0,8613.0,4040002,21329.0,19999.0,21323.0,20182.0,6.0,9,JNAMBA028|28B|Retiro - Liniers: a Liniers
+57,2026-10-08,2_media,37,41760.0,6559972,52028.0,738.0,44816.0,6559974,45331.0,774.0,45280.0,774.0,51.0,4,JNAMBA057|57J|J - Pza. Italia x Cno. del Buen Ayre - Est. Moreno: x Autop. Moreno Palermo
+151,2026-10-09,2_media,66,16666.0,19481774,24361.0,0.0,17370.0,4020922,17117.0,0.0,17031.0,0.0,437.0,2,
+105,2026-10-09,2_media,59,20842.0,371139,23561.0,474.0,22246.0,4237083,19718.0,474.0,19708.0,474.0,11.0,2,JNAMBA105|105 S. Lugares|Caseros - Correo Central por Santos Lugares: a Saénz Peña
+151,2026-10-10,2_media,76,16712.0,19481774,24361.0,6.0,17193.0,4020922,17117.0,6.0,17006.0,6.0,463.0,2,
+151,2026-10-04,2_media,67,17106.0,19481774,24361.0,4.0,17732.0,4020922,17117.0,4.0,17117.0,4.0,590.0,2,
+60,2026-10-09,2_media,14,8220.0,6403596,48606.0,116.0,8703.0,10111072,48401.0,0.0,8565.0,154.0,40243.0,3,JNAMBA060|60H|H - Expreso - Pza. Italia - Est. Escobar: a Plaza Italia
+57,2026-10-08,2_media,72,45158.0,3236382,226365.0,100394.0,146921.0,6559975,46270.0,0.0,46181.0,938.0,89.0,4,JNAMBA057|57M|M - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: Expreso Palermo Mercedes
+60,2026-10-08,2_media,14,8034.0,6403596,48606.0,163.0,8343.0,10111072,48401.0,24.0,8205.0,282.0,40606.0,3,JNAMBA060|60D|D - Barrancas x Panamericana. y Boul. Sur Mer - Terminal. Escobar: a Barrancas
+57,2026-10-08,2_media,27,28235.0,3238344,131831.0,50481.0,79007.0,3232626,79016.0,50481.0,79007.0,50481.0,9.0,2,JNAMBA057|57B|B - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: x Autop. Mercedes Palermo
+166,2026-10-09,2_media,38,16387.0,370279,35697.0,9083.0,26517.0,370395,34150.0,36.0,17471.0,36.0,16679.0,2,JNAMBA166|166 x Aeroparque|C. Universitaria - Aeroparque - Estación Morón: a Estación Morón
+28,2026-10-08,3_debil,64,20618.0,4039495,29380.0,362.0,22192.0,4040002,21329.0,362.0,21276.0,362.0,479.0,2,JNAMBA028|28A|Retiro - Term. Ómnibus Pte. La Noria: a Pte. La Noria
+168,2026-10-09,3_debil,82,19569.0,5188890,31201.0,263.0,20361.0,5188889,21223.0,263.0,20846.0,572.0,511.0,2,JNAMBA168|168 Saavedra x Coleg|La Boca - Puente Saavedra por Concepción Arenal: a Puente Saavedra
+160,2026-10-05,3_debil,154,47681.0,374912,52419.0,273.0,49485.0,374908,55074.0,273.0,53396.0,1376.0,1678.0,4,JNAMBA160|160D Claypole|Claypole - Ciudad Universitaria por Aeroparque y González: a Claypole
+126,2026-10-05,3_debil,80,25483.0,54238,30087.0,637.0,27415.0,13594365,28018.0,637.0,27120.0,637.0,1170.0,4,JNAMBA126|126 Villegas|Retiro - Villegas: a Villegas
+96,2026-10-09,3_debil,54,19534.0,2947028,47056.0,14919.0,33957.0,9868721,20848.0,3.0,20650.0,950.0,1468.0,7,JNAMBA096|96W|Liniers - Villa Scasso: a Villa Scasso
+188,2026-10-08,3_debil,71,28610.0,387326,35010.0,3446.0,34437.0,391426,28709.0,0.0,28136.0,2031.0,573.0,2,JNAMBA188|188 2 Lisandro de la|Plaza Italia - E. Echeverría por Lisandro de la Torre / Iparraguirre: a Prof. Maxer - Estebán Echeverría
+194,2026-10-08,3_debil,83,51656.0,3732627,94759.0,41200.0,94280.0,3735041,53198.0,877.0,52719.0,877.0,479.0,2,JNAMBA194|194E|Expreso - Pza. Miserere - Zarate: Expreso - Pza. Miserere
+28,2026-10-04,3_debil,68,23158.0,4039494,30611.0,6042.0,29934.0,4040001,22651.0,0.0,21975.0,985.0,676.0,2,JNAMBA028|28C|Retiro - Bº J. Hernández: a Retiro
+93,2026-10-08,3_debil,89,28661.0,5884896,30739.0,324.0,29078.0,5884894,30266.0,324.0,29078.0,666.0,2139.0,2,JNAMBA093|93 Sívori|Por Sívori: a Munro
+96,2026-10-05,3_debil,56,19860.0,3658887,48333.0,13782.0,33310.0,9868722,20466.0,111.0,20466.0,1631.0,929.0,7,JNAMBA096|96B|Pza. Constitución - Est. González Catán: a Pza. Constitución
+60,2026-10-09,3_debil,64,45971.0,10111072,48401.0,354.0,46670.0,6403596,48606.0,35.0,46875.0,312.0,1859.0,3,JNAMBA060|60H|H - Expreso - Pza. Italia - Est. Escobar: a Plaza Italia
+57,2026-10-07,3_debil,93,51042.0,3236382,226365.0,94015.0,148713.0,3162227,55852.0,254.0,55852.0,492.0,938.0,5,JNAMBA057|57B|B - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: x Autop. Palermo Mercedes
+57,2026-10-09,4_sin_extremos,30,30307.0,3238344,131831.0,48794.0,79306.0,3232626,79016.0,48794.0,78980.0,48794.0,340.0,2,JNAMBA057|57B|B - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: x Autop. Mercedes Palermo
+28,2026-10-09,4_sin_extremos,29,11271.0,4037633,34130.0,8317.0,19551.0,3899802,31376.0,100.0,10900.0,481.0,20858.0,3,JNAMBA028|28J|Term. Ómnibus Pte. La Noria - Cdad. Universitaria: a Cdad. Universitaria
+57,2026-10-08,4_sin_extremos,29,29250.0,3238344,131831.0,49728.0,79353.0,3232626,79016.0,49728.0,79003.0,49728.0,327.0,2,JNAMBA057|57B|B - Pza. Italia x Cno. del Buen Ayre - Term. Ómnibus Mercedes: x Autop. Mercedes Palermo
+57,2026-10-08,4_sin_extremos,38,22759.0,3236382,226365.0,93757.0,115125.0,3162227,55852.0,0.0,21364.0,1897.0,34488.0,5,JNAMBA057|57N|N - Pza. Italia x Acc. Norte - Pilar: Expreso Palermo Pilar
+60,2026-10-05,4_sin_extremos,40,19674.0,6324061,47868.0,8504.0,29123.0,6325621,43228.0,54.0,20422.0,311.0,22805.0,3,JNAMBA060|60F|F - POR RUTA N°27 - BARRANCAS DE BELGRANO - TERMINAL DE ÓMNIBUS DE ESCOBAR: a Barrancas
+164,2026-10-05,4_sin_extremos,62,27032.0,10150166,49674.0,15679.0,43985.0,19936236,43763.0,15679.0,42743.0,15679.0,2284.0,2,JNAMBA164|164A RP4 el Zaizar|Por Boulevard Buenos Aires (Monte Grande): a Plaza Miserere
+151,2026-10-08,4_sin_extremos,58,10495.0,19481774,24361.0,6813.0,17413.0,4020922,17117.0,6813.0,16853.0,6813.0,898.0,2,
+164,2026-10-05,4_sin_extremos,9,2732.0,19936236,43763.0,18986.0,21957.0,14280546,40335.0,36588.0,39558.0,36588.0,776.0,3,JNAMBA164|164A RP4 el Zaizar|Por Boulevard Buenos Aires (Monte Grande): a Plaza Miserere
+151,2026-10-09,4_sin_extremos,48,10700.0,19481773,24218.0,6719.0,17379.0,4020850,18332.0,833.0,11493.0,1360.0,6839.0,2,
+166,2026-10-07,4_sin_extremos,51,17723.0,370279,35697.0,8966.0,25754.0,370395,34150.0,278.0,16708.0,695.0,17442.0,2,JNAMBA166|166 R. Mejía|Estación 3 de Febrero (Palermo) - Estación Ramos Mejía: a Estación Ramos Mejía
+28,2026-10-09,4_sin_extremos,28,15089.0,3899802,31376.0,10707.0,25937.0,4037633,34130.0,19358.0,33924.0,19358.0,1066.0,2,JNAMBA028|28D|Pte. Alsina - Cdad. Universitaria: a Cdad. Universitaria
+114,2026-10-10,4_sin_extremos,13,4608.0,3011780,43345.0,3132.0,7411.0,18962962,17893.0,12250.0,16528.0,12582.0,1365.0,3,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria

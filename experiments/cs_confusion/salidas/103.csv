@@ -1,0 +1,65 @@
+unidad,recorrido,categoria,n
+ping,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,58658
+ping,375005,SIN_DATO,2830
+ping,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,408
+ping,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,332
+ping,375005,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,19
+ping,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,10
+ping,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,53568
+ping,375006,SIN_DATO,2399
+ping,375006,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,1667
+ping,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,666
+ping,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,162
+ping,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,2
+ping_ini,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,2272
+ping_ini,375005,SIN_DATO,1127
+ping_ini,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,280
+ping_ini,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,15
+ping_ini,375005,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,8
+ping_ini,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,7
+ping_ini,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,3217
+ping_ini,375006,SIN_DATO,574
+ping_ini,375006,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,114
+ping_ini,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,67
+ping_ini,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,18
+ping_post,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,56386
+ping_post,375005,SIN_DATO,1703
+ping_post,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,393
+ping_post,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,52
+ping_post,375005,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,11
+ping_post,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,3
+ping_post,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,50351
+ping_post,375006,SIN_DATO,1825
+ping_post,375006,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,1553
+ping_post,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,599
+ping_post,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,144
+ping_post,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,2
+viaje,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,815
+viaje,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,15
+viaje,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,11
+viaje,375005,SIN_DATO,9
+viaje,375005,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,1
+viaje,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,833
+viaje,375006,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,31
+viaje,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,18
+viaje,375006,SIN_DATO,16
+viaje_ini,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,653
+viaje_ini,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,101
+viaje_ini,375005,SIN_DATO,87
+viaje_ini,375005,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,4
+viaje_ini,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,3
+viaje_ini,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,3
+viaje_ini,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,796
+viaje_ini,375006,SIN_DATO,50
+viaje_ini,375006,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,27
+viaje_ini,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,16
+viaje_ini,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,9
+viaje_post,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Estación Tapiales,816
+viaje_post,375005,SIN_DATO,21
+viaje_post,375005,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Estación Tapiales,11
+viaje_post,375005,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,2
+viaje_post,375005,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,1
+viaje_post,375006,JNAMBA103|103 Tapiales|Puerto Madero - Estación Tapiales: a Carlos Calvo y Azopardo,833
+viaje_post,375006,JNAMBA103|103 Mataderos|Puerto Madero - Mataderos: a Carlos Calvo y Azopardo,31
+viaje_post,375006,JNAMBA103|103 Tapiales|Primera Junta - Estación Tapiales: a Primera Junta,18
+viaje_post,375006,SIN_DATO,16

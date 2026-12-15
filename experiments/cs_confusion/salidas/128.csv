@@ -1,0 +1,61 @@
+unidad,recorrido,categoria,n
+ping,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,59583
+ping,374958,SIN_DATO,6849
+ping,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,247
+ping,374958,OTRA_LINEA:75,88
+ping,374958,OTRA_LINEA:158,9
+ping,374958,OTRA_LINEA:32,1
+ping,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,60892
+ping,374959,SIN_DATO,6528
+ping,374959,OTRA_LINEA:32,45
+ping,374959,OTRA_LINEA:75,44
+ping,374959,OTRA_LINEA:158,17
+ping,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,15
+ping_ini,374958,SIN_DATO,3910
+ping_ini,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,1332
+ping_ini,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,208
+ping_ini,374958,OTRA_LINEA:75,8
+ping_ini,374959,SIN_DATO,3933
+ping_ini,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,1692
+ping_ini,374959,OTRA_LINEA:32,17
+ping_ini,374959,OTRA_LINEA:158,12
+ping_ini,374959,OTRA_LINEA:75,6
+ping_ini,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,6
+ping_post,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,58251
+ping_post,374958,SIN_DATO,2939
+ping_post,374958,OTRA_LINEA:75,80
+ping_post,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,39
+ping_post,374958,OTRA_LINEA:158,9
+ping_post,374958,OTRA_LINEA:32,1
+ping_post,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,59200
+ping_post,374959,SIN_DATO,2595
+ping_post,374959,OTRA_LINEA:75,38
+ping_post,374959,OTRA_LINEA:32,28
+ping_post,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,9
+ping_post,374959,OTRA_LINEA:158,5
+viaje,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,1273
+viaje,374958,SIN_DATO,12
+viaje,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,5
+viaje,374958,OTRA_LINEA:75,5
+viaje,374958,OTRA_LINEA:158,1
+viaje,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,1271
+viaje,374959,SIN_DATO,14
+viaje,374959,OTRA_LINEA:75,1
+viaje_ini,374958,SIN_DATO,642
+viaje_ini,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,528
+viaje_ini,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,125
+viaje_ini,374958,OTRA_LINEA:75,1
+viaje_ini,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,803
+viaje_ini,374959,SIN_DATO,470
+viaje_ini,374959,OTRA_LINEA:158,5
+viaje_ini,374959,OTRA_LINEA:32,5
+viaje_ini,374959,OTRA_LINEA:75,2
+viaje_ini,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,1
+viaje_post,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Valentin Alsina,1274
+viaje_post,374958,SIN_DATO,14
+viaje_post,374958,OTRA_LINEA:75,6
+viaje_post,374958,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,1
+viaje_post,374958,OTRA_LINEA:158,1
+viaje_post,374959,JNAMBA128|128A|Pza. Italia - Valentín Alsina: a Pza. Italia,1271
+viaje_post,374959,SIN_DATO,14
+viaje_post,374959,OTRA_LINEA:75,1

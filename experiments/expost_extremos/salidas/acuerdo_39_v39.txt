@@ -1,0 +1,90 @@
+viajes nuevos 145755; viajes de verdad_39 sin par (coche, t_ini, t_fin) 10252 de 145708
+usables que empatan: 104296
+viajes cuyo recorrido cambia, old -> new: 0.1295; old -> noext: 0.0001
+
+## todos: n 104296
+[old] ramal base (D/E/F como A/B/C): 0.9599; ramal A-F: 0.8585
+[noext] ramal base (D/E/F como A/B/C): 0.9600; ramal A-F: 0.8585
+[new] ramal base (D/E/F como A/B/C): 0.9595; ramal A-F: 0.9259
+  CS=39A (n 21751): ex post acierta old 0.9799 | noext 0.9801 | new 0.9456; de los ex post=39A (n 30524, 30532, 24026), CS coincide old 0.6982 | noext 0.6982 | new 0.8561
+  CS=39B (n 34832): ex post acierta old 0.9387 | noext 0.9387 | new 0.9103; de los ex post=39B (n 35609, 35610, 32222), CS coincide old 0.9183 | noext 0.9182 | new 0.9840
+  CS=39C (n 36681): ex post acierta old 0.9667 | noext 0.9667 | new 0.9353; de los ex post=39C (n 38082, 38082, 34527), CS coincide old 0.9312 | noext 0.9312 | new 0.9936
+  CS=39D (n 6131): ex post acierta old 0.0098 | noext 0.0098 | new 0.8938; de los ex post=39D (n 65, 65, 6563), CS coincide old 0.9231 | noext 0.9231 | new 0.8350
+  CS=39E (n 2321): ex post acierta old 0.0009 | noext 0.0009 | new 0.9147; de los ex post=39E (n 3, 3, 3442), CS coincide old 0.6667 | noext 0.6667 | new 0.6168
+  CS=39F (n 2580): ex post acierta old 0.0012 | noext 0.0012 | new 0.9260; de los ex post=39F (n 4, 4, 3516), CS coincide old 0.7500 | noext 0.7500 | new 0.6795
+matriz [old] (filas CS, columnas ex post):
+c_old       39A    39B    39C  39D  39E  39F
+ramal_cs                                    
+39A       21313    389     39    5    0    0
+39B        2099  32698     33    0    1    0
+39C        1210      7  35461    0    0    1
+39D        5790    276      5   60    0    0
+39E          79   2239      1    0    2    0
+39F          33      0   2543    0    0    3
+matriz [new] (filas CS, columnas ex post):
+c_new       39A    39B    39C   39D   39E   39F
+ramal_cs                                       
+39A       20568    337     34   749    59     4
+39B        1943  31706     29   158   993     3
+39C        1124     47  34306    88     0  1116
+39D         367     14      3  5480   265     2
+39E          14    118      0    64  2123     2
+39F          10      0    155    24     2  2389
+
+## mapa de foto: n 69668
+[old] ramal base (D/E/F como A/B/C): 0.9619; ramal A-F: 0.8636
+[noext] ramal base (D/E/F como A/B/C): 0.9620; ramal A-F: 0.8636
+[new] ramal base (D/E/F como A/B/C): 0.9615; ramal A-F: 0.9301
+  CS=39A (n 14573): ex post acierta old 0.9798 | noext 0.9800 | new 0.9472; de los ex post=39A (n 20138, 20142, 15939), CS coincide old 0.7090 | noext 0.7090 | new 0.8661
+  CS=39B (n 23324): ex post acierta old 0.9427 | noext 0.9427 | new 0.9155; de los ex post=39B (n 23905, 23906, 21706), CS coincide old 0.9198 | noext 0.9198 | new 0.9838
+  CS=39C (n 24633): ex post acierta old 0.9685 | noext 0.9685 | new 0.9385; de los ex post=39C (n 25574, 25574, 23251), CS coincide old 0.9328 | noext 0.9328 | new 0.9943
+  CS=39D (n 3937): ex post acierta old 0.0094 | noext 0.0094 | new 0.9025; de los ex post=39D (n 41, 41, 4239), CS coincide old 0.9024 | noext 0.9024 | new 0.8382
+  CS=39E (n 1520): ex post acierta old 0.0013 | noext 0.0013 | new 0.9112; de los ex post=39E (n 3, 3, 2238), CS coincide old 0.6667 | noext 0.6667 | new 0.6189
+  CS=39F (n 1681): ex post acierta old 0.0012 | noext 0.0012 | new 0.9399; de los ex post=39F (n 2, 2, 2295), CS coincide old 1.0000 | noext 1.0000 | new 0.6885
+matriz [old] (filas CS, columnas ex post):
+c_old       39A    39B    39C  39D  39E  39F
+ramal_cs                                    
+39A       14278    267     21    4    0    0
+39B        1310  21988     25    0    1    0
+39C         773      3  23856    0    0    0
+39D        3715    182      3   37    0    0
+39E          52   1465      1    0    2    0
+39F          10      0   1668    0    0    2
+matriz [new] (filas CS, columnas ex post):
+c_new       39A    39B    39C   39D   39E   39F
+ramal_cs                                       
+39A       13804    229     20   476    43     1
+39B        1214  21354     22    96   636     2
+39C         711     31  23119    63     0   709
+39D         198     10      1  3553   173     2
+39E           9     82      0    43  1385     1
+39F           3      0     89     8     1  1580
+
+## mapa inferido: n 34628
+[old] ramal base (D/E/F como A/B/C): 0.9559; ramal A-F: 0.8483
+[noext] ramal base (D/E/F como A/B/C): 0.9559; ramal A-F: 0.8483
+[new] ramal base (D/E/F como A/B/C): 0.9554; ramal A-F: 0.9177
+  CS=39A (n 7178): ex post acierta old 0.9801 | noext 0.9804 | new 0.9423; de los ex post=39A (n 10386, 10390, 8087), CS coincide old 0.6774 | noext 0.6773 | new 0.8364
+  CS=39B (n 11508): ex post acierta old 0.9307 | noext 0.9307 | new 0.8995; de los ex post=39B (n 11704, 11704, 10516), CS coincide old 0.9151 | noext 0.9151 | new 0.9844
+  CS=39C (n 12048): ex post acierta old 0.9632 | noext 0.9632 | new 0.9285; de los ex post=39C (n 12508, 12508, 11276), CS coincide old 0.9278 | noext 0.9278 | new 0.9921
+  CS=39D (n 2194): ex post acierta old 0.0105 | noext 0.0105 | new 0.8783; de los ex post=39D (n 24, 24, 2324), CS coincide old 0.9583 | noext 0.9583 | new 0.8292
+  CS=39E (n 801): ex post acierta old 0.0000 | noext 0.0000 | new 0.9213; de los ex post=39E (n 0, 0, 1204), CS coincide old nan | noext nan | new 0.6130
+  CS=39F (n 899): ex post acierta old 0.0011 | noext 0.0011 | new 0.8999; de los ex post=39F (n 2, 2, 1221), CS coincide old 0.5000 | noext 0.5000 | new 0.6626
+matriz [old] (filas CS, columnas ex post):
+c_old      39A    39B    39C  39D  39F
+ramal_cs                              
+39A       7035    122     18    1    0
+39B        789  10710      8    0    0
+39C        437      4  11605    0    1
+39D       2075     94      2   23    0
+39E         27    774      0    0    0
+39F         23      0    875    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new      39A    39B    39C   39D  39E  39F
+ramal_cs                                    
+39A       6764    108     14   273   16    3
+39B        729  10352      7    62  357    1
+39C        413     16  11187    25    0  407
+39D        169      4      2  1927   92    0
+39E          5     36      0    21  738    1
+39F          7      0     66    16    1  809

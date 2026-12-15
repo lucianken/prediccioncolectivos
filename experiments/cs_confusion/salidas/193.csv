@@ -1,0 +1,64 @@
+unidad,recorrido,categoria,n
+ping,9136443,OTRA_LINEA:86,14518
+ping,9136443,SIN_DATO,3673
+ping,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,3520
+ping,9136443,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Pompeya,631
+ping,9136443,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Saenz,623
+ping,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,13
+ping,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,18716
+ping,9136465,OTRA_LINEA:86,2011
+ping,9136465,SIN_DATO,2001
+ping,9136465,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Laferrere,421
+ping,9136465,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Km 29 RP21 (G. Catán),314
+ping,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,2
+ping_ini,9136443,SIN_DATO,1654
+ping_ini,9136443,OTRA_LINEA:86,427
+ping_ini,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,13
+ping_ini,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,6
+ping_ini,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,1616
+ping_ini,9136465,SIN_DATO,215
+ping_ini,9136465,OTRA_LINEA:86,79
+ping_ini,9136465,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Laferrere,34
+ping_ini,9136465,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Km 29 RP21 (G. Catán),28
+ping_post,9136443,OTRA_LINEA:86,14091
+ping_post,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,3507
+ping_post,9136443,SIN_DATO,2019
+ping_post,9136443,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Pompeya,631
+ping_post,9136443,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Saenz,623
+ping_post,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,7
+ping_post,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,17100
+ping_post,9136465,OTRA_LINEA:86,1932
+ping_post,9136465,SIN_DATO,1786
+ping_post,9136465,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Laferrere,387
+ping_post,9136465,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Km 29 RP21 (G. Catán),286
+ping_post,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,2
+viaje,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,223
+viaje,9136443,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Pompeya,86
+viaje,9136443,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Saenz,78
+viaje,9136443,OTRA_LINEA:86,54
+viaje,9136443,SIN_DATO,3
+viaje,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,1
+viaje,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,396
+viaje,9136465,OTRA_LINEA:86,20
+viaje,9136465,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Laferrere,14
+viaje,9136465,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Km 29 RP21 (G. Catán),8
+viaje,9136465,SIN_DATO,5
+viaje_ini,9136443,SIN_DATO,308
+viaje_ini,9136443,OTRA_LINEA:86,129
+viaje_ini,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,5
+viaje_ini,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,3
+viaje_ini,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,386
+viaje_ini,9136465,OTRA_LINEA:86,19
+viaje_ini,9136465,SIN_DATO,18
+viaje_ini,9136465,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Laferrere,11
+viaje_ini,9136465,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Km 29 RP21 (G. Catán),9
+viaje_post,9136443,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Saenz,223
+viaje_post,9136443,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Pompeya,86
+viaje_post,9136443,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Saenz,78
+viaje_post,9136443,OTRA_LINEA:86,40
+viaje_post,9136443,SIN_DATO,18
+viaje_post,9136465,JNAMBA193|193C|Est. Saenz - Est. Independecia: a Est. Independecia,395
+viaje_post,9136465,OTRA_LINEA:86,14
+viaje_post,9136465,JNAMBA193|193B|Est. Saenz - Est. Laferrere x Laferrere Sur: a Est. Laferrere,13
+viaje_post,9136465,SIN_DATO,13
+viaje_post,9136465,JNAMBA193|193A|Pompeya - Km 29 RP21 (G. Catán): a Km 29 RP21 (G. Catán),8

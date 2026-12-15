@@ -1,0 +1,54 @@
+unidad,recorrido,categoria,n
+ping,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,26592
+ping,14044098,SIN_DATO,2028
+ping,14044098,OTRA_LINEA:128,486
+ping,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,180
+ping,14044098,OTRA_LINEA:75,111
+ping,14044098,OTRA_LINEA:158,13
+ping,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,27104
+ping,14044291,SIN_DATO,2512
+ping,14044291,OTRA_LINEA:158,324
+ping,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,25
+ping,14044291,OTRA_LINEA:75,21
+ping_ini,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,1345
+ping_ini,14044098,SIN_DATO,1242
+ping_ini,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,180
+ping_ini,14044098,OTRA_LINEA:75,9
+ping_ini,14044098,OTRA_LINEA:128,5
+ping_ini,14044291,SIN_DATO,1527
+ping_ini,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,1004
+ping_ini,14044291,OTRA_LINEA:158,200
+ping_ini,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,17
+ping_ini,14044291,OTRA_LINEA:75,8
+ping_post,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,25247
+ping_post,14044098,SIN_DATO,786
+ping_post,14044098,OTRA_LINEA:128,481
+ping_post,14044098,OTRA_LINEA:75,102
+ping_post,14044098,OTRA_LINEA:158,13
+ping_post,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,26100
+ping_post,14044291,SIN_DATO,985
+ping_post,14044291,OTRA_LINEA:158,124
+ping_post,14044291,OTRA_LINEA:75,13
+ping_post,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,8
+viaje,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,639
+viaje,14044098,SIN_DATO,13
+viaje,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,1
+viaje,14044098,OTRA_LINEA:75,1
+viaje,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,638
+viaje,14044291,SIN_DATO,13
+viaje,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,1
+viaje_ini,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,455
+viaje_ini,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,121
+viaje_ini,14044098,SIN_DATO,75
+viaje_ini,14044098,OTRA_LINEA:75,2
+viaje_ini,14044098,OTRA_LINEA:128,1
+viaje_ini,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,392
+viaje_ini,14044291,SIN_DATO,200
+viaje_ini,14044291,OTRA_LINEA:158,50
+viaje_ini,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,7
+viaje_ini,14044291,OTRA_LINEA:75,3
+viaje_post,14044098,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,639
+viaje_post,14044098,SIN_DATO,15
+viaje_post,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Plaza Miserere,638
+viaje_post,14044291,SIN_DATO,13
+viaje_post,14044291,JNAMBA032|32|Plaza Miserere - Pompeya - Estación Lanús: a Estación Lanús,1

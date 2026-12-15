@@ -1,0 +1,25 @@
+unidad,recorrido,categoria,n
+ping,10749619,SIN_DATO,79518
+ping,10749619,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,889
+ping,12941550,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,57129
+ping,12941550,SIN_DATO,15280
+ping_ini,10749619,SIN_DATO,7040
+ping_ini,10749619,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,459
+ping_ini,12941550,SIN_DATO,7329
+ping_ini,12941550,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,400
+ping_post,10749619,SIN_DATO,72478
+ping_post,10749619,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,430
+ping_post,12941550,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,56729
+ping_post,12941550,SIN_DATO,7951
+viaje,10749619,SIN_DATO,1581
+viaje,10749619,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,126
+viaje,12941550,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,1670
+viaje,12941550,SIN_DATO,40
+viaje_ini,10749619,SIN_DATO,1589
+viaje_ini,10749619,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,118
+viaje_ini,12941550,SIN_DATO,1595
+viaje_ini,12941550,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,115
+viaje_post,10749619,SIN_DATO,1620
+viaje_post,10749619,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,87
+viaje_post,12941550,JCCABA102|102A|Av. Patricios y Rocha Casares y Gelly: a Av. Patricios y Rocha,1660
+viaje_post,12941550,SIN_DATO,50

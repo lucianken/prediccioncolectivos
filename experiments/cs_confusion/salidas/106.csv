@@ -1,0 +1,101 @@
+unidad,recorrido,categoria,n
+ping,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,37867
+ping,3008238,SIN_DATO,6778
+ping,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,5714
+ping,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,798
+ping,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,26
+ping,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,58284
+ping,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,10416
+ping,3663267,SIN_DATO,5959
+ping,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,39
+ping,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,11
+ping,369521,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,120855
+ping,369521,SIN_DATO,8319
+ping,369521,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,342
+ping,369521,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,132
+ping,369522,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,102534
+ping,369522,SIN_DATO,8243
+ping,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,793
+ping,369522,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,477
+ping,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,5
+ping_ini,3008238,SIN_DATO,2672
+ping_ini,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,1736
+ping_ini,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,785
+ping_ini,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,30
+ping_ini,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,21
+ping_ini,3663267,SIN_DATO,3072
+ping_ini,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,1507
+ping_ini,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,492
+ping_ini,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,16
+ping_ini,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,10
+ping_ini,369521,SIN_DATO,4540
+ping_ini,369521,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,3763
+ping_ini,369521,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,65
+ping_ini,369521,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,43
+ping_ini,369522,SIN_DATO,4303
+ping_ini,369522,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,3251
+ping_ini,369522,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,451
+ping_ini,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,4
+ping_ini,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,3
+ping_post,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,36131
+ping_post,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,5684
+ping_post,3008238,SIN_DATO,4106
+ping_post,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,13
+ping_post,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,5
+ping_post,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,57792
+ping_post,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,8909
+ping_post,3663267,SIN_DATO,2887
+ping_post,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,23
+ping_post,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,1
+ping_post,369521,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,117092
+ping_post,369521,SIN_DATO,3779
+ping_post,369521,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,299
+ping_post,369521,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,67
+ping_post,369522,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,99283
+ping_post,369522,SIN_DATO,3940
+ping_post,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,790
+ping_post,369522,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,26
+ping_post,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,1
+viaje,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,1177
+viaje,3008238,SIN_DATO,18
+viaje,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,9
+viaje,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,1173
+viaje,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,28
+viaje,3663267,SIN_DATO,13
+viaje,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,1
+viaje,369521,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,1938
+viaje,369521,SIN_DATO,13
+viaje,369522,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,1908
+viaje,369522,SIN_DATO,19
+viaje,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,2
+viaje_ini,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,615
+viaje_ini,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,374
+viaje_ini,3008238,SIN_DATO,202
+viaje_ini,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,7
+viaje_ini,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,6
+viaje_ini,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,607
+viaje_ini,3663267,SIN_DATO,453
+viaje_ini,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,147
+viaje_ini,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,4
+viaje_ini,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,4
+viaje_ini,369521,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,1344
+viaje_ini,369521,SIN_DATO,573
+viaje_ini,369521,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,17
+viaje_ini,369521,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,17
+viaje_ini,369522,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,1120
+viaje_ini,369522,SIN_DATO,519
+viaje_ini,369522,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,288
+viaje_ini,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,1
+viaje_ini,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,1
+viaje_post,3008238,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,1177
+viaje_post,3008238,SIN_DATO,20
+viaje_post,3008238,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,7
+viaje_post,3663267,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: a Correo Central,1173
+viaje_post,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,27
+viaje_post,3663267,SIN_DATO,14
+viaje_post,3663267,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,1
+viaje_post,369521,JCCABA106|106A|Est. Liniers - Retiro: a Retiro,1937
+viaje_post,369521,SIN_DATO,14
+viaje_post,369522,JCCABA106|106A|Est. Liniers - Retiro: a Liniers,1907
+viaje_post,369522,SIN_DATO,20
+viaje_post,369522,JCCABA099|99A|Av. J. B. Justo y Gallardo - Pto. Bs. As.: Velez Sarsfield,2

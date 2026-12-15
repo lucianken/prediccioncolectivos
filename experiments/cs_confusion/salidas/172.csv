@@ -1,0 +1,113 @@
+unidad,recorrido,categoria,n
+ping,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,30098
+ping,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,629
+ping,17584177,SIN_DATO,467
+ping,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,220
+ping,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,125
+ping,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,32507
+ping,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,1620
+ping,17584178,SIN_DATO,1594
+ping,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,149
+ping,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,59
+ping,17584178,OTRA_LINEA:174,15
+ping,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,31899
+ping,393148,SIN_DATO,1934
+ping,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,1854
+ping,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,91
+ping,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,62
+ping,393148,OTRA_LINEA:174,14
+ping,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,29749
+ping,393157,SIN_DATO,1168
+ping,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,576
+ping,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,230
+ping,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,189
+ping_ini,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,1737
+ping_ini,17584177,SIN_DATO,208
+ping_ini,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,118
+ping_ini,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,92
+ping_ini,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,41
+ping_ini,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,1185
+ping_ini,17584178,SIN_DATO,759
+ping_ini,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,141
+ping_ini,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,112
+ping_ini,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,58
+ping_ini,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,1127
+ping_ini,393148,SIN_DATO,748
+ping_ini,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,87
+ping_ini,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,79
+ping_ini,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,61
+ping_ini,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,1557
+ping_ini,393157,SIN_DATO,296
+ping_ini,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,172
+ping_ini,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,73
+ping_ini,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,28
+ping_post,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,28361
+ping_post,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,511
+ping_post,17584177,SIN_DATO,259
+ping_post,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,179
+ping_post,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,33
+ping_post,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,31322
+ping_post,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,1508
+ping_post,17584178,SIN_DATO,835
+ping_post,17584178,OTRA_LINEA:174,15
+ping_post,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,8
+ping_post,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,1
+ping_post,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,30772
+ping_post,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,1775
+ping_post,393148,SIN_DATO,1186
+ping_post,393148,OTRA_LINEA:174,14
+ping_post,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,4
+ping_post,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,1
+ping_post,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,28192
+ping_post,393157,SIN_DATO,872
+ping_post,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,503
+ping_post,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,161
+ping_post,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,58
+viaje,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,490
+viaje,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,5
+viaje,17584177,SIN_DATO,3
+viaje,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,474
+viaje,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,36
+viaje,17584178,SIN_DATO,3
+viaje,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,1
+viaje,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,438
+viaje,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,28
+viaje,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,3
+viaje,393148,SIN_DATO,2
+viaje,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,1
+viaje,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,485
+viaje,393157,SIN_DATO,6
+viaje,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,1
+viaje_ini,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,420
+viaje_ini,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,26
+viaje_ini,17584177,SIN_DATO,22
+viaje_ini,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,21
+viaje_ini,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,9
+viaje_ini,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,342
+viaje_ini,17584178,SIN_DATO,58
+viaje_ini,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,50
+viaje_ini,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,36
+viaje_ini,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,28
+viaje_ini,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,323
+viaje_ini,393148,SIN_DATO,58
+viaje_ini,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,36
+viaje_ini,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,29
+viaje_ini,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,26
+viaje_ini,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,381
+viaje_ini,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,47
+viaje_ini,393157,SIN_DATO,37
+viaje_ini,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,19
+viaje_ini,393157,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,8
+viaje_post,17584177,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Caballito,490
+viaje_post,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,4
+viaje_post,17584177,SIN_DATO,3
+viaje_post,17584177,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,1
+viaje_post,17584178,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,474
+viaje_post,17584178,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,36
+viaje_post,17584178,SIN_DATO,4
+viaje_post,393148,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,438
+viaje_post,393148,JNAMBA172|172 x Ing. Brian|Caballito - Atalaya por Ingeniero Brian: a Atalaya - La Matanza,28
+viaje_post,393148,SIN_DATO,6
+viaje_post,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Caballito,484
+viaje_post,393157,SIN_DATO,7
+viaje_post,393157,JNAMBA172|172 x Barrio Marina|Caballito - Atalaya por Barrio La Marina: a Atalaya - La Matanza,1

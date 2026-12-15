@@ -1,0 +1,114 @@
+unidad,recorrido,categoria,n
+ping,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,22618
+ping,19423558,SIN_DATO,770
+ping,19423558,OTRA_LINEA:111,283
+ping,19423558,OTRA_LINEA:87,191
+ping,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,127
+ping,19423558,OTRA_LINEA:78,3
+ping,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,25134
+ping,19423559,SIN_DATO,759
+ping,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,299
+ping,19423559,OTRA_LINEA:111,297
+ping,19423559,OTRA_LINEA:87,11
+ping,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,51541
+ping,375037,SIN_DATO,2511
+ping,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,412
+ping,375037,OTRA_LINEA:111,251
+ping,375037,OTRA_LINEA:78,19
+ping,375037,OTRA_LINEA:87,17
+ping,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,50724
+ping,375054,SIN_DATO,1663
+ping,375054,OTRA_LINEA:111,470
+ping,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,100
+ping,375054,OTRA_LINEA:87,48
+ping,375054,OTRA_LINEA:78,7
+ping_ini,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,804
+ping_ini,19423558,SIN_DATO,650
+ping_ini,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,96
+ping_ini,19423558,OTRA_LINEA:87,81
+ping_ini,19423558,OTRA_LINEA:111,18
+ping_ini,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,944
+ping_ini,19423559,SIN_DATO,385
+ping_ini,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,225
+ping_ini,19423559,OTRA_LINEA:111,9
+ping_ini,19423559,OTRA_LINEA:87,7
+ping_ini,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,1563
+ping_ini,375037,SIN_DATO,807
+ping_ini,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,335
+ping_ini,375037,OTRA_LINEA:78,5
+ping_ini,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,1534
+ping_ini,375054,SIN_DATO,1093
+ping_ini,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,95
+ping_ini,375054,OTRA_LINEA:87,38
+ping_ini,375054,OTRA_LINEA:111,7
+ping_ini,375054,OTRA_LINEA:78,4
+ping_post,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,21814
+ping_post,19423558,OTRA_LINEA:111,265
+ping_post,19423558,SIN_DATO,120
+ping_post,19423558,OTRA_LINEA:87,110
+ping_post,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,31
+ping_post,19423558,OTRA_LINEA:78,3
+ping_post,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,24190
+ping_post,19423559,SIN_DATO,374
+ping_post,19423559,OTRA_LINEA:111,288
+ping_post,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,74
+ping_post,19423559,OTRA_LINEA:87,4
+ping_post,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,49978
+ping_post,375037,SIN_DATO,1704
+ping_post,375037,OTRA_LINEA:111,251
+ping_post,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,77
+ping_post,375037,OTRA_LINEA:87,17
+ping_post,375037,OTRA_LINEA:78,14
+ping_post,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,49190
+ping_post,375054,SIN_DATO,570
+ping_post,375054,OTRA_LINEA:111,463
+ping_post,375054,OTRA_LINEA:87,10
+ping_post,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,5
+ping_post,375054,OTRA_LINEA:78,3
+viaje,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,296
+viaje,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,33
+viaje,19423558,OTRA_LINEA:87,14
+viaje,19423558,SIN_DATO,7
+viaje,19423558,OTRA_LINEA:111,2
+viaje,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,326
+viaje,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,4
+viaje,19423559,OTRA_LINEA:87,1
+viaje,19423559,SIN_DATO,1
+viaje,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,567
+viaje,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,7
+viaje,375037,SIN_DATO,6
+viaje,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,594
+viaje,375054,SIN_DATO,5
+viaje_ini,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,257
+viaje_ini,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,44
+viaje_ini,19423558,SIN_DATO,33
+viaje_ini,19423558,OTRA_LINEA:87,16
+viaje_ini,19423558,OTRA_LINEA:111,2
+viaje_ini,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,250
+viaje_ini,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,45
+viaje_ini,19423559,SIN_DATO,35
+viaje_ini,19423559,OTRA_LINEA:111,1
+viaje_ini,19423559,OTRA_LINEA:87,1
+viaje_ini,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,427
+viaje_ini,375037,SIN_DATO,77
+viaje_ini,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,75
+viaje_ini,375037,OTRA_LINEA:78,1
+viaje_ini,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,490
+viaje_ini,375054,SIN_DATO,72
+viaje_ini,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,31
+viaje_ini,375054,OTRA_LINEA:87,5
+viaje_ini,375054,OTRA_LINEA:78,1
+viaje_post,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,295
+viaje_post,19423558,OTRA_LINEA:87,26
+viaje_post,19423558,SIN_DATO,24
+viaje_post,19423558,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,4
+viaje_post,19423558,OTRA_LINEA:111,3
+viaje_post,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,326
+viaje_post,19423559,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,3
+viaje_post,19423559,SIN_DATO,2
+viaje_post,19423559,OTRA_LINEA:87,1
+viaje_post,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Panamericana y Ruta 202,567
+viaje_post,375037,SIN_DATO,11
+viaje_post,375037,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,2
+viaje_post,375054,JNAMBA127|127A|Pza. Martin Fierro - colectora Panamericana y Ruta 202: a Pza Martí­n Fierro,594
+viaje_post,375054,SIN_DATO,5

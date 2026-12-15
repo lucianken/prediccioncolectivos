@@ -1,0 +1,39 @@
+unidad,recorrido,categoria,n
+ping,3781539,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,43115
+ping,3781539,SIN_DATO,1314
+ping,3781539,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,142
+ping,3781540,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,43574
+ping,3781540,SIN_DATO,1957
+ping,3781540,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,792
+ping,3781540,OTRA_LINEA:79,308
+ping,3781540,OTRA_LINEA:51,74
+ping_ini,3781539,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,1657
+ping_ini,3781539,SIN_DATO,747
+ping_ini,3781539,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,93
+ping_ini,3781540,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,1648
+ping_ini,3781540,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,554
+ping_ini,3781540,SIN_DATO,281
+ping_ini,3781540,OTRA_LINEA:79,8
+ping_post,3781539,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,41458
+ping_post,3781539,SIN_DATO,567
+ping_post,3781539,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,49
+ping_post,3781540,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,41926
+ping_post,3781540,SIN_DATO,1676
+ping_post,3781540,OTRA_LINEA:79,300
+ping_post,3781540,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,238
+ping_post,3781540,OTRA_LINEA:51,74
+viaje,3781539,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,572
+viaje,3781539,SIN_DATO,4
+viaje,3781540,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,554
+viaje,3781540,OTRA_LINEA:51,5
+viaje_ini,3781539,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,486
+viaje_ini,3781539,SIN_DATO,56
+viaje_ini,3781539,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,34
+viaje_ini,3781540,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,370
+viaje_ini,3781540,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,161
+viaje_ini,3781540,SIN_DATO,26
+viaje_ini,3781540,OTRA_LINEA:79,2
+viaje_post,3781539,JNAMBA074|74|Longchamps - Correo Central: a Longchamps,572
+viaje_post,3781539,SIN_DATO,4
+viaje_post,3781540,JNAMBA074|74|Longchamps - Correo Central: a Correo Central,554
+viaje_post,3781540,OTRA_LINEA:51,5

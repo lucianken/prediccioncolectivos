@@ -1,0 +1,55 @@
+unidad,recorrido,categoria,n
+ping,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,71921
+ping,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,7344
+ping,4176729,SIN_DATO,3660
+ping,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,2594
+ping,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,645
+ping,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,76092
+ping,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,18656
+ping,4176761,SIN_DATO,2299
+ping,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,327
+ping,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,43
+ping_ini,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,2610
+ping_ini,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,1894
+ping_ini,4176729,SIN_DATO,1766
+ping_ini,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,437
+ping_ini,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,284
+ping_ini,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,3860
+ping_ini,4176761,SIN_DATO,1509
+ping_ini,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,1149
+ping_ini,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,30
+ping_ini,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,5
+ping_post,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,69311
+ping_post,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,7060
+ping_post,4176729,SIN_DATO,1894
+ping_post,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,700
+ping_post,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,208
+ping_post,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,72232
+ping_post,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,17507
+ping_post,4176761,SIN_DATO,790
+ping_post,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,297
+ping_post,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,38
+viaje,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,1384
+viaje,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,174
+viaje,4176729,SIN_DATO,9
+viaje,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,6
+viaje,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,2
+viaje,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,1190
+viaje,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,301
+viaje,4176761,SIN_DATO,5
+viaje_ini,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,742
+viaje_ini,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,518
+viaje_ini,4176729,SIN_DATO,123
+viaje_ini,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,112
+viaje_ini,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,80
+viaje_ini,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,1043
+viaje_ini,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,276
+viaje_ini,4176761,SIN_DATO,163
+viaje_ini,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,11
+viaje_ini,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,3
+viaje_post,4176729,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Pza. Constitución,1385
+viaje_post,4176729,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Est. Avellaneda,174
+viaje_post,4176729,SIN_DATO,16
+viaje_post,4176761,JCCABA065|65A|Pza. Constitución - Est. Belgrano: a Bcas. de Belgrano,1189
+viaje_post,4176761,JCCABA065|65B|Est. Avellaneda - Est. Mitre: a Bcas. de Belgrano,300
+viaje_post,4176761,SIN_DATO,7

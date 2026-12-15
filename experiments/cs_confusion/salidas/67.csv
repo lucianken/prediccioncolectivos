@@ -1,0 +1,37 @@
+unidad,recorrido,categoria,n
+ping,4170557,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,99313
+ping,4170557,SIN_DATO,2813
+ping,4170557,JNAMBA067|67|Por Viaducto Carranza: a Munro,107
+ping,4174207,JNAMBA067|67|Por Viaducto Carranza: a Munro,93440
+ping,4174207,SIN_DATO,7991
+ping,4174207,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,183
+ping_ini,4170557,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,5351
+ping_ini,4170557,SIN_DATO,993
+ping_ini,4170557,JNAMBA067|67|Por Viaducto Carranza: a Munro,80
+ping_ini,4174207,JNAMBA067|67|Por Viaducto Carranza: a Munro,3537
+ping_ini,4174207,SIN_DATO,2982
+ping_ini,4174207,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,79
+ping_post,4170557,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,93962
+ping_post,4170557,SIN_DATO,1820
+ping_post,4170557,JNAMBA067|67|Por Viaducto Carranza: a Munro,27
+ping_post,4174207,JNAMBA067|67|Por Viaducto Carranza: a Munro,89903
+ping_post,4174207,SIN_DATO,5009
+ping_post,4174207,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,104
+viaje,4170557,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,1471
+viaje,4170557,SIN_DATO,17
+viaje,4170557,JNAMBA067|67|Por Viaducto Carranza: a Munro,1
+viaje,4174207,JNAMBA067|67|Por Viaducto Carranza: a Munro,1469
+viaje,4174207,SIN_DATO,22
+viaje,4174207,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,3
+viaje_ini,4170557,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,1384
+viaje_ini,4170557,SIN_DATO,79
+viaje_ini,4170557,JNAMBA067|67|Por Viaducto Carranza: a Munro,26
+viaje_ini,4174207,JNAMBA067|67|Por Viaducto Carranza: a Munro,1186
+viaje_ini,4174207,SIN_DATO,277
+viaje_ini,4174207,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,31
+viaje_post,4170557,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,1466
+viaje_post,4170557,SIN_DATO,20
+viaje_post,4170557,JNAMBA067|67|Por Viaducto Carranza: a Munro,3
+viaje_post,4174207,JNAMBA067|67|Por Viaducto Carranza: a Munro,1469
+viaje_post,4174207,SIN_DATO,23
+viaje_post,4174207,JNAMBA067|67|Por Viaducto Carranza: a Hospital Rawson,2

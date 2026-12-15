@@ -1,0 +1,494 @@
+##### TERMINAL_M 1000 EXT_TIE_M 100
+viajes nuevos 22627; viajes de verdad_39 sin par (coche, t_ini, t_fin) 124559 de 145708
+usables que empatan: 16391
+viajes cuyo recorrido cambia, old -> new: 0.1048; old -> noext: 0.0002
+
+## todos: n 16391
+[old] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.8582
+[noext] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.8583
+[new] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.9160
+  CS=39A (n 3395): ex post acierta old 0.9779 | noext 0.9785 | new 0.9552; de los ex post=39A (n 4775, 4776, 4036), CS coincide old 0.6953 | noext 0.6956 | new 0.8035
+  CS=39B (n 5477): ex post acierta old 0.9377 | noext 0.9377 | new 0.9178; de los ex post=39B (n 5600, 5601, 5130), CS coincide old 0.9171 | noext 0.9170 | new 0.9799
+  CS=39C (n 5792): ex post acierta old 0.9672 | noext 0.9672 | new 0.9411; de los ex post=39C (n 6006, 6006, 5503), CS coincide old 0.9327 | noext 0.9327 | new 0.9906
+  CS=39D (n 962): ex post acierta old 0.0073 | noext 0.0073 | new 0.6455; de los ex post=39D (n 7, 7, 746), CS coincide old 1.0000 | noext 1.0000 | new 0.8324
+  CS=39E (n 363): ex post acierta old 0.0000 | noext 0.0000 | new 0.8788; de los ex post=39E (n 0, 0, 471), CS coincide old nan | noext nan | new 0.6773
+  CS=39F (n 402): ex post acierta old 0.0025 | noext 0.0025 | new 0.8781; de los ex post=39F (n 1, 1, 505), CS coincide old 1.0000 | noext 1.0000 | new 0.6990
+matriz [old] (filas CS, columnas ex post):
+c_old      39A   39B   39C  39D  39F
+ramal_cs                            
+39A       3320    67     6    0    0
+39B        337  5136     4    0    0
+39C        189     1  5602    0    0
+39D        907    48     0    7    0
+39E         15   348     0    0    0
+39F          7     0   394    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new      39A   39B   39C  39D  39E  39F
+ramal_cs                                 
+39A       3243    60     6   79    7    0
+39B        317  5027     4   20  109    0
+39C        179     1  5451   10    0  151
+39D        292    13     0  621   36    0
+39E          4    29     0   10  319    1
+39F          1     0    42    6    0  353
+
+## mapa de foto: n 11869
+[old] ramal base (D/E/F como A/B/C): 0.9625; ramal A-F: 0.8579
+[noext] ramal base (D/E/F como A/B/C): 0.9626; ramal A-F: 0.8581
+[new] ramal base (D/E/F como A/B/C): 0.9626; ramal A-F: 0.9195
+  CS=39A (n 2544): ex post acierta old 0.9756 | noext 0.9764 | new 0.9528; de los ex post=39A (n 3491, 3492, 2936), CS coincide old 0.7110 | noext 0.7113 | new 0.8256
+  CS=39B (n 3942): ex post acierta old 0.9434 | noext 0.9434 | new 0.9216; de los ex post=39B (n 4089, 4090, 3716), CS coincide old 0.9095 | noext 0.9093 | new 0.9777
+  CS=39C (n 4092): ex post acierta old 0.9717 | noext 0.9717 | new 0.9426; de los ex post=39C (n 4281, 4281, 3893), CS coincide old 0.9288 | noext 0.9288 | new 0.9908
+  CS=39D (n 704): ex post acierta old 0.0085 | noext 0.0085 | new 0.6761; de los ex post=39D (n 6, 6, 562), CS coincide old 1.0000 | noext 1.0000 | new 0.8470
+  CS=39E (n 286): ex post acierta old 0.0000 | noext 0.0000 | new 0.8916; de los ex post=39E (n 0, 0, 374), CS coincide old nan | noext nan | new 0.6818
+  CS=39F (n 301): ex post acierta old 0.0000 | noext 0.0000 | new 0.8937; de los ex post=39F (n 0, 0, 388), CS coincide old nan | noext nan | new 0.6933
+matriz [old] (filas CS, columnas ex post):
+c_old      39A   39B   39C  39D
+ramal_cs                       
+39A       2482    56     4    0
+39B        221  3719     2    0
+39C        116     0  3976    0
+39D        663    35     0    6
+39E          7   279     0    0
+39F          2     0   299    0
+matriz [new] (filas CS, columnas ex post):
+c_new      39A   39B   39C  39D  39E  39F
+ramal_cs                                 
+39A       2424    50     4   60    6    0
+39B        208  3633     2   13   86    0
+39C        108     0  3857    8    0  119
+39D        192     9     0  476   27    0
+39E          3    24     0    4  255    0
+39F          1     0    30    1    0  269
+
+## mapa inferido: n 4522
+[old] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.8587
+[noext] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.8587
+[new] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.9067
+  CS=39A (n 851): ex post acierta old 0.9847 | noext 0.9847 | new 0.9624; de los ex post=39A (n 1284, 1284, 1100), CS coincide old 0.6526 | noext 0.6526 | new 0.7445
+  CS=39B (n 1535): ex post acierta old 0.9231 | noext 0.9231 | new 0.9081; de los ex post=39B (n 1511, 1511, 1414), CS coincide old 0.9378 | noext 0.9378 | new 0.9859
+  CS=39C (n 1700): ex post acierta old 0.9565 | noext 0.9565 | new 0.9376; de los ex post=39C (n 1725, 1725, 1610), CS coincide old 0.9426 | noext 0.9426 | new 0.9901
+  CS=39D (n 258): ex post acierta old 0.0039 | noext 0.0039 | new 0.5620; de los ex post=39D (n 1, 1, 184), CS coincide old 1.0000 | noext 1.0000 | new 0.7880
+  CS=39E (n 77): ex post acierta old 0.0000 | noext 0.0000 | new 0.8312; de los ex post=39E (n 0, 0, 97), CS coincide old nan | noext nan | new 0.6598
+  CS=39F (n 101): ex post acierta old 0.0099 | noext 0.0099 | new 0.8317; de los ex post=39F (n 1, 1, 117), CS coincide old 1.0000 | noext 1.0000 | new 0.7179
+matriz [old] (filas CS, columnas ex post):
+c_old     39A   39B   39C  39D  39F
+ramal_cs                           
+39A       838    11     2    0    0
+39B       116  1417     2    0    0
+39C        73     1  1626    0    0
+39D       244    13     0    1    0
+39E         8    69     0    0    0
+39F         5     0    95    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new     39A   39B   39C  39D  39E  39F
+ramal_cs                                
+39A       819    10     2   19    1    0
+39B       109  1394     2    7   23    0
+39C        71     1  1594    2    0   32
+39D       100     4     0  145    9    0
+39E         1     5     0    6   64    1
+39F         0     0    12    5    0   84
+
+
+## 34/39/132: viajes que cambian 1149
+cls                  genuino  indistinguible  mixto  sin_referencia   All
+cat                                                                      
+A_ambos_extremos         691              49      0             105   845
+B_un_extremo             154              33      5              18   210
+C_ningun_extremo           2               9      0               6    17
+D_extremo_ya_en_old       39              13      0              25    77
+All                      886             104      5             154  1149
+
+## resto: viajes que cambian 3244
+cls                  espurio  genuino  indistinguible  mixto  sin_referencia  sin_terna   All
+cat                                                                                          
+A_ambos_extremos         127       25             121     97             327        337  1034
+B_un_extremo             149      122             284    244             369         69  1237
+C_ningun_extremo          37       47              59     79              60         14   296
+D_extremo_ya_en_old      185       35             118     25              91         55   509
+old_vacio                  0        0               0      0             157         11   168
+All                      498      229             582    445            1004        486  3244
+
+resto por lÃ­nea y clase (viajes):
+cls   espurio  genuino  indistinguible  mixto  sin_referencia  sin_terna  total
+line                                                                           
+28         76       23             112    131             258          3    603
+151         0        0               0      0               0        468    468
+57          6        9               5     58             213          1    292
+118         1        5             255      1               0          2    264
+194         0        8              93     89               0          1    191
+182        11        0               8      1             143          1    164
+164        32        0               0      0             113          0    145
+21         23       75               4     17              21          0    140
+60         14       12              29      2              81          0    138
+96         15        1               0     56              17          0     89
+180        70        2               0      2               2          0     76
+31         68        5               0      0               1          0     74
+195        34        0              27      0               0          1     62
+160         0        0               0      3              44          0     47
+42          0        0              42      0               3          0     45
+166        15        0               0     29               0          0     44
+86          0        0               0     17              22          0     39
+87          0       38               0      1               0          0     39
+197        17        1               0      7               4          1     30
+129        30        0               0      0               0          0     30
+168         0       16               0     13               0          0     29
+105        27        0               0      0               0          0     27
+101         0        0               0      0              26          0     26
+59          0       16               0      0               1          0     17
+92          0        1               0      6               2          3     12
+126         8        1               0      0               2          1     12
+93         11        0               0      0               0          0     11
+80         11        0               0      0               0          0     11
+8           3        5               0      1               0          0      9
+98          1        2               1      5               0          0      9
+
+viajes por categoria, todos:
+cat
+sin_cambio             122736
+A_ambos_extremos         1879
+B_un_extremo             1447
+D_extremo_ya_en_old       586
+C_ningun_extremo          313
+old_vacio                 168
+
+sin 34/39/132:
+cat
+sin_cambio             118148
+B_un_extremo             1237
+A_ambos_extremos         1034
+D_extremo_ya_en_old       509
+C_ningun_extremo          296
+old_vacio                 168
+
+
+##### TERMINAL_M 1500 EXT_TIE_M 100
+viajes nuevos 22627; viajes de verdad_39 sin par (coche, t_ini, t_fin) 124559 de 145708
+usables que empatan: 16391
+viajes cuyo recorrido cambia, old -> new: 0.1095; old -> noext: 0.0002
+
+## todos: n 16391
+[old] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.8582
+[noext] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.8583
+[new] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.9145
+  CS=39A (n 3395): ex post acierta old 0.9779 | noext 0.9785 | new 0.9520; de los ex post=39A (n 4775, 4776, 4006), CS coincide old 0.6953 | noext 0.6956 | new 0.8068
+  CS=39B (n 5477): ex post acierta old 0.9377 | noext 0.9377 | new 0.9144; de los ex post=39B (n 5600, 5601, 5108), CS coincide old 0.9171 | noext 0.9170 | new 0.9804
+  CS=39C (n 5792): ex post acierta old 0.9672 | noext 0.9672 | new 0.9378; de los ex post=39C (n 6006, 6006, 5478), CS coincide old 0.9327 | noext 0.9327 | new 0.9916
+  CS=39D (n 962): ex post acierta old 0.0073 | noext 0.0073 | new 0.6642; de los ex post=39D (n 7, 7, 776), CS coincide old 1.0000 | noext 1.0000 | new 0.8235
+  CS=39E (n 363): ex post acierta old 0.0000 | noext 0.0000 | new 0.8815; de los ex post=39E (n 0, 0, 493), CS coincide old nan | noext nan | new 0.6491
+  CS=39F (n 402): ex post acierta old 0.0025 | noext 0.0025 | new 0.8905; de los ex post=39F (n 1, 1, 530), CS coincide old 1.0000 | noext 1.0000 | new 0.6755
+matriz [old] (filas CS, columnas ex post):
+c_old      39A   39B   39C  39D  39F
+ramal_cs                            
+39A       3320    67     6    0    0
+39B        337  5136     4    0    0
+39C        189     1  5602    0    0
+39D        907    48     0    7    0
+39E         15   348     0    0    0
+39F          7     0   394    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new      39A   39B   39C  39D  39E  39F
+ramal_cs                                 
+39A       3232    60     6   90    7    0
+39B        317  5008     3   20  128    1
+39C        178     1  5432   11    0  170
+39D        274    11     0  639   38    0
+39E          4    28     0   10  320    1
+39F          1     0    37    6    0  358
+
+## mapa de foto: n 11869
+[old] ramal base (D/E/F como A/B/C): 0.9625; ramal A-F: 0.8579
+[noext] ramal base (D/E/F como A/B/C): 0.9626; ramal A-F: 0.8581
+[new] ramal base (D/E/F como A/B/C): 0.9626; ramal A-F: 0.9187
+  CS=39A (n 2544): ex post acierta old 0.9756 | noext 0.9764 | new 0.9501; de los ex post=39A (n 3491, 3492, 2916), CS coincide old 0.7110 | noext 0.7113 | new 0.8289
+  CS=39B (n 3942): ex post acierta old 0.9434 | noext 0.9434 | new 0.9191; de los ex post=39B (n 4089, 4090, 3703), CS coincide old 0.9095 | noext 0.9093 | new 0.9784
+  CS=39C (n 4092): ex post acierta old 0.9717 | noext 0.9717 | new 0.9399; de los ex post=39C (n 4281, 4281, 3877), CS coincide old 0.9288 | noext 0.9288 | new 0.9920
+  CS=39D (n 704): ex post acierta old 0.0085 | noext 0.0085 | new 0.6946; de los ex post=39D (n 6, 6, 582), CS coincide old 1.0000 | noext 1.0000 | new 0.8402
+  CS=39E (n 286): ex post acierta old 0.0000 | noext 0.0000 | new 0.8951; de los ex post=39E (n 0, 0, 387), CS coincide old nan | noext nan | new 0.6615
+  CS=39F (n 301): ex post acierta old 0.0000 | noext 0.0000 | new 0.9070; de los ex post=39F (n 0, 0, 404), CS coincide old nan | noext nan | new 0.6757
+matriz [old] (filas CS, columnas ex post):
+c_old      39A   39B   39C  39D
+ramal_cs                       
+39A       2482    56     4    0
+39B        221  3719     2    0
+39C        116     0  3976    0
+39D        663    35     0    6
+39E          7   279     0    0
+39F          2     0   299    0
+matriz [new] (filas CS, columnas ex post):
+c_new      39A   39B   39C  39D  39E  39F
+ramal_cs                                 
+39A       2417    50     4   67    6    0
+39B        208  3623     1   13   96    1
+39C        108     0  3846    8    0  130
+39D        179     7     0  489   29    0
+39E          3    23     0    4  256    0
+39F          1     0    26    1    0  273
+
+## mapa inferido: n 4522
+[old] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.8587
+[noext] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.8587
+[new] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.9034
+  CS=39A (n 851): ex post acierta old 0.9847 | noext 0.9847 | new 0.9577; de los ex post=39A (n 1284, 1284, 1090), CS coincide old 0.6526 | noext 0.6526 | new 0.7477
+  CS=39B (n 1535): ex post acierta old 0.9231 | noext 0.9231 | new 0.9023; de los ex post=39B (n 1511, 1511, 1405), CS coincide old 0.9378 | noext 0.9378 | new 0.9858
+  CS=39C (n 1700): ex post acierta old 0.9565 | noext 0.9565 | new 0.9329; de los ex post=39C (n 1725, 1725, 1601), CS coincide old 0.9426 | noext 0.9426 | new 0.9906
+  CS=39D (n 258): ex post acierta old 0.0039 | noext 0.0039 | new 0.5814; de los ex post=39D (n 1, 1, 194), CS coincide old 1.0000 | noext 1.0000 | new 0.7732
+  CS=39E (n 77): ex post acierta old 0.0000 | noext 0.0000 | new 0.8312; de los ex post=39E (n 0, 0, 106), CS coincide old nan | noext nan | new 0.6038
+  CS=39F (n 101): ex post acierta old 0.0099 | noext 0.0099 | new 0.8416; de los ex post=39F (n 1, 1, 126), CS coincide old 1.0000 | noext 1.0000 | new 0.6746
+matriz [old] (filas CS, columnas ex post):
+c_old     39A   39B   39C  39D  39F
+ramal_cs                           
+39A       838    11     2    0    0
+39B       116  1417     2    0    0
+39C        73     1  1626    0    0
+39D       244    13     0    1    0
+39E         8    69     0    0    0
+39F         5     0    95    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new     39A   39B   39C  39D  39E  39F
+ramal_cs                                
+39A       815    10     2   23    1    0
+39B       109  1385     2    7   32    0
+39C        70     1  1586    3    0   40
+39D        95     4     0  150    9    0
+39E         1     5     0    6   64    1
+39F         0     0    11    5    0   85
+
+
+## 34/39/132: viajes que cambian 1222
+cls                  espurio  genuino  indistinguible  sin_referencia   All
+cat                                                                        
+A_ambos_extremos           0      723              49             108   880
+B_un_extremo               5      169              33              19   226
+C_ningun_extremo           1        4              12               8    25
+D_extremo_ya_en_old        0       49              14              28    91
+All                        6      945             108             163  1222
+
+## resto: viajes que cambian 3577
+cls                  espurio  genuino  indistinguible  mixto  sin_referencia  sin_terna   All
+cat                                                                                          
+A_ambos_extremos         145       26             127     96             333        344  1071
+B_un_extremo             135      146             280    261             410         70  1302
+C_ningun_extremo          45       70              76    104              86         17   398
+D_extremo_ya_en_old      219       42             160     36              98         83   638
+old_vacio                  0        0               0      0             157         11   168
+All                      544      284             643    497            1084        525  3577
+
+resto por lÃ­nea y clase (viajes):
+cls   espurio  genuino  indistinguible  mixto  sin_referencia  sin_terna  total
+line                                                                           
+28         60       27             144    151             269          3    654
+151         0        0               0      0               0        505    505
+57          6        5               5     84             239          1    340
+118         1        5             246      1               0          2    255
+194         0        8             112     99               0          1    220
+182        11        0               8      1             143          2    165
+60         17       18              37      3              90          0    165
+21         25       86               6     18              21          0    156
+164        32        0               0      0             124          0    156
+180       113        2               0      2               2          0    119
+96         17       29               0     33              20          0     99
+31         68        5               0      0               1          0     74
+195        35        0              27      0               0          1     63
+42          0        0              50      0               3          0     53
+160         1        0               0      3              44          0     48
+86          0        0               0     21              25          0     46
+87          0       45               0      0               0          0     45
+166        14        0               0     30               0          0     44
+197        20        1               0     11               4          1     37
+129        30        0               0      0               0          0     30
+168         0       16               0     13               0          0     29
+136         0        0               0     11              18          0     29
+105        27        0               0      0               0          0     27
+101         0        0               0      0              26          0     26
+59          0       17               0      0               1          0     18
+92          0        1               0      6               2          3     12
+80         11        0               0      0               1          0     12
+126         8        1               0      0               2          1     12
+93         11        0               0      0               0          0     11
+8           3        6               0      1               0          0     10
+
+viajes por categoria, todos:
+cat
+sin_cambio             122330
+A_ambos_extremos         1951
+B_un_extremo             1528
+D_extremo_ya_en_old       729
+C_ningun_extremo          423
+old_vacio                 168
+
+sin 34/39/132:
+cat
+sin_cambio             117815
+B_un_extremo             1302
+A_ambos_extremos         1071
+D_extremo_ya_en_old       638
+C_ningun_extremo          398
+old_vacio                 168
+
+
+##### TERMINAL_M 2500 EXT_TIE_M 100
+viajes nuevos 22627; viajes de verdad_39 sin par (coche, t_ini, t_fin) 124559 de 145708
+usables que empatan: 16391
+viajes cuyo recorrido cambia, old -> new: 0.1289; old -> noext: 0.0002
+
+## todos: n 16391
+[old] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.8582
+[noext] ramal base (D/E/F como A/B/C): 0.9588; ramal A-F: 0.8583
+[new] ramal base (D/E/F como A/B/C): 0.9581; ramal A-F: 0.9238
+  CS=39A (n 3395): ex post acierta old 0.9779 | noext 0.9785 | new 0.9467; de los ex post=39A (n 4775, 4776, 3776), CS coincide old 0.6953 | noext 0.6956 | new 0.8512
+  CS=39B (n 5477): ex post acierta old 0.9377 | noext 0.9377 | new 0.9109; de los ex post=39B (n 5600, 5601, 5077), CS coincide old 0.9171 | noext 0.9170 | new 0.9827
+  CS=39C (n 5792): ex post acierta old 0.9672 | noext 0.9672 | new 0.9316; de los ex post=39C (n 6006, 6006, 5430), CS coincide old 0.9327 | noext 0.9327 | new 0.9937
+  CS=39D (n 962): ex post acierta old 0.0073 | noext 0.0073 | new 0.8763; de los ex post=39D (n 7, 7, 1007), CS coincide old 1.0000 | noext 1.0000 | new 0.8371
+  CS=39E (n 363): ex post acierta old 0.0000 | noext 0.0000 | new 0.9091; de los ex post=39E (n 0, 0, 533), CS coincide old nan | noext nan | new 0.6191
+  CS=39F (n 402): ex post acierta old 0.0025 | noext 0.0025 | new 0.9204; de los ex post=39F (n 1, 1, 568), CS coincide old 1.0000 | noext 1.0000 | new 0.6514
+matriz [old] (filas CS, columnas ex post):
+c_old      39A   39B   39C  39D  39F
+ramal_cs                            
+39A       3320    67     6    0    0
+39B        337  5136     4    0    0
+39C        189     1  5602    0    0
+39D        907    48     0    7    0
+39E         15   348     0    0    0
+39F          7     0   394    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new      39A   39B   39C  39D  39E  39F
+ramal_cs                                 
+39A       3214    58     6  108    9    0
+39B        312  4989     3   26  146    1
+39C        176    11  5396   13    0  196
+39D         70     1     0  843   48    0
+39E          3    18     0   11  330    1
+39F          1     0    25    6    0  370
+
+## mapa de foto: n 11869
+[old] ramal base (D/E/F como A/B/C): 0.9625; ramal A-F: 0.8579
+[noext] ramal base (D/E/F como A/B/C): 0.9626; ramal A-F: 0.8581
+[new] ramal base (D/E/F como A/B/C): 0.9618; ramal A-F: 0.9287
+  CS=39A (n 2544): ex post acierta old 0.9756 | noext 0.9764 | new 0.9458; de los ex post=39A (n 3491, 3492, 2757), CS coincide old 0.7110 | noext 0.7113 | new 0.8727
+  CS=39B (n 3942): ex post acierta old 0.9434 | noext 0.9434 | new 0.9173; de los ex post=39B (n 4089, 4090, 3689), CS coincide old 0.9095 | noext 0.9093 | new 0.9802
+  CS=39C (n 4092): ex post acierta old 0.9717 | noext 0.9717 | new 0.9348; de los ex post=39C (n 4281, 4281, 3848), CS coincide old 0.9288 | noext 0.9288 | new 0.9940
+  CS=39D (n 704): ex post acierta old 0.0085 | noext 0.0085 | new 0.8963; de los ex post=39D (n 6, 6, 741), CS coincide old 1.0000 | noext 1.0000 | new 0.8516
+  CS=39E (n 286): ex post acierta old 0.0000 | noext 0.0000 | new 0.9231; de los ex post=39E (n 0, 0, 410), CS coincide old nan | noext nan | new 0.6439
+  CS=39F (n 301): ex post acierta old 0.0000 | noext 0.0000 | new 0.9336; de los ex post=39F (n 0, 0, 424), CS coincide old nan | noext nan | new 0.6627
+matriz [old] (filas CS, columnas ex post):
+c_old      39A   39B   39C  39D
+ramal_cs                       
+39A       2482    56     4    0
+39B        221  3719     2    0
+39C        116     0  3976    0
+39D        663    35     0    6
+39E          7   279     0    0
+39F          2     0   299    0
+matriz [new] (filas CS, columnas ex post):
+c_new      39A   39B   39C  39D  39E  39F
+ramal_cs                                 
+39A       2406    49     4   78    7    0
+39B        205  3616     1   16  103    1
+39C        106     9  3825   10    0  142
+39D         37     0     0  631   36    0
+39E          2    15     0    5  264    0
+39F          1     0    18    1    0  281
+
+## mapa inferido: n 4522
+[old] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.8587
+[noext] ramal base (D/E/F como A/B/C): 0.9489; ramal A-F: 0.8587
+[new] ramal base (D/E/F como A/B/C): 0.9485; ramal A-F: 0.9109
+  CS=39A (n 851): ex post acierta old 0.9847 | noext 0.9847 | new 0.9495; de los ex post=39A (n 1284, 1284, 1019), CS coincide old 0.6526 | noext 0.6526 | new 0.7929
+  CS=39B (n 1535): ex post acierta old 0.9231 | noext 0.9231 | new 0.8945; de los ex post=39B (n 1511, 1511, 1388), CS coincide old 0.9378 | noext 0.9378 | new 0.9892
+  CS=39C (n 1700): ex post acierta old 0.9565 | noext 0.9565 | new 0.9241; de los ex post=39C (n 1725, 1725, 1582), CS coincide old 0.9426 | noext 0.9426 | new 0.9930
+  CS=39D (n 258): ex post acierta old 0.0039 | noext 0.0039 | new 0.8217; de los ex post=39D (n 1, 1, 266), CS coincide old 1.0000 | noext 1.0000 | new 0.7970
+  CS=39E (n 77): ex post acierta old 0.0000 | noext 0.0000 | new 0.8571; de los ex post=39E (n 0, 0, 123), CS coincide old nan | noext nan | new 0.5366
+  CS=39F (n 101): ex post acierta old 0.0099 | noext 0.0099 | new 0.8812; de los ex post=39F (n 1, 1, 144), CS coincide old 1.0000 | noext 1.0000 | new 0.6181
+matriz [old] (filas CS, columnas ex post):
+c_old     39A   39B   39C  39D  39F
+ramal_cs                           
+39A       838    11     2    0    0
+39B       116  1417     2    0    0
+39C        73     1  1626    0    0
+39D       244    13     0    1    0
+39E         8    69     0    0    0
+39F         5     0    95    0    1
+matriz [new] (filas CS, columnas ex post):
+c_new     39A   39B   39C  39D  39E  39F
+ramal_cs                                
+39A       808     9     2   30    2    0
+39B       107  1373     2   10   43    0
+39C        70     2  1571    3    0   54
+39D        33     1     0  212   12    0
+39E         1     3     0    6   66    1
+39F         0     0     7    5    0   89
+
+
+## 34/39/132: viajes que cambian 1277
+cls                  espurio  genuino  indistinguible  sin_referencia   All
+cat                                                                        
+A_ambos_extremos           0      724              49             112   885
+B_un_extremo               5      169              33              19   226
+C_ningun_extremo           2        7              12              14    35
+D_extremo_ya_en_old        1       65              15              50   131
+All                        8      965             109             195  1277
+
+## resto: viajes que cambian 3688
+cls                  espurio  genuino  indistinguible  mixto  sin_referencia  sin_terna   All
+cat                                                                                          
+A_ambos_extremos         130       36             128     96             354        371  1115
+B_un_extremo             148      131              49    219             454         80  1081
+C_ningun_extremo         105      105             113    103             144         32   602
+D_extremo_ya_en_old      191       53             182     42             153        101   722
+old_vacio                  0        0               0      0             157         11   168
+All                      574      325             472    460            1262        595  3688
+
+resto por lÃ­nea y clase (viajes):
+cls   espurio  genuino  indistinguible  mixto  sin_referencia  sin_terna  total
+line                                                                           
+28         79       27             144    134             269          3    656
+151         0        0               0      0               0        567    567
+57          6       20               5     86             280          1    398
+194         0       10             115    113               0          1    239
+60         23       25              51      5              97          0    201
+182        27        0               8      1             144          9    189
+21         25       90              13     19              21          0    168
+164        32        0               0      0             127          0    159
+180        58        2               0      2              69          0    131
+96         16       53               0      9              28          0    106
+42          0        0              87      0               3          0     90
+31         68        5               0      0               1          0     74
+160        15        0               0      2              49          0     66
+195        37        0              27      0               0          1     65
+136         0        0               0      0              55          0     55
+86          0        0               0     25              25          0     50
+166        13        0               0     31               0          0     44
+197        32        1               0      0               4          1     38
+87         10       23               0      0               0          0     33
+168         0       16               0     15               0          0     31
+129        30        0               0      0               0          0     30
+105        27        0               0      0               0          0     27
+101         0        0               0      0              26          0     26
+118         2        5              14      0               0          2     23
+59          0       19               0      0               1          0     20
+92          5        1               0      6               2          3     17
+8           3       11               0      1               0          1     16
+143         0        0               0      0              16          0     16
+126         9        1               0      0               2          1     13
+80         11        0               0      0               1          0     12
+
+viajes por categoria, todos:
+cat
+sin_cambio             122164
+A_ambos_extremos         2000
+B_un_extremo             1307
+D_extremo_ya_en_old       853
+C_ningun_extremo          637
+old_vacio                 168
+
+sin 34/39/132:
+cat
+sin_cambio             117704
+A_ambos_extremos         1115
+B_un_extremo             1081
+D_extremo_ya_en_old       722
+C_ningun_extremo          602
+old_vacio                 168
+

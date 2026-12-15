@@ -1,0 +1,158 @@
+unidad,recorrido,categoria,n
+ping,14176475,JNAMBA029|29A|La Boca - Olivos: a La Boca,58864
+ping,14176475,SIN_DATO,3005
+ping,14176475,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,818
+ping,14176475,JNAMBA029|29A|La Boca - Olivos: a Olivos,413
+ping,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,309
+ping,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,1
+ping,14176482,JNAMBA029|29A|La Boca - Olivos: a Olivos,51564
+ping,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,18852
+ping,14176482,SIN_DATO,3495
+ping,14176482,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,2922
+ping,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,70
+ping,14176482,JNAMBA029|29A|La Boca - Olivos: a La Boca,69
+ping,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,844
+ping,20293314,SIN_DATO,78
+ping,20293314,JNAMBA029|29A|La Boca - Olivos: a La Boca,65
+ping,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,2
+ping,374187,JNAMBA029|29A|La Boca - Olivos: a La Boca,12578
+ping,374187,SIN_DATO,582
+ping,374187,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,74
+ping,374187,JNAMBA029|29A|La Boca - Olivos: a Olivos,63
+ping,374187,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,13
+ping,374234,JNAMBA029|29A|La Boca - Olivos: a Olivos,15987
+ping,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,11625
+ping,374234,SIN_DATO,1015
+ping,374234,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,823
+ping,374234,JNAMBA029|29A|La Boca - Olivos: a La Boca,11
+ping,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,2
+ping,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,26928
+ping,374239,SIN_DATO,1057
+ping,374239,JNAMBA029|29A|La Boca - Olivos: a La Boca,166
+ping,374239,JNAMBA029|29A|La Boca - Olivos: a Olivos,26
+ping,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,22
+ping_ini,14176475,JNAMBA029|29A|La Boca - Olivos: a La Boca,1891
+ping_ini,14176475,SIN_DATO,1685
+ping_ini,14176475,JNAMBA029|29A|La Boca - Olivos: a Olivos,204
+ping_ini,14176475,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,90
+ping_ini,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,1
+ping_ini,14176482,SIN_DATO,2011
+ping_ini,14176482,JNAMBA029|29A|La Boca - Olivos: a Olivos,1589
+ping_ini,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,750
+ping_ini,14176482,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,102
+ping_ini,14176482,JNAMBA029|29A|La Boca - Olivos: a La Boca,50
+ping_ini,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,39
+ping_ini,20293314,SIN_DATO,55
+ping_ini,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,47
+ping_ini,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,2
+ping_ini,20293314,JNAMBA029|29A|La Boca - Olivos: a La Boca,1
+ping_ini,374187,JNAMBA029|29A|La Boca - Olivos: a La Boca,369
+ping_ini,374187,SIN_DATO,355
+ping_ini,374187,JNAMBA029|29A|La Boca - Olivos: a Olivos,38
+ping_ini,374234,SIN_DATO,726
+ping_ini,374234,JNAMBA029|29A|La Boca - Olivos: a Olivos,635
+ping_ini,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,277
+ping_ini,374234,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,41
+ping_ini,374234,JNAMBA029|29A|La Boca - Olivos: a La Boca,11
+ping_ini,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,2
+ping_ini,374239,SIN_DATO,823
+ping_ini,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,683
+ping_ini,374239,JNAMBA029|29A|La Boca - Olivos: a La Boca,57
+ping_ini,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,16
+ping_ini,374239,JNAMBA029|29A|La Boca - Olivos: a Olivos,11
+ping_post,14176475,JNAMBA029|29A|La Boca - Olivos: a La Boca,56973
+ping_post,14176475,SIN_DATO,1320
+ping_post,14176475,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,728
+ping_post,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,309
+ping_post,14176475,JNAMBA029|29A|La Boca - Olivos: a Olivos,209
+ping_post,14176482,JNAMBA029|29A|La Boca - Olivos: a Olivos,49975
+ping_post,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,18102
+ping_post,14176482,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,2820
+ping_post,14176482,SIN_DATO,1484
+ping_post,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,31
+ping_post,14176482,JNAMBA029|29A|La Boca - Olivos: a La Boca,19
+ping_post,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,797
+ping_post,20293314,JNAMBA029|29A|La Boca - Olivos: a La Boca,64
+ping_post,20293314,SIN_DATO,23
+ping_post,374187,JNAMBA029|29A|La Boca - Olivos: a La Boca,12209
+ping_post,374187,SIN_DATO,227
+ping_post,374187,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,74
+ping_post,374187,JNAMBA029|29A|La Boca - Olivos: a Olivos,25
+ping_post,374187,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,13
+ping_post,374234,JNAMBA029|29A|La Boca - Olivos: a Olivos,15352
+ping_post,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,11348
+ping_post,374234,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,782
+ping_post,374234,SIN_DATO,289
+ping_post,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,26245
+ping_post,374239,SIN_DATO,234
+ping_post,374239,JNAMBA029|29A|La Boca - Olivos: a La Boca,109
+ping_post,374239,JNAMBA029|29A|La Boca - Olivos: a Olivos,15
+ping_post,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,6
+viaje,14176475,JNAMBA029|29A|La Boca - Olivos: a La Boca,850
+viaje,14176475,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,24
+viaje,14176475,SIN_DATO,7
+viaje,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,4
+viaje,14176475,JNAMBA029|29A|La Boca - Olivos: a Olivos,2
+viaje,14176482,JNAMBA029|29A|La Boca - Olivos: a Olivos,689
+viaje,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,325
+viaje,14176482,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,36
+viaje,14176482,SIN_DATO,9
+viaje,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,22
+viaje,20293314,JNAMBA029|29A|La Boca - Olivos: a La Boca,1
+viaje,374187,JNAMBA029|29A|La Boca - Olivos: a La Boca,176
+viaje,374187,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,1
+viaje,374187,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,1
+viaje,374187,SIN_DATO,1
+viaje,374234,JNAMBA029|29A|La Boca - Olivos: a Olivos,271
+viaje,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,105
+viaje,374234,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,14
+viaje,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,370
+viaje,374239,JNAMBA029|29A|La Boca - Olivos: a La Boca,2
+viaje_ini,14176475,JNAMBA029|29A|La Boca - Olivos: a La Boca,663
+viaje_ini,14176475,SIN_DATO,150
+viaje_ini,14176475,JNAMBA029|29A|La Boca - Olivos: a Olivos,54
+viaje_ini,14176475,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,19
+viaje_ini,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,1
+viaje_ini,14176482,JNAMBA029|29A|La Boca - Olivos: a Olivos,547
+viaje_ini,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,263
+viaje_ini,14176482,SIN_DATO,189
+viaje_ini,14176482,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,33
+viaje_ini,14176482,JNAMBA029|29A|La Boca - Olivos: a La Boca,17
+viaje_ini,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,10
+viaje_ini,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,18
+viaje_ini,20293314,SIN_DATO,3
+viaje_ini,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,2
+viaje_ini,374187,JNAMBA029|29A|La Boca - Olivos: a La Boca,141
+viaje_ini,374187,SIN_DATO,27
+viaje_ini,374187,JNAMBA029|29A|La Boca - Olivos: a Olivos,11
+viaje_ini,374234,JNAMBA029|29A|La Boca - Olivos: a Olivos,226
+viaje_ini,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,87
+viaje_ini,374234,SIN_DATO,58
+viaje_ini,374234,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,14
+viaje_ini,374234,JNAMBA029|29A|La Boca - Olivos: a La Boca,3
+viaje_ini,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,2
+viaje_ini,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,272
+viaje_ini,374239,SIN_DATO,75
+viaje_ini,374239,JNAMBA029|29A|La Boca - Olivos: a La Boca,12
+viaje_ini,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,11
+viaje_ini,374239,JNAMBA029|29A|La Boca - Olivos: a Olivos,2
+viaje_post,14176475,JNAMBA029|29A|La Boca - Olivos: a La Boca,849
+viaje_post,14176475,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,25
+viaje_post,14176475,SIN_DATO,8
+viaje_post,14176475,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,4
+viaje_post,14176475,JNAMBA029|29A|La Boca - Olivos: a Olivos,1
+viaje_post,14176482,JNAMBA029|29A|La Boca - Olivos: a Olivos,690
+viaje_post,14176482,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,322
+viaje_post,14176482,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,36
+viaje_post,14176482,SIN_DATO,11
+viaje_post,20293314,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,22
+viaje_post,20293314,JNAMBA029|29A|La Boca - Olivos: a La Boca,1
+viaje_post,374187,JNAMBA029|29A|La Boca - Olivos: a La Boca,176
+viaje_post,374187,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,1
+viaje_post,374187,JNAMBA029|29C|La Boca - Est. Rivadavia: a La Boca,1
+viaje_post,374187,SIN_DATO,1
+viaje_post,374234,JNAMBA029|29A|La Boca - Olivos: a Olivos,271
+viaje_post,374234,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a Pque. Pte. Sarmiento,105
+viaje_post,374234,JNAMBA029|29C|La Boca - Est. Rivadavia: a Est. Rivadavia,14
+viaje_post,374239,JNAMBA029|29B|La Boca - Pque. Pte. Sarmiento: a La Boca,371
+viaje_post,374239,JNAMBA029|29A|La Boca - Olivos: a La Boca,1

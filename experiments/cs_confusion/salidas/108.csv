@@ -1,0 +1,37 @@
+unidad,recorrido,categoria,n
+ping,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,65432
+ping,4237146,SIN_DATO,4403
+ping,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,1355
+ping,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,74444
+ping,4240252,SIN_DATO,2724
+ping,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,1168
+ping_ini,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,2664
+ping_ini,4237146,SIN_DATO,1064
+ping_ini,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,732
+ping_ini,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,3514
+ping_ini,4240252,SIN_DATO,1137
+ping_ini,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,290
+ping_post,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,62768
+ping_post,4237146,SIN_DATO,3339
+ping_post,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,623
+ping_post,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,70930
+ping_post,4240252,SIN_DATO,1587
+ping_post,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,878
+viaje,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,997
+viaje,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,13
+viaje,4237146,SIN_DATO,7
+viaje,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,1135
+viaje,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,3
+viaje,4240252,SIN_DATO,3
+viaje_ini,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,692
+viaje_ini,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,237
+viaje_ini,4237146,SIN_DATO,88
+viaje_ini,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,948
+viaje_ini,4240252,SIN_DATO,112
+viaje_ini,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,81
+viaje_post,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,996
+viaje_post,4237146,SIN_DATO,14
+viaje_post,4237146,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,7
+viaje_post,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Liniers,1135
+viaje_post,4240252,JCCABA108|108A|Retiro - Croacia y Bergamini: a Retiro,3
+viaje_post,4240252,SIN_DATO,3

@@ -1,0 +1,85 @@
+unidad,recorrido,categoria,n
+ping,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,27932
+ping,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,27039
+ping,19567968,SIN_DATO,5696
+ping,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,144
+ping,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,133
+ping,19567968,OTRA_LINEA:51,98
+ping,19567968,OTRA_LINEA:74,80
+ping,19567968,OTRA_LINEA:79,8
+ping,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,29164
+ping,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,28924
+ping,19785776,SIN_DATO,1618
+ping,19785776,OTRA_LINEA:79,391
+ping,19785776,OTRA_LINEA:74,260
+ping,19785776,OTRA_LINEA:51,145
+ping,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,55
+ping,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,21
+ping_ini,19567968,SIN_DATO,2750
+ping_ini,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,334
+ping_ini,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,280
+ping_ini,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,119
+ping_ini,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,118
+ping_ini,19567968,OTRA_LINEA:51,26
+ping_ini,19567968,OTRA_LINEA:74,1
+ping_ini,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,1516
+ping_ini,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,1408
+ping_ini,19785776,SIN_DATO,275
+ping_ini,19785776,OTRA_LINEA:74,150
+ping_ini,19785776,OTRA_LINEA:79,141
+ping_ini,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,35
+ping_ini,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,9
+ping_post,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,27652
+ping_post,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,26705
+ping_post,19567968,SIN_DATO,2946
+ping_post,19567968,OTRA_LINEA:74,79
+ping_post,19567968,OTRA_LINEA:51,72
+ping_post,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,25
+ping_post,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,15
+ping_post,19567968,OTRA_LINEA:79,8
+ping_post,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,27648
+ping_post,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,27516
+ping_post,19785776,SIN_DATO,1343
+ping_post,19785776,OTRA_LINEA:79,250
+ping_post,19785776,OTRA_LINEA:51,145
+ping_post,19785776,OTRA_LINEA:74,110
+ping_post,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,20
+ping_post,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,12
+viaje,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,411
+viaje,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,401
+viaje,19567968,SIN_DATO,9
+viaje,19567968,OTRA_LINEA:74,3
+viaje,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,2
+viaje,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,2
+viaje,19567968,OTRA_LINEA:51,1
+viaje,19567968,OTRA_LINEA:79,1
+viaje,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,404
+viaje,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,381
+viaje,19785776,OTRA_LINEA:51,4
+viaje,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,1
+viaje_ini,19567968,SIN_DATO,415
+viaje_ini,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,126
+viaje_ini,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,119
+viaje_ini,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,84
+viaje_ini,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,81
+viaje_ini,19567968,OTRA_LINEA:51,4
+viaje_ini,19567968,OTRA_LINEA:74,1
+viaje_ini,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,355
+viaje_ini,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,334
+viaje_ini,19785776,OTRA_LINEA:79,30
+viaje_ini,19785776,SIN_DATO,30
+viaje_ini,19785776,OTRA_LINEA:74,28
+viaje_ini,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,9
+viaje_ini,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,4
+viaje_post,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,410
+viaje_post,19567968,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Est. Burzaco x Lacaze - RP 4,401
+viaje_post,19567968,SIN_DATO,12
+viaje_post,19567968,OTRA_LINEA:74,3
+viaje_post,19567968,OTRA_LINEA:51,2
+viaje_post,19567968,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,1
+viaje_post,19567968,OTRA_LINEA:79,1
+viaje_post,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Nueva Pompeya x Av Eva Peron,402
+viaje_post,19785776,JNAMBA177|177A|POMPEYA - BURZACO x LACAZE - RUTA PROVINCIAL N° 4: a Nueva Pompeya x Lacaze - RP 4,382
+viaje_post,19785776,OTRA_LINEA:51,4
+viaje_post,19785776,JNAMBA177|177B|B - Pompeya - Burzaco x Eva Peron: a Est. Burzaco x Av Eva Peron,1
+viaje_post,19785776,SIN_DATO,1

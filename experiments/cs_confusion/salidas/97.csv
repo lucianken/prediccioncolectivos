@@ -1,0 +1,36 @@
+unidad,recorrido,categoria,n
+ping,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,35902
+ping,6520309,SIN_DATO,1365
+ping,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,338
+ping,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,35452
+ping,6520878,SIN_DATO,510
+ping,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,417
+ping_ini,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,1543
+ping_ini,6520309,SIN_DATO,987
+ping_ini,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,286
+ping_ini,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,2532
+ping_ini,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,353
+ping_ini,6520878,SIN_DATO,263
+ping_post,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,34359
+ping_post,6520309,SIN_DATO,378
+ping_post,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,52
+ping_post,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,32920
+ping_post,6520878,SIN_DATO,247
+ping_post,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,64
+viaje,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,628
+viaje,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,1
+viaje,6520309,SIN_DATO,1
+viaje,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,670
+viaje,6520878,SIN_DATO,7
+viaje,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,2
+viaje_ini,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,471
+viaje_ini,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,80
+viaje_ini,6520309,SIN_DATO,79
+viaje_ini,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,578
+viaje_ini,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,86
+viaje_ini,6520878,SIN_DATO,15
+viaje_post,6520309,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,628
+viaje_post,6520309,SIN_DATO,2
+viaje_post,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Estación Morón,670
+viaje_post,6520878,SIN_DATO,8
+viaje_post,6520878,JNAMBA097|97|Plaza Constitución - Estación Morón: a Plaza Constitución,1

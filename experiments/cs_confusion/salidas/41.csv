@@ -1,0 +1,35 @@
+unidad,recorrido,categoria,n
+ping,381250,JNAMBA041|41|Por Viaducto Carranza: a Munro,96229
+ping,381250,SIN_DATO,5303
+ping,381250,JNAMBA041|41|Por Viaducto Carranza: a Once,71
+ping,381265,JNAMBA041|41|Por Viaducto Carranza: a Once,96306
+ping,381265,SIN_DATO,5129
+ping,381265,JNAMBA041|41|Por Viaducto Carranza: a Munro,120
+ping_ini,381250,SIN_DATO,3284
+ping_ini,381250,JNAMBA041|41|Por Viaducto Carranza: a Munro,2315
+ping_ini,381250,JNAMBA041|41|Por Viaducto Carranza: a Once,53
+ping_ini,381265,SIN_DATO,2818
+ping_ini,381265,JNAMBA041|41|Por Viaducto Carranza: a Once,2701
+ping_ini,381265,JNAMBA041|41|Por Viaducto Carranza: a Munro,107
+ping_post,381250,JNAMBA041|41|Por Viaducto Carranza: a Munro,93914
+ping_post,381250,SIN_DATO,2019
+ping_post,381250,JNAMBA041|41|Por Viaducto Carranza: a Once,18
+ping_post,381265,JNAMBA041|41|Por Viaducto Carranza: a Once,93605
+ping_post,381265,SIN_DATO,2311
+ping_post,381265,JNAMBA041|41|Por Viaducto Carranza: a Munro,13
+viaje,381250,JNAMBA041|41|Por Viaducto Carranza: a Munro,1302
+viaje,381250,SIN_DATO,14
+viaje,381250,JNAMBA041|41|Por Viaducto Carranza: a Once,1
+viaje,381265,JNAMBA041|41|Por Viaducto Carranza: a Once,1295
+viaje,381265,SIN_DATO,15
+viaje_ini,381250,JNAMBA041|41|Por Viaducto Carranza: a Munro,949
+viaje_ini,381250,SIN_DATO,336
+viaje_ini,381250,JNAMBA041|41|Por Viaducto Carranza: a Once,32
+viaje_ini,381265,JNAMBA041|41|Por Viaducto Carranza: a Once,971
+viaje_ini,381265,SIN_DATO,291
+viaje_ini,381265,JNAMBA041|41|Por Viaducto Carranza: a Munro,48
+viaje_post,381250,JNAMBA041|41|Por Viaducto Carranza: a Munro,1302
+viaje_post,381250,SIN_DATO,14
+viaje_post,381250,JNAMBA041|41|Por Viaducto Carranza: a Once,1
+viaje_post,381265,JNAMBA041|41|Por Viaducto Carranza: a Once,1295
+viaje_post,381265,SIN_DATO,15

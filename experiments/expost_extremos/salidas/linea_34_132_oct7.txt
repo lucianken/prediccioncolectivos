@@ -1,0 +1,39 @@
+## Línea 34 (oct7): viajes 5590
+viajes que el ex post anterior mandaba a 34B y cumplen el corto de caballitos (ida: termina a 12-14 km; vuelta: arranca a 6,5-8 km): 2507 (ida 1409, vuelta 1098)
+de esos, ex post nuevo:
+sh_new
+propio_34A_ida       1409
+propio_34A_vuelta    1096
+3877981                 2
+
+ex post viejo -> nuevo (todos los viajes de la 34):
+sh_new             16774104  16774109  3877980  3877981  propio_34A_ida  propio_34A_vuelta
+sh_old                                                                                    
+16774104                509         0        0        7               0                 34
+16774109                  0       494        0        0              84                  0
+3877980                   0         7      683        0            1436                  0
+3877981                   0         0        0      667               0               1125
+propio_34A_ida            0         0        0        0             112                  0
+propio_34A_vuelta         1         0        0        2               0                429
+
+viajes que el nuevo manda a 34A: 3220 (57.6 % de los viajes de la 34); de ellos, cumplen el corto de caballitos: 0.778
+34A: largo recorrido 13060 m; recorrido cubierto por viaje (d1-d0) p10/p50/p90: 12492/12856/13013
+
+viajes desde Liniers (ida): 2719; ex post nuevo 34A 0.595 (caballitos/34: corto 56,1 % de 1 536 viajes desde Liniers en 4 días)
+por día: 2026-10-04 0.616, 2026-10-05 0.577, 2026-10-07 0.583, 2026-10-08 0.582, 2026-10-09 0.556, 2026-10-10 0.556, 2026-10-12 0.576
+
+## Línea 132 (oct7): viajes 5660
+viajes etiquetados 132ME por el ex post (ME = 10768848 / 10768850), fin de semana y feriado (caballitos/132: 0 episodios reales) y días hábiles:
+  fin de semana/feriado: viajes 1526; ME viejo 96 (6.29 %); ME nuevo 11 (0.72 %)
+  hábiles: viajes 4134; ME viejo 544 (13.16 %); ME nuevo 291 (7.04 %)
+ex post viejo -> nuevo (132):
+sh_new    10768848  10768850  223817  369434  370218  370221
+sh_old                                                      
+(sin)            0         0       1       0       0       0
+10768848       158         0       0       0      22     323
+10768850         0       137       0       0       0       0
+223817           0         0    1560       0       0       0
+369434           0         0       6    1123       0       0
+370218           7         0       0       0    1486       0
+370221           0         0       0       0       0     837
+hábiles 7-11 y 15-19 h: viajes 2421; ME viejo 16.48 %, ME nuevo 10.12 %

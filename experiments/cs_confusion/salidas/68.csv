@@ -1,0 +1,54 @@
+unidad,recorrido,categoria,n
+ping,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,102004
+ping,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,7613
+ping,3896934,SIN_DATO,5456
+ping,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,97
+ping,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,16
+ping,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,88082
+ping,3896935,SIN_DATO,11708
+ping,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,7012
+ping,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,721
+ping,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,92
+ping_ini,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,9531
+ping_ini,3896934,SIN_DATO,2169
+ping_ini,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,609
+ping_ini,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,51
+ping_ini,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,10
+ping_ini,3896935,SIN_DATO,8522
+ping_ini,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,3523
+ping_ini,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,406
+ping_ini,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,234
+ping_ini,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,25
+ping_post,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,92473
+ping_post,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,7004
+ping_post,3896934,SIN_DATO,3287
+ping_post,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,46
+ping_post,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,6
+ping_post,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,84559
+ping_post,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,6778
+ping_post,3896935,SIN_DATO,3186
+ping_post,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,315
+ping_post,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,67
+viaje,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,2634
+viaje,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,211
+viaje,3896934,SIN_DATO,40
+viaje,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,2637
+viaje,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,221
+viaje,3896935,SIN_DATO,39
+viaje,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,2
+viaje_ini,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,2460
+viaje_ini,3896934,SIN_DATO,223
+viaje_ini,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,180
+viaje_ini,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,17
+viaje_ini,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,5
+viaje_ini,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,1634
+viaje_ini,3896935,SIN_DATO,919
+viaje_ini,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,206
+viaje_ini,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,127
+viaje_ini,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,13
+viaje_post,3896934,JCCABA068|68A|Pza. Miserere - Est. Vicente López: 1 a Pte. Saavedra x Viaducto,2633
+viaje_post,3896934,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: 2 a Pte. Saavedra x Dorrego,211
+viaje_post,3896934,SIN_DATO,41
+viaje_post,3896935,JCCABA068|68A|Pza. Miserere - Est. Vicente López: a Once,2636
+viaje_post,3896935,JCCABA068|68B|Pza. Miserere - Pte. Saavedra: a Once,221
+viaje_post,3896935,SIN_DATO,42

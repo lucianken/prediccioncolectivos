@@ -1,0 +1,127 @@
+unidad,recorrido,categoria,n
+ping,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,36456
+ping,7412466,SIN_DATO,1553
+ping,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,251
+ping,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,231
+ping,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,158
+ping,7412466,OTRA_LINEA:28,36
+ping,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,68251
+ping,7412593,SIN_DATO,3504
+ping,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,1274
+ping,7412593,OTRA_LINEA:28,308
+ping,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,261
+ping,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,243
+ping,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,36937
+ping,7412650,SIN_DATO,1616
+ping,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,236
+ping,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,194
+ping,7412650,OTRA_LINEA:28,119
+ping,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,23
+ping,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,74993
+ping,7412652,SIN_DATO,2846
+ping,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,680
+ping,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,324
+ping,7412652,OTRA_LINEA:28,316
+ping,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,38
+ping_ini,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,1169
+ping_ini,7412466,SIN_DATO,853
+ping_ini,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,228
+ping_ini,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,224
+ping_ini,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,27
+ping_ini,7412466,OTRA_LINEA:28,4
+ping_ini,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,2423
+ping_ini,7412593,SIN_DATO,1805
+ping_ini,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,938
+ping_ini,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,252
+ping_ini,7412593,OTRA_LINEA:28,84
+ping_ini,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,53
+ping_ini,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,1327
+ping_ini,7412650,SIN_DATO,866
+ping_ini,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,177
+ping_ini,7412650,OTRA_LINEA:28,112
+ping_ini,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,20
+ping_ini,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,4
+ping_ini,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,2720
+ping_ini,7412652,SIN_DATO,1384
+ping_ini,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,540
+ping_ini,7412652,OTRA_LINEA:28,127
+ping_ini,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,25
+ping_post,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,35287
+ping_post,7412466,SIN_DATO,700
+ping_post,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,131
+ping_post,7412466,OTRA_LINEA:28,32
+ping_post,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,23
+ping_post,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,7
+ping_post,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,65828
+ping_post,7412593,SIN_DATO,1699
+ping_post,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,336
+ping_post,7412593,OTRA_LINEA:28,224
+ping_post,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,190
+ping_post,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,9
+ping_post,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,35610
+ping_post,7412650,SIN_DATO,750
+ping_post,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,216
+ping_post,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,19
+ping_post,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,17
+ping_post,7412650,OTRA_LINEA:28,7
+ping_post,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,72273
+ping_post,7412652,SIN_DATO,1462
+ping_post,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,299
+ping_post,7412652,OTRA_LINEA:28,189
+ping_post,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,140
+ping_post,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,38
+viaje,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,578
+viaje,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,5
+viaje,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,3
+viaje,7412466,SIN_DATO,2
+viaje,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,1193
+viaje,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,55
+viaje,7412593,SIN_DATO,27
+viaje,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,11
+viaje,7412593,OTRA_LINEA:28,4
+viaje,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,574
+viaje,7412650,SIN_DATO,7
+viaje,7412650,OTRA_LINEA:28,1
+viaje,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,1063
+viaje,7412652,SIN_DATO,46
+viaje,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,24
+viaje,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,6
+viaje,7412652,OTRA_LINEA:28,6
+viaje_ini,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,322
+viaje_ini,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,106
+viaje_ini,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,106
+viaje_ini,7412466,SIN_DATO,48
+viaje_ini,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,6
+viaje_ini,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,718
+viaje_ini,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,373
+viaje_ini,7412593,SIN_DATO,115
+viaje_ini,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,67
+viaje_ini,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,14
+viaje_ini,7412593,OTRA_LINEA:28,3
+viaje_ini,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,443
+viaje_ini,7412650,SIN_DATO,62
+viaje_ini,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,61
+viaje_ini,7412650,OTRA_LINEA:28,9
+viaje_ini,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,6
+viaje_ini,7412650,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,1
+viaje_ini,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,777
+viaje_ini,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,196
+viaje_ini,7412652,SIN_DATO,139
+viaje_ini,7412652,OTRA_LINEA:28,28
+viaje_ini,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,5
+viaje_post,7412466,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,578
+viaje_post,7412466,SIN_DATO,6
+viaje_post,7412466,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,3
+viaje_post,7412466,OTRA_LINEA:28,1
+viaje_post,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,1164
+viaje_post,7412593,SIN_DATO,85
+viaje_post,7412593,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,20
+viaje_post,7412593,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Barrio Samoré,11
+viaje_post,7412593,OTRA_LINEA:28,10
+viaje_post,7412650,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,574
+viaje_post,7412650,SIN_DATO,8
+viaje_post,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Retiro,1057
+viaje_post,7412652,SIN_DATO,74
+viaje_post,7412652,JNAMBA101|101 Barrio Samoré|Retiro - Barrio Samoré (Villa Lugano) por Flores: a Retiro,6
+viaje_post,7412652,OTRA_LINEA:28,6
+viaje_post,7412652,JNAMBA101|101 Pte. La Noria|Retiro - Ing. Budge por Villa Soldati: a Estación Budge,2

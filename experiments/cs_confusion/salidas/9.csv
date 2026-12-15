@@ -1,0 +1,157 @@
+unidad,recorrido,categoria,n
+ping,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,26787
+ping,1162815,SIN_DATO,3543
+ping,1162815,JNAMBA009|9 2|Por Coronel Castro: a Retiro,987
+ping,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,111
+ping,1162815,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,41
+ping,1162815,OTRA_LINEA:164,11
+ping,1162815,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,1
+ping,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,28045
+ping,7204823,SIN_DATO,1319
+ping,7204823,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,1246
+ping,7204823,JNAMBA009|9 2|Por Coronel Castro: a Retiro,17
+ping,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,16
+ping,7204823,OTRA_LINEA:164,7
+ping,9516610,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,1079
+ping,9516610,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,492
+ping,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,155
+ping,9516610,JNAMBA009|9 2|Por Coronel Castro: a Retiro,92
+ping,9516610,SIN_DATO,36
+ping,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,10
+ping,9516611,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Retiro,1516
+ping,9516611,SIN_DATO,153
+ping,9516611,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,10
+ping,9516611,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,4
+ping,9516612,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,36698
+ping,9516612,SIN_DATO,1425
+ping,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,1257
+ping,9516612,JNAMBA009|9 2|Por Coronel Castro: a Retiro,32
+ping,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,3
+ping,9516613,JNAMBA009|9 2|Por Coronel Castro: a Retiro,34249
+ping,9516613,SIN_DATO,3827
+ping,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,455
+ping,9516613,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,132
+ping,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,9
+ping,9516613,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,1
+ping_ini,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,1982
+ping_ini,1162815,SIN_DATO,221
+ping_ini,1162815,JNAMBA009|9 2|Por Coronel Castro: a Retiro,201
+ping_ini,1162815,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,20
+ping_ini,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,9
+ping_ini,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,1842
+ping_ini,7204823,SIN_DATO,281
+ping_ini,7204823,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,113
+ping_ini,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,14
+ping_ini,7204823,JNAMBA009|9 2|Por Coronel Castro: a Retiro,2
+ping_ini,7204823,OTRA_LINEA:164,1
+ping_ini,9516610,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,83
+ping_ini,9516610,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,70
+ping_ini,9516610,SIN_DATO,17
+ping_ini,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,15
+ping_ini,9516611,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Retiro,117
+ping_ini,9516611,SIN_DATO,2
+ping_ini,9516612,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,2186
+ping_ini,9516612,SIN_DATO,344
+ping_ini,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,93
+ping_ini,9516612,JNAMBA009|9 2|Por Coronel Castro: a Retiro,26
+ping_ini,9516613,JNAMBA009|9 2|Por Coronel Castro: a Retiro,2511
+ping_ini,9516613,SIN_DATO,143
+ping_ini,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,72
+ping_ini,9516613,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,1
+ping_post,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,24805
+ping_post,1162815,SIN_DATO,3322
+ping_post,1162815,JNAMBA009|9 2|Por Coronel Castro: a Retiro,786
+ping_post,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,102
+ping_post,1162815,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,21
+ping_post,1162815,OTRA_LINEA:164,11
+ping_post,1162815,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,1
+ping_post,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,26203
+ping_post,7204823,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,1133
+ping_post,7204823,SIN_DATO,1038
+ping_post,7204823,JNAMBA009|9 2|Por Coronel Castro: a Retiro,15
+ping_post,7204823,OTRA_LINEA:164,6
+ping_post,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,2
+ping_post,9516610,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,1009
+ping_post,9516610,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,409
+ping_post,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,140
+ping_post,9516610,JNAMBA009|9 2|Por Coronel Castro: a Retiro,92
+ping_post,9516610,SIN_DATO,19
+ping_post,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,10
+ping_post,9516611,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Retiro,1399
+ping_post,9516611,SIN_DATO,151
+ping_post,9516611,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,10
+ping_post,9516611,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,4
+ping_post,9516612,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,34512
+ping_post,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,1164
+ping_post,9516612,SIN_DATO,1081
+ping_post,9516612,JNAMBA009|9 2|Por Coronel Castro: a Retiro,6
+ping_post,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,3
+ping_post,9516613,JNAMBA009|9 2|Por Coronel Castro: a Retiro,31738
+ping_post,9516613,SIN_DATO,3684
+ping_post,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,383
+ping_post,9516613,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,131
+ping_post,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,9
+ping_post,9516613,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,1
+viaje,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,505
+viaje,1162815,JNAMBA009|9 2|Por Coronel Castro: a Retiro,45
+viaje,1162815,SIN_DATO,11
+viaje,1162815,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,2
+viaje,1162815,OTRA_LINEA:164,1
+viaje,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,493
+viaje,7204823,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,34
+viaje,7204823,SIN_DATO,10
+viaje,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,1
+viaje,9516610,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,20
+viaje,9516610,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,20
+viaje,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,7
+viaje,9516611,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Retiro,28
+viaje,9516612,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,618
+viaje,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,23
+viaje,9516612,SIN_DATO,7
+viaje,9516612,JNAMBA009|9 2|Por Coronel Castro: a Retiro,2
+viaje,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,1
+viaje,9516613,JNAMBA009|9 2|Por Coronel Castro: a Retiro,628
+viaje,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,7
+viaje,9516613,SIN_DATO,7
+viaje_ini,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,482
+viaje_ini,1162815,JNAMBA009|9 2|Por Coronel Castro: a Retiro,48
+viaje_ini,1162815,SIN_DATO,23
+viaje_ini,1162815,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,7
+viaje_ini,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,4
+viaje_ini,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,479
+viaje_ini,7204823,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,33
+viaje_ini,7204823,SIN_DATO,21
+viaje_ini,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,4
+viaje_ini,7204823,JNAMBA009|9 2|Por Coronel Castro: a Retiro,1
+viaje_ini,9516610,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,21
+viaje_ini,9516610,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,20
+viaje_ini,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,6
+viaje_ini,9516611,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Retiro,28
+viaje_ini,9516612,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,587
+viaje_ini,9516612,SIN_DATO,34
+viaje_ini,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,23
+viaje_ini,9516612,JNAMBA009|9 2|Por Coronel Castro: a Retiro,7
+viaje_ini,9516613,JNAMBA009|9 2|Por Coronel Castro: a Retiro,614
+viaje_ini,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,16
+viaje_ini,9516613,SIN_DATO,11
+viaje_ini,9516613,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,1
+viaje_post,1162815,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,505
+viaje_post,1162815,JNAMBA009|9 2|Por Coronel Castro: a Retiro,45
+viaje_post,1162815,SIN_DATO,13
+viaje_post,1162815,OTRA_LINEA:164,1
+viaje_post,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,492
+viaje_post,7204823,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,33
+viaje_post,7204823,SIN_DATO,12
+viaje_post,7204823,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,1
+viaje_post,9516610,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,20
+viaje_post,9516610,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Villa Caraza,20
+viaje_post,9516610,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,7
+viaje_post,9516611,JNAMBA009|9 Expreso - Caraza|Expreso - Retiro por José Maria Moreno - Puente Olímpico Ribera Sur: a Retiro,28
+viaje_post,9516612,JNAMBA009|9 2|Por Coronel Castro: a Villa Caraza,618
+viaje_post,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Villa Caraza,23
+viaje_post,9516612,SIN_DATO,8
+viaje_post,9516612,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,1
+viaje_post,9516612,JNAMBA009|9 2|Por Coronel Castro: a Retiro,1
+viaje_post,9516613,JNAMBA009|9 2|Por Coronel Castro: a Retiro,628
+viaje_post,9516613,JNAMBA009|9 1|Por Av. José Maria Moreno: a Retiro,7
+viaje_post,9516613,SIN_DATO,7

@@ -1,0 +1,578 @@
+unidad,recorrido,categoria,n
+ping,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,30189
+ping,382202,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1403
+ping,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,813
+ping,382202,SIN_DATO,511
+ping,382202,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,69
+ping,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,18
+ping,382202,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,7
+ping,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,2
+ping,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,20790
+ping,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,1246
+ping,382203,SIN_DATO,966
+ping,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,558
+ping,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,469
+ping,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,331
+ping,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,83
+ping,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,25
+ping,382203,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,18
+ping,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,12
+ping,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,42461
+ping,382208,SIN_DATO,2482
+ping,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,619
+ping,382208,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,480
+ping,382208,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,365
+ping,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,33
+ping,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,1
+ping,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,43650
+ping,382209,SIN_DATO,3490
+ping,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,690
+ping,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,155
+ping,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,62
+ping,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,52
+ping,382209,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,33
+ping,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,24
+ping,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,7
+ping,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,4
+ping,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+ping,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+ping,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,49052
+ping,382210,SIN_DATO,3646
+ping,382210,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,326
+ping,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,285
+ping,382210,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,263
+ping,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,25
+ping,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,4
+ping,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,46644
+ping,382211,SIN_DATO,4070
+ping,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,943
+ping,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,496
+ping,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,232
+ping,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,103
+ping,382211,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,52
+ping,382211,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,26
+ping,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,17
+ping,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,10
+ping,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4
+ping,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,1997
+ping,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1286
+ping,propio_39D_ida,SIN_DATO,264
+ping,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,131
+ping,propio_39D_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,113
+ping,propio_39D_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,26
+ping,propio_39D_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,19
+ping,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,12
+ping,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,10
+ping,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,5
+ping,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,12208
+ping,propio_39D_vuelta,SIN_DATO,1708
+ping,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,945
+ping,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,138
+ping,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,104
+ping,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,72
+ping,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,44
+ping,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,31
+ping,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,21
+ping,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,20
+ping,propio_39D_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,19
+ping,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,10
+ping,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,4544
+ping,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1887
+ping,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,265
+ping,propio_39E_ida,SIN_DATO,259
+ping,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,92
+ping,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,91
+ping,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,76
+ping,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,35
+ping,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,31
+ping,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,22
+ping,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,4
+ping,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,4
+ping,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,1
+ping,propio_39E_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,624
+ping,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,532
+ping,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,329
+ping,propio_39E_vuelta,SIN_DATO,267
+ping,propio_39E_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,7
+ping,propio_39E_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,6
+ping,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,5
+ping,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,4
+ping,propio_39E_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,1
+ping,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4565
+ping,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2850
+ping,propio_39F_ida,SIN_DATO,769
+ping,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,203
+ping,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,73
+ping,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,50
+ping,propio_39F_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,44
+ping,propio_39F_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,44
+ping,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,38
+ping,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,19
+ping,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,4
+ping,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,2
+ping,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+ping,propio_39F_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,921
+ping,propio_39F_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,401
+ping,propio_39F_vuelta,SIN_DATO,150
+ping,propio_39F_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,16
+ping,propio_39F_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,2
+ping,propio_39F_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+ping_ini,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,2073
+ping_ini,382202,SIN_DATO,219
+ping_ini,382202,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,186
+ping_ini,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,120
+ping_ini,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,14
+ping_ini,382202,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,8
+ping_ini,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,1672
+ping_ini,382203,SIN_DATO,246
+ping_ini,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,168
+ping_ini,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,114
+ping_ini,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,114
+ping_ini,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,56
+ping_ini,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,24
+ping_ini,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,22
+ping_ini,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,11
+ping_ini,382203,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+ping_ini,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2987
+ping_ini,382208,SIN_DATO,535
+ping_ini,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,49
+ping_ini,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,28
+ping_ini,382208,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,25
+ping_ini,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,1
+ping_ini,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,3114
+ping_ini,382209,SIN_DATO,669
+ping_ini,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,49
+ping_ini,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,39
+ping_ini,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,22
+ping_ini,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,21
+ping_ini,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,7
+ping_ini,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,4
+ping_ini,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,2
+ping_ini,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+ping_ini,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+ping_ini,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,3543
+ping_ini,382210,SIN_DATO,516
+ping_ini,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,35
+ping_ini,382210,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,31
+ping_ini,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,25
+ping_ini,382210,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4
+ping_ini,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,2
+ping_ini,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,3591
+ping_ini,382211,SIN_DATO,634
+ping_ini,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,50
+ping_ini,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,32
+ping_ini,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,14
+ping_ini,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,10
+ping_ini,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,8
+ping_ini,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4
+ping_ini,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,3
+ping_ini,382211,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,2
+ping_ini,382211,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+ping_ini,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,119
+ping_ini,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,97
+ping_ini,propio_39D_ida,SIN_DATO,88
+ping_ini,propio_39D_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,33
+ping_ini,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,27
+ping_ini,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,9
+ping_ini,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,6
+ping_ini,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,5
+ping_ini,propio_39D_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,3
+ping_ini,propio_39D_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+ping_ini,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,998
+ping_ini,propio_39D_vuelta,SIN_DATO,245
+ping_ini,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,63
+ping_ini,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,29
+ping_ini,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,19
+ping_ini,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,14
+ping_ini,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,11
+ping_ini,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,6
+ping_ini,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,4
+ping_ini,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,3
+ping_ini,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,235
+ping_ini,propio_39E_ida,SIN_DATO,137
+ping_ini,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,126
+ping_ini,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,30
+ping_ini,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,13
+ping_ini,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,11
+ping_ini,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,10
+ping_ini,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,9
+ping_ini,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,9
+ping_ini,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,5
+ping_ini,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,4
+ping_ini,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,2
+ping_ini,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,1
+ping_ini,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,62
+ping_ini,propio_39E_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,50
+ping_ini,propio_39E_vuelta,SIN_DATO,38
+ping_ini,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,18
+ping_ini,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,3
+ping_ini,propio_39E_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,3
+ping_ini,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,2
+ping_ini,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,290
+ping_ini,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,204
+ping_ini,propio_39F_ida,SIN_DATO,136
+ping_ini,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,38
+ping_ini,propio_39F_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,13
+ping_ini,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,13
+ping_ini,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,9
+ping_ini,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,8
+ping_ini,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,4
+ping_ini,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,2
+ping_ini,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,2
+ping_ini,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+ping_ini,propio_39F_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,69
+ping_ini,propio_39F_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,37
+ping_ini,propio_39F_vuelta,SIN_DATO,13
+ping_ini,propio_39F_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,2
+ping_ini,propio_39F_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,2
+ping_ini,propio_39F_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+ping_post,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,28116
+ping_post,382202,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1217
+ping_post,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,693
+ping_post,382202,SIN_DATO,292
+ping_post,382202,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,61
+ping_post,382202,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,7
+ping_post,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,4
+ping_post,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,2
+ping_post,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,19118
+ping_post,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,1078
+ping_post,382203,SIN_DATO,720
+ping_post,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,502
+ping_post,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,355
+ping_post,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,217
+ping_post,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,61
+ping_post,382203,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,16
+ping_post,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+ping_post,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+ping_post,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,39474
+ping_post,382208,SIN_DATO,1947
+ping_post,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,570
+ping_post,382208,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,455
+ping_post,382208,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,365
+ping_post,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,5
+ping_post,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,40536
+ping_post,382209,SIN_DATO,2821
+ping_post,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,641
+ping_post,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,116
+ping_post,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,58
+ping_post,382209,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,33
+ping_post,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,31
+ping_post,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,2
+ping_post,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2
+ping_post,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,45509
+ping_post,382210,SIN_DATO,3130
+ping_post,382210,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,322
+ping_post,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,250
+ping_post,382210,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,232
+ping_post,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,2
+ping_post,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,43053
+ping_post,382211,SIN_DATO,3436
+ping_post,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,940
+ping_post,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,446
+ping_post,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,218
+ping_post,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,71
+ping_post,382211,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,51
+ping_post,382211,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,24
+ping_post,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,9
+ping_post,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,1878
+ping_post,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1189
+ping_post,propio_39D_ida,SIN_DATO,176
+ping_post,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,104
+ping_post,propio_39D_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,80
+ping_post,propio_39D_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,25
+ping_post,propio_39D_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,16
+ping_post,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,6
+ping_post,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+ping_post,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,11210
+ping_post,propio_39D_vuelta,SIN_DATO,1463
+ping_post,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,882
+ping_post,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,127
+ping_post,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,75
+ping_post,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,53
+ping_post,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,30
+ping_post,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,25
+ping_post,propio_39D_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,19
+ping_post,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,18
+ping_post,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,16
+ping_post,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,10
+ping_post,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,4309
+ping_post,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1761
+ping_post,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,256
+ping_post,propio_39E_ida,SIN_DATO,122
+ping_post,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,87
+ping_post,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,81
+ping_post,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,67
+ping_post,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,22
+ping_post,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,11
+ping_post,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,2
+ping_post,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+ping_post,propio_39E_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,574
+ping_post,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,470
+ping_post,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,311
+ping_post,propio_39E_vuelta,SIN_DATO,229
+ping_post,propio_39E_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,7
+ping_post,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,3
+ping_post,propio_39E_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,3
+ping_post,propio_39E_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,1
+ping_post,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+ping_post,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4275
+ping_post,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2646
+ping_post,propio_39F_ida,SIN_DATO,633
+ping_post,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,190
+ping_post,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,64
+ping_post,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,48
+ping_post,propio_39F_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,44
+ping_post,propio_39F_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,31
+ping_post,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,11
+ping_post,propio_39F_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,852
+ping_post,propio_39F_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,364
+ping_post,propio_39F_vuelta,SIN_DATO,137
+ping_post,propio_39F_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,14
+viaje,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,504
+viaje,382202,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,41
+viaje,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,31
+viaje,382202,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,2
+viaje,382202,SIN_DATO,2
+viaje,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,1
+viaje,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,418
+viaje,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,42
+viaje,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,24
+viaje,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,17
+viaje,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,11
+viaje,382203,SIN_DATO,4
+viaje,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,3
+viaje,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+viaje,382203,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+viaje,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,724
+viaje,382208,SIN_DATO,25
+viaje,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,16
+viaje,382208,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,8
+viaje,382208,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,7
+viaje,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,803
+viaje,382209,SIN_DATO,36
+viaje,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,14
+viaje,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,3
+viaje,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,2
+viaje,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,1
+viaje,382209,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+viaje,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,841
+viaje,382210,SIN_DATO,24
+viaje,382210,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,8
+viaje,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,7
+viaje,382210,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,6
+viaje,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,859
+viaje,382211,SIN_DATO,36
+viaje,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,27
+viaje,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,11
+viaje,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,6
+viaje,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,5
+viaje,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje,382211,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+viaje,382211,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,45
+viaje,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,29
+viaje,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,6
+viaje,propio_39D_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,6
+viaje,propio_39D_ida,SIN_DATO,4
+viaje,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,1
+viaje,propio_39D_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+viaje,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,299
+viaje,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,21
+viaje,propio_39D_vuelta,SIN_DATO,10
+viaje,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,5
+viaje,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,4
+viaje,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,3
+viaje,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,93
+viaje,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,38
+viaje,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,7
+viaje,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4
+viaje,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2
+viaje,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje,propio_39E_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,15
+viaje,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,12
+viaje,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,10
+viaje,propio_39E_vuelta,SIN_DATO,1
+viaje,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,102
+viaje,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,61
+viaje,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,7
+viaje,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje,propio_39F_ida,SIN_DATO,1
+viaje,propio_39F_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,22
+viaje,propio_39F_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,9
+viaje_ini,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,489
+viaje_ini,382202,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,40
+viaje_ini,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,30
+viaje_ini,382202,SIN_DATO,18
+viaje_ini,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,2
+viaje_ini,382202,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,2
+viaje_ini,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,378
+viaje_ini,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,35
+viaje_ini,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,31
+viaje_ini,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,25
+viaje_ini,382203,SIN_DATO,16
+viaje_ini,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,13
+viaje_ini,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,10
+viaje_ini,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,7
+viaje_ini,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,6
+viaje_ini,382203,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje_ini,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,693
+viaje_ini,382208,SIN_DATO,65
+viaje_ini,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,11
+viaje_ini,382208,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,6
+viaje_ini,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,5
+viaje_ini,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,737
+viaje_ini,382209,SIN_DATO,70
+viaje_ini,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,14
+viaje_ini,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,13
+viaje_ini,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,11
+viaje_ini,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,8
+viaje_ini,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,3
+viaje_ini,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+viaje_ini,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje_ini,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+viaje_ini,382209,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,1
+viaje_ini,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,813
+viaje_ini,382210,SIN_DATO,51
+viaje_ini,382210,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,8
+viaje_ini,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,7
+viaje_ini,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,4
+viaje_ini,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,2
+viaje_ini,382210,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+viaje_ini,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,831
+viaje_ini,382211,SIN_DATO,67
+viaje_ini,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,19
+viaje_ini,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,12
+viaje_ini,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,8
+viaje_ini,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,5
+viaje_ini,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,3
+viaje_ini,382211,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+viaje_ini,382211,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje_ini,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+viaje_ini,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,32
+viaje_ini,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,23
+viaje_ini,propio_39D_ida,SIN_DATO,16
+viaje_ini,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,6
+viaje_ini,propio_39D_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,6
+viaje_ini,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,4
+viaje_ini,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,2
+viaje_ini,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,2
+viaje_ini,propio_39D_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+viaje_ini,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,273
+viaje_ini,propio_39D_vuelta,SIN_DATO,22
+viaje_ini,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,16
+viaje_ini,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,8
+viaje_ini,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,8
+viaje_ini,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,4
+viaje_ini,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,4
+viaje_ini,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,4
+viaje_ini,propio_39D_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2
+viaje_ini,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,2
+viaje_ini,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,67
+viaje_ini,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,33
+viaje_ini,propio_39E_ida,SIN_DATO,15
+viaje_ini,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,9
+viaje_ini,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,5
+viaje_ini,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4
+viaje_ini,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,3
+viaje_ini,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,3
+viaje_ini,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,2
+viaje_ini,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,2
+viaje_ini,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje_ini,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,1
+viaje_ini,propio_39E_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,13
+viaje_ini,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,12
+viaje_ini,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,4
+viaje_ini,propio_39E_vuelta,SIN_DATO,4
+viaje_ini,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje_ini,propio_39E_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2
+viaje_ini,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje_ini,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,80
+viaje_ini,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,51
+viaje_ini,propio_39F_ida,SIN_DATO,18
+viaje_ini,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,8
+viaje_ini,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,5
+viaje_ini,propio_39F_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,4
+viaje_ini,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,2
+viaje_ini,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje_ini,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,1
+viaje_ini,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje_ini,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje_ini,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,1
+viaje_ini,propio_39F_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,21
+viaje_ini,propio_39F_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,8
+viaje_ini,propio_39F_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+viaje_ini,propio_39F_vuelta,SIN_DATO,1
+viaje_post,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,504
+viaje_post,382202,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,41
+viaje_post,382202,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,30
+viaje_post,382202,SIN_DATO,3
+viaje_post,382202,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,2
+viaje_post,382202,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,1
+viaje_post,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,419
+viaje_post,382203,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,42
+viaje_post,382203,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,19
+viaje_post,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,17
+viaje_post,382203,SIN_DATO,12
+viaje_post,382203,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,10
+viaje_post,382203,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,3
+viaje_post,382203,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,1
+viaje_post,382208,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,724
+viaje_post,382208,SIN_DATO,25
+viaje_post,382208,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,16
+viaje_post,382208,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,8
+viaje_post,382208,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,7
+viaje_post,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,803
+viaje_post,382209,SIN_DATO,36
+viaje_post,382209,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,14
+viaje_post,382209,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,3
+viaje_post,382209,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,2
+viaje_post,382209,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,1
+viaje_post,382209,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+viaje_post,382210,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,840
+viaje_post,382210,SIN_DATO,25
+viaje_post,382210,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,8
+viaje_post,382210,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,7
+viaje_post,382210,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,6
+viaje_post,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,858
+viaje_post,382211,SIN_DATO,38
+viaje_post,382211,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,28
+viaje_post,382211,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,11
+viaje_post,382211,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,6
+viaje_post,382211,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,5
+viaje_post,382211,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,1
+viaje_post,382211,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje_post,propio_39D_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,45
+viaje_post,propio_39D_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,29
+viaje_post,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,6
+viaje_post,propio_39D_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,6
+viaje_post,propio_39D_ida,SIN_DATO,4
+viaje_post,propio_39D_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,1
+viaje_post,propio_39D_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,1
+viaje_post,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,300
+viaje_post,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Barracas x Pza. Italia,21
+viaje_post,propio_39D_vuelta,SIN_DATO,11
+viaje_post,propio_39D_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,5
+viaje_post,propio_39D_vuelta,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,3
+viaje_post,propio_39D_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,2
+viaje_post,propio_39D_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,1
+viaje_post,propio_39E_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,93
+viaje_post,propio_39E_ida,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Chacarita x Colegiales,38
+viaje_post,propio_39E_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,7
+viaje_post,propio_39E_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,4
+viaje_post,propio_39E_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,2
+viaje_post,propio_39E_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje_post,propio_39E_vuelta,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 hasta Constitución x Colegiales,15
+viaje_post,propio_39E_vuelta,JCCABA039|39B|Barracas - Chacarita x Colegiales: R2 a Barracas x Colegiales,12
+viaje_post,propio_39E_vuelta,JCCABA039|39D|Pza. Constitución - Chacarita: R1 hasta Constitución x Pza. Italia,10
+viaje_post,propio_39E_vuelta,SIN_DATO,1
+viaje_post,propio_39F_ida,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,102
+viaje_post,propio_39F_ida,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Chacarita x Cnel. Dí­az - Honduras,61
+viaje_post,propio_39F_ida,JCCABA039|39D|Pza. Constitución - Chacarita: R1 a Chacarita x Pza. Italia,6
+viaje_post,propio_39F_ida,JCCABA039|39E|Pza. Constitución - Chacarita x Colegiales: R2 a Chacarita x Colegiales,2
+viaje_post,propio_39F_ida,SIN_DATO,2
+viaje_post,propio_39F_ida,JCCABA039|39A|Barracas - Chacarita: R1 a Chacarita x Pza. Italia,1
+viaje_post,propio_39F_vuelta,JCCABA039|39F|Pza. Constitución - Chacarita x Palermo Viejo: R3 hasta Constitución x Palermo Viejo,22
+viaje_post,propio_39F_vuelta,JCCABA039|39C|Barracas - Chacarita x Palermo Viejo: R3 a Barracas x Pza. Serrano,9

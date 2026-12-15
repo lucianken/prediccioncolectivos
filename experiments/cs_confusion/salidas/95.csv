@@ -1,0 +1,113 @@
+unidad,recorrido,categoria,n
+ping,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,31002
+ping,16408104,SIN_DATO,1989
+ping,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,1154
+ping,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,143
+ping,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,12
+ping,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,22147
+ping,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,8941
+ping,16408175,SIN_DATO,3759
+ping,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1032
+ping,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,241
+ping,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,34861
+ping,4750789,SIN_DATO,2328
+ping,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1600
+ping,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,58
+ping,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,14
+ping,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,32201
+ping,4750790,SIN_DATO,4285
+ping,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,2904
+ping,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,1220
+ping,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,254
+ping_ini,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1727
+ping_ini,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,473
+ping_ini,16408104,SIN_DATO,262
+ping_ini,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,19
+ping_ini,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,5
+ping_ini,16408175,SIN_DATO,1309
+ping_ini,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,754
+ping_ini,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,192
+ping_ini,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,76
+ping_ini,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,52
+ping_ini,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,1980
+ping_ini,4750789,SIN_DATO,398
+ping_ini,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,378
+ping_ini,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,24
+ping_ini,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,2
+ping_ini,4750790,SIN_DATO,1365
+ping_ini,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,955
+ping_ini,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,262
+ping_ini,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,201
+ping_ini,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,11
+ping_post,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,29275
+ping_post,16408104,SIN_DATO,1727
+ping_post,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,681
+ping_post,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,124
+ping_post,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,7
+ping_post,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,22071
+ping_post,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,8889
+ping_post,16408175,SIN_DATO,2450
+ping_post,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,278
+ping_post,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,49
+ping_post,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,32881
+ping_post,4750789,SIN_DATO,1930
+ping_post,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1222
+ping_post,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,34
+ping_post,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,12
+ping_post,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,31939
+ping_post,4750790,SIN_DATO,2920
+ping_post,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,2893
+ping_post,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,265
+ping_post,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,53
+viaje,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,538
+viaje,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,17
+viaje,16408104,SIN_DATO,9
+viaje,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,2
+viaje,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,395
+viaje,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,145
+viaje,16408175,SIN_DATO,7
+viaje,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1
+viaje,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,574
+viaje,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,29
+viaje,4750789,SIN_DATO,13
+viaje,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,1
+viaje,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,569
+viaje,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,68
+viaje,4750790,SIN_DATO,11
+viaje,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,4
+viaje,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1
+viaje_ini,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,415
+viaje_ini,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,118
+viaje_ini,16408104,SIN_DATO,24
+viaje_ini,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,8
+viaje_ini,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,1
+viaje_ini,16408175,SIN_DATO,248
+viaje_ini,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,210
+viaje_ini,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,57
+viaje_ini,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,22
+viaje_ini,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,11
+viaje_ini,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,470
+viaje_ini,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,87
+viaje_ini,4750789,SIN_DATO,51
+viaje_ini,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,8
+viaje_ini,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,1
+viaje_ini,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,274
+viaje_ini,4750790,SIN_DATO,254
+viaje_ini,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,67
+viaje_ini,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,56
+viaje_ini,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,2
+viaje_post,16408104,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,537
+viaje_post,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,15
+viaje_post,16408104,SIN_DATO,12
+viaje_post,16408104,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,2
+viaje_post,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,396
+viaje_post,16408175,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,144
+viaje_post,16408175,SIN_DATO,7
+viaje_post,16408175,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,1
+viaje_post,4750789,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,573
+viaje_post,4750789,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av Mitre-Pza Constitución a Avellaneda,30
+viaje_post,4750789,SIN_DATO,14
+viaje_post,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - IDA,571
+viaje_post,4750790,JNAMBA095|95B|Palermo x Av. J. de Garay y Av. Belgrano - Avellaneda: Ramal 2 x Av. Mitre - Pza. Constitución a Palermo,68
+viaje_post,4750790,SIN_DATO,13
+viaje_post,4750790,JNAMBA095|95A|Palermo - Avellaneda: Ramal 1 - VUELTA,1

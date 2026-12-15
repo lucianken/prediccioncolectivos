@@ -1,0 +1,123 @@
+unidad,recorrido,categoria,n
+ping,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,34633
+ping,17430954,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,4300
+ping,17430954,SIN_DATO,2187
+ping,17430954,JNAMBA055|55 San Justo|Por San Justo: a Morón,235
+ping,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,149
+ping,17430954,JNAMBA055|55|Expreso por San Justo: a San Justo,144
+ping,17430954,JNAMBA055|55|Expreso por San Justo: a Primera Junta,22
+ping,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,29536
+ping,17430955,JNAMBA055|55 San Justo|Por San Justo: a Morón,10762
+ping,17430955,SIN_DATO,2233
+ping,17430955,JNAMBA055|55|Expreso por San Justo: a San Justo,479
+ping,17430955,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,216
+ping,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,191
+ping,371815,JNAMBA055|55 San Justo|Por San Justo: a Morón,44641
+ping,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,5679
+ping,371815,SIN_DATO,4256
+ping,371815,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,495
+ping,371815,JNAMBA055|55|Expreso por San Justo: a San Justo,53
+ping,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,46
+ping,371818,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,51865
+ping,371818,SIN_DATO,3977
+ping,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,1555
+ping,371818,JNAMBA055|55 San Justo|Por San Justo: a Morón,110
+ping,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,16
+ping_ini,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,866
+ping_ini,17430954,SIN_DATO,659
+ping_ini,17430954,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,536
+ping_ini,17430954,JNAMBA055|55 San Justo|Por San Justo: a Morón,98
+ping_ini,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,86
+ping_ini,17430954,JNAMBA055|55|Expreso por San Justo: a San Justo,45
+ping_ini,17430955,SIN_DATO,1061
+ping_ini,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,900
+ping_ini,17430955,JNAMBA055|55 San Justo|Por San Justo: a Morón,410
+ping_ini,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,143
+ping_ini,17430955,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,133
+ping_ini,17430955,JNAMBA055|55|Expreso por San Justo: a San Justo,11
+ping_ini,371815,SIN_DATO,1210
+ping_ini,371815,JNAMBA055|55 San Justo|Por San Justo: a Morón,1134
+ping_ini,371815,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,427
+ping_ini,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,139
+ping_ini,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,37
+ping_ini,371818,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,1609
+ping_ini,371818,SIN_DATO,1188
+ping_ini,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,321
+ping_ini,371818,JNAMBA055|55 San Justo|Por San Justo: a Morón,37
+ping_ini,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,6
+ping_post,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,33767
+ping_post,17430954,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,3764
+ping_post,17430954,SIN_DATO,1528
+ping_post,17430954,JNAMBA055|55 San Justo|Por San Justo: a Morón,137
+ping_post,17430954,JNAMBA055|55|Expreso por San Justo: a San Justo,99
+ping_post,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,63
+ping_post,17430954,JNAMBA055|55|Expreso por San Justo: a Primera Junta,22
+ping_post,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,28636
+ping_post,17430955,JNAMBA055|55 San Justo|Por San Justo: a Morón,10352
+ping_post,17430955,SIN_DATO,1172
+ping_post,17430955,JNAMBA055|55|Expreso por San Justo: a San Justo,468
+ping_post,17430955,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,83
+ping_post,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,48
+ping_post,371815,JNAMBA055|55 San Justo|Por San Justo: a Morón,43507
+ping_post,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,5540
+ping_post,371815,SIN_DATO,3046
+ping_post,371815,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,68
+ping_post,371815,JNAMBA055|55|Expreso por San Justo: a San Justo,53
+ping_post,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,9
+ping_post,371818,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,50256
+ping_post,371818,SIN_DATO,2789
+ping_post,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,1234
+ping_post,371818,JNAMBA055|55 San Justo|Por San Justo: a Morón,73
+ping_post,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,10
+viaje,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,446
+viaje,17430954,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,69
+viaje,17430954,JNAMBA055|55 San Justo|Por San Justo: a Morón,2
+viaje,17430954,SIN_DATO,2
+viaje,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,393
+viaje,17430955,JNAMBA055|55 San Justo|Por San Justo: a Morón,181
+viaje,17430955,JNAMBA055|55|Expreso por San Justo: a San Justo,19
+viaje,17430955,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,3
+viaje,17430955,SIN_DATO,3
+viaje,371815,JNAMBA055|55 San Justo|Por San Justo: a Morón,548
+viaje,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,86
+viaje,371815,SIN_DATO,18
+viaje,371818,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,676
+viaje,371818,SIN_DATO,14
+viaje,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,7
+viaje_ini,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,250
+viaje_ini,17430954,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,149
+viaje_ini,17430954,SIN_DATO,48
+viaje_ini,17430954,JNAMBA055|55 San Justo|Por San Justo: a Morón,30
+viaje_ini,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,28
+viaje_ini,17430954,JNAMBA055|55|Expreso por San Justo: a San Justo,14
+viaje_ini,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,264
+viaje_ini,17430955,JNAMBA055|55 San Justo|Por San Justo: a Morón,121
+viaje_ini,17430955,SIN_DATO,95
+viaje_ini,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,72
+viaje_ini,17430955,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,45
+viaje_ini,17430955,JNAMBA055|55|Expreso por San Justo: a San Justo,2
+viaje_ini,371815,JNAMBA055|55 San Justo|Por San Justo: a Morón,337
+viaje_ini,371815,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,145
+viaje_ini,371815,SIN_DATO,113
+viaje_ini,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,42
+viaje_ini,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,15
+viaje_ini,371818,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,466
+viaje_ini,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,98
+viaje_ini,371818,SIN_DATO,97
+viaje_ini,371818,JNAMBA055|55 San Justo|Por San Justo: a Morón,31
+viaje_ini,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,5
+viaje_post,17430954,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,446
+viaje_post,17430954,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,69
+viaje_post,17430954,JNAMBA055|55 San Justo|Por San Justo: a Morón,2
+viaje_post,17430954,SIN_DATO,2
+viaje_post,17430955,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,394
+viaje_post,17430955,JNAMBA055|55 San Justo|Por San Justo: a Morón,180
+viaje_post,17430955,JNAMBA055|55|Expreso por San Justo: a San Justo,19
+viaje_post,17430955,SIN_DATO,5
+viaje_post,17430955,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,1
+viaje_post,371815,JNAMBA055|55 San Justo|Por San Justo: a Morón,550
+viaje_post,371815,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Morón,84
+viaje_post,371815,SIN_DATO,18
+viaje_post,371818,JNAMBA055|55 San Justo|Por San Justo: a Barrancas de Belgrano,677
+viaje_post,371818,SIN_DATO,14
+viaje_post,371818,JNAMBA055|55 Rotonda|Por Rotonda de San Justo: a Barrancas de Belgrano,6

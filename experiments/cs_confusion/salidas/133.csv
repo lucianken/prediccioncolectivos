@@ -1,0 +1,91 @@
+unidad,recorrido,categoria,n
+ping,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,28820
+ping,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,23228
+ping,4759046,SIN_DATO,16126
+ping,4759046,OTRA_LINEA:19,3059
+ping,4759046,OTRA_LINEA:184,2553
+ping,4759046,OTRA_LINEA:140,1978
+ping,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,376
+ping,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,253
+ping,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,33350
+ping,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,18353
+ping,4759047,OTRA_LINEA:140,9112
+ping,4759047,OTRA_LINEA:184,6701
+ping,4759047,OTRA_LINEA:19,3553
+ping,4759047,SIN_DATO,2996
+ping,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,86
+ping,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,6
+ping_ini,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,1685
+ping_ini,4759046,SIN_DATO,1330
+ping_ini,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,802
+ping_ini,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,269
+ping_ini,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,107
+ping_ini,4759046,OTRA_LINEA:140,4
+ping_ini,4759046,OTRA_LINEA:19,3
+ping_ini,4759047,OTRA_LINEA:184,1991
+ping_ini,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,1079
+ping_ini,4759047,SIN_DATO,609
+ping_ini,4759047,OTRA_LINEA:140,83
+ping_ini,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,81
+ping_ini,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,50
+ping_ini,4759047,OTRA_LINEA:19,48
+ping_ini,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,5
+ping_post,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,28018
+ping_post,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,21543
+ping_post,4759046,SIN_DATO,14796
+ping_post,4759046,OTRA_LINEA:19,3056
+ping_post,4759046,OTRA_LINEA:184,2553
+ping_post,4759046,OTRA_LINEA:140,1974
+ping_post,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,146
+ping_post,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,107
+ping_post,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,32271
+ping_post,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,18272
+ping_post,4759047,OTRA_LINEA:140,9029
+ping_post,4759047,OTRA_LINEA:184,4710
+ping_post,4759047,OTRA_LINEA:19,3505
+ping_post,4759047,SIN_DATO,2387
+ping_post,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,36
+ping_post,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,1
+viaje,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,517
+viaje,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,347
+viaje,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,10
+viaje,4759046,SIN_DATO,8
+viaje,4759046,OTRA_LINEA:19,6
+viaje,4759046,OTRA_LINEA:184,3
+viaje,4759046,OTRA_LINEA:140,1
+viaje,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,473
+viaje,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,397
+viaje,4759047,OTRA_LINEA:140,25
+viaje,4759047,OTRA_LINEA:184,9
+viaje,4759047,SIN_DATO,6
+viaje,4759047,OTRA_LINEA:19,4
+viaje,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,1
+viaje_ini,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,484
+viaje_ini,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,241
+viaje_ini,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,74
+viaje_ini,4759046,SIN_DATO,52
+viaje_ini,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,39
+viaje_ini,4759046,OTRA_LINEA:140,1
+viaje_ini,4759046,OTRA_LINEA:19,1
+viaje_ini,4759047,OTRA_LINEA:184,453
+viaje_ini,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,317
+viaje_ini,4759047,SIN_DATO,74
+viaje_ini,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,21
+viaje_ini,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,18
+viaje_ini,4759047,OTRA_LINEA:140,15
+viaje_ini,4759047,OTRA_LINEA:19,14
+viaje_ini,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,3
+viaje_post,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,514
+viaje_post,4759046,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Puente Saavedra,347
+viaje_post,4759046,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,9
+viaje_post,4759046,SIN_DATO,9
+viaje_post,4759046,OTRA_LINEA:19,7
+viaje_post,4759046,OTRA_LINEA:184,5
+viaje_post,4759046,OTRA_LINEA:140,1
+viaje_post,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Barracas,473
+viaje_post,4759047,JNAMBA133|133 Pte. Saavedra|Barracas - Estación de transferencia de Vte.López: a Barracas,397
+viaje_post,4759047,OTRA_LINEA:140,26
+viaje_post,4759047,OTRA_LINEA:184,8
+viaje_post,4759047,SIN_DATO,7
+viaje_post,4759047,OTRA_LINEA:19,3
+viaje_post,4759047,JNAMBA133|133|Barracas - Av. Gaona y Av. Nazca: a Av. Nazca y Av. Gaona,1

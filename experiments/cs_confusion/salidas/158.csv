@@ -1,0 +1,61 @@
+unidad,recorrido,categoria,n
+ping,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,34020
+ping,18670208,SIN_DATO,2687
+ping,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,271
+ping,18670208,OTRA_LINEA:32,74
+ping,18670208,OTRA_LINEA:75,12
+ping,18670208,OTRA_LINEA:128,1
+ping,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,32531
+ping,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,2600
+ping,18674580,SIN_DATO,964
+ping,18674580,OTRA_LINEA:128,962
+ping,18674580,OTRA_LINEA:32,471
+ping,18674580,OTRA_LINEA:75,385
+ping_ini,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,2462
+ping_ini,18670208,SIN_DATO,2205
+ping_ini,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,206
+ping_ini,18670208,OTRA_LINEA:32,14
+ping_ini,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,2428
+ping_ini,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,1954
+ping_ini,18674580,SIN_DATO,386
+ping_ini,18674580,OTRA_LINEA:32,113
+ping_ini,18674580,OTRA_LINEA:75,37
+ping_ini,18674580,OTRA_LINEA:128,23
+ping_post,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,31558
+ping_post,18670208,SIN_DATO,482
+ping_post,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,65
+ping_post,18670208,OTRA_LINEA:32,60
+ping_post,18670208,OTRA_LINEA:75,12
+ping_post,18670208,OTRA_LINEA:128,1
+ping_post,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,30577
+ping_post,18674580,OTRA_LINEA:128,939
+ping_post,18674580,SIN_DATO,578
+ping_post,18674580,OTRA_LINEA:32,358
+ping_post,18674580,OTRA_LINEA:75,348
+ping_post,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,172
+viaje,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,1129
+viaje,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,4
+viaje,18670208,SIN_DATO,3
+viaje,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,1165
+viaje,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,11
+viaje,18674580,SIN_DATO,5
+viaje,18674580,OTRA_LINEA:75,2
+viaje,18674580,OTRA_LINEA:128,1
+viaje_ini,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,799
+viaje_ini,18670208,SIN_DATO,242
+viaje_ini,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,92
+viaje_ini,18670208,OTRA_LINEA:32,3
+viaje_ini,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,773
+viaje_ini,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,395
+viaje_ini,18674580,SIN_DATO,10
+viaje_ini,18674580,OTRA_LINEA:128,2
+viaje_ini,18674580,OTRA_LINEA:32,2
+viaje_ini,18674580,OTRA_LINEA:75,2
+viaje_post,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,1129
+viaje_post,18670208,SIN_DATO,6
+viaje_post,18670208,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,1
+viaje_post,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Estación Lanús,1168
+viaje_post,18674580,SIN_DATO,11
+viaje_post,18674580,JNAMBA158|158|Pompeya - Estación Lanús: a Nueva Pompeya,2
+viaje_post,18674580,OTRA_LINEA:75,2
+viaje_post,18674580,OTRA_LINEA:128,1

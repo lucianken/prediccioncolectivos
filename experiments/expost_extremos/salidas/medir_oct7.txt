@@ -1,0 +1,90 @@
+viajes 385980; cambian 14190 (3.68 %); por refactor (noext) 702
+líneas sin recorridos propios: viajes 374989, cambian 10677 (2.85 %), refactor 701
+      viajes  cambian  cambia_refactor    pct  pct_refactor  con_propios
+line                                                                    
+34      5590     2696                0  48.23          0.00         True
+151     3907     1787                0  45.74          0.00        False
+194     3555      734                6  20.65          0.17        False
+164     2624      504                3  19.21          0.11        False
+57      7156     1300               30  18.17          0.42        False
+28      9908     1503              136  15.17          1.37        False
+39      5401      817                1  15.13          0.02         True
+182     5620      709                2  12.62          0.04        False
+160     2300      195              137   8.48          5.96        False
+42      2794      221                8   7.91          0.29        False
+86      2246      166                1   7.39          0.04        False
+96      4765      312                2   6.55          0.04        False
+195     3255      210                2   6.45          0.06        False
+132     5660      359                1   6.34          0.02        False
+129     2076       92                0   4.43          0.00        False
+168     2623      116                0   4.42          0.00        False
+60     14329      621                2   4.33          0.01        False
+166     3115      127                0   4.08          0.00        False
+21      7936      293               90   3.69          1.13        False
+31      4702      170                1   3.62          0.02        False
+180     4679      163                3   3.48          0.06        False
+197     2869       96                2   3.35          0.07        False
+105     2824       90                1   3.19          0.04        False
+143     1411       44                0   3.12          0.00        False
+93      1266       36                0   2.84          0.00        False
+101     3605       84               83   2.33          2.30        False
+87      2392       54                0   2.26          0.00        False
+59      4257       68                0   1.60          0.00        False
+126     3683       52                4   1.41          0.11        False
+62      1002       13                4   1.30          0.40        False
+95      2384       30                0   1.26          0.00        False
+136     1781       22                1   1.24          0.06        False
+188     3213       38                1   1.18          0.03        False
+33      3638       41                2   1.13          0.05        False
+45      3405       38                1   1.12          0.03        False
+80      2434       25                0   1.03          0.00        False
+174     3376       29               29   0.86          0.86        False
+92      3880       32               17   0.82          0.44        False
+9       2470       20                2   0.81          0.08        False
+118     4869       39                1   0.80          0.02        False
+    line    sh_old             sh_new          dir     n
+61   151  19481774            4020922  a_mas_corto  1451
+280   34   3877980     propio_34A_ida  a_mas_corto  1436
+281   34   3877981  propio_34A_vuelta  a_mas_corto  1125
+130  182  11524601           17437244  a_mas_corto   543
+148  194   3732626            3728050  a_mas_corto   339
+287   39    382203  propio_39D_vuelta  a_mas_corto   337
+60   151  19481773            4020850  a_mas_corto   336
+347   57   3238344            3232626  a_mas_corto   330
+149  194   3732627            3735041  a_mas_corto   327
+244   28   4039495            4040002  a_mas_corto   327
+44   132  10768848             370221  a_mas_corto   323
+243   28   4039494            4040001  a_mas_corto   304
+340   57   3236382            3162227  a_mas_corto   201
+393   60   6403594            6403596      similar   184
+348   57   3238344            6559972  a_mas_corto   180
+291   39    382210     propio_39F_ida  a_mas_corto   174
+86   164  10150166           19936236  a_mas_corto   157
+289   39    382208     propio_39E_ida  a_mas_corto   145
+345   57   3236382            6559975  a_mas_corto   140
+395   60   6403596            6403594      similar   134
+394   60   6403596           10111072      similar   128
+266   31  17257405           17299069      similar   118
+155  195    386398             386419  a_mas_corto   115
+97   166    370279             370395  a_mas_corto   112
+235   28   4037633            3899802  a_mas_corto   110
+466   96   2947028            9868721  a_mas_corto   103
+64   160                       374908      similar    96
+343   57   3236382            6559973  a_mas_corto    94
+286   39    382202     propio_39D_ida  a_mas_corto    92
+240   28   4037633            4040002  a_mas_corto    92
+84   164  10143344           19936237  a_mas_corto    91
+356   57   3762734            3781840  a_mas_corto    84
+278   34  16774109     propio_34A_ida  a_mas_corto    84
+96   164  19936237           14280316  a_mas_corto    83
+228   28   4037277            3899801  a_mas_corto    79
+430   86   9166695            9201982  a_mas_corto    75
+156  195    386418             386397  a_mas_largo    70
+11   105    371139            4237083  a_mas_corto    68
+119  180   9178975            9236027  a_mas_corto    67
+232   28   4037277            4040001  a_mas_corto    66
+dir
+a_mas_corto    11739
+a_mas_largo      863
+similar         1588
+dtype: int64

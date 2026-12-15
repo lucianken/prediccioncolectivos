@@ -1,0 +1,156 @@
+unidad,recorrido,categoria,n
+ping,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,37529
+ping,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,9556
+ping,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,3703
+ping,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,1708
+ping,4538037,SIN_DATO,1488
+ping,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,1348
+ping,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),355
+ping,4538037,OTRA_LINEA:56,20
+ping,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,48896
+ping,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),2414
+ping,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,2133
+ping,4547638,SIN_DATO,1427
+ping,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,331
+ping,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,246
+ping,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,175
+ping,4547638,OTRA_LINEA:56,116
+ping,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,3266
+ping,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,907
+ping,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,602
+ping,4572545,SIN_DATO,108
+ping,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,106
+ping,4572545,OTRA_LINEA:56,71
+ping,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,46
+ping,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),8
+ping,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,3964
+ping,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,546
+ping,4572546,OTRA_LINEA:56,354
+ping,4572546,SIN_DATO,96
+ping,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,69
+ping,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,2
+ping,4572546,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,2
+ping_ini,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,3481
+ping_ini,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,1077
+ping_ini,4538037,SIN_DATO,212
+ping_ini,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,54
+ping_ini,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,29
+ping_ini,4538037,OTRA_LINEA:56,15
+ping_ini,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,14
+ping_ini,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),8
+ping_ini,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,5112
+ping_ini,4547638,SIN_DATO,722
+ping_ini,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,352
+ping_ini,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),104
+ping_ini,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,38
+ping_ini,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,36
+ping_ini,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,33
+ping_ini,4547638,OTRA_LINEA:56,22
+ping_ini,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,234
+ping_ini,4572545,OTRA_LINEA:56,45
+ping_ini,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,42
+ping_ini,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,24
+ping_ini,4572545,SIN_DATO,15
+ping_ini,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,15
+ping_ini,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,1
+ping_ini,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,278
+ping_ini,4572546,SIN_DATO,28
+ping_ini,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,20
+ping_ini,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,3
+ping_ini,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,2
+ping_post,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,34048
+ping_post,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,9542
+ping_post,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,3674
+ping_post,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,1294
+ping_post,4538037,SIN_DATO,1276
+ping_post,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,631
+ping_post,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),347
+ping_post,4538037,OTRA_LINEA:56,5
+ping_post,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,43784
+ping_post,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),2310
+ping_post,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,1781
+ping_post,4547638,SIN_DATO,705
+ping_post,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,295
+ping_post,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,213
+ping_post,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,137
+ping_post,4547638,OTRA_LINEA:56,94
+ping_post,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,3032
+ping_post,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,906
+ping_post,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,560
+ping_post,4572545,SIN_DATO,93
+ping_post,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,91
+ping_post,4572545,OTRA_LINEA:56,26
+ping_post,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,22
+ping_post,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),8
+ping_post,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,3686
+ping_post,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,526
+ping_post,4572546,OTRA_LINEA:56,354
+ping_post,4572546,SIN_DATO,68
+ping_post,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,66
+ping_post,4572546,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,2
+viaje,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,934
+viaje,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,110
+viaje,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,28
+viaje,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,13
+viaje,4538037,SIN_DATO,5
+viaje,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,1
+viaje,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),1
+viaje,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,1364
+viaje,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,28
+viaje,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),27
+viaje,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,15
+viaje,4547638,SIN_DATO,14
+viaje,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,6
+viaje,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,2
+viaje,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,61
+viaje,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,17
+viaje,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,9
+viaje,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,1
+viaje,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,73
+viaje,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,3
+viaje_ini,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,832
+viaje_ini,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,217
+viaje_ini,4538037,SIN_DATO,20
+viaje_ini,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,13
+viaje_ini,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,6
+viaje_ini,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),2
+viaje_ini,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,1
+viaje_ini,4538037,OTRA_LINEA:56,1
+viaje_ini,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,1226
+viaje_ini,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,91
+viaje_ini,4547638,SIN_DATO,66
+viaje_ini,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),30
+viaje_ini,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,15
+viaje_ini,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,12
+viaje_ini,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,12
+viaje_ini,4547638,OTRA_LINEA:56,4
+viaje_ini,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,58
+viaje_ini,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,13
+viaje_ini,4572545,OTRA_LINEA:56,7
+viaje_ini,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,5
+viaje_ini,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,4
+viaje_ini,4572545,SIN_DATO,1
+viaje_ini,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,68
+viaje_ini,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,6
+viaje_ini,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,1
+viaje_ini,4572546,SIN_DATO,1
+viaje_post,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,886
+viaje_post,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,149
+viaje_post,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,36
+viaje_post,4538037,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,11
+viaje_post,4538037,SIN_DATO,8
+viaje_post,4538037,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,1
+viaje_post,4538037,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),1
+viaje_post,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,1368
+viaje_post,4547638,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Nueva Pompeya (Centro de Transbordo Sáenz),28
+viaje_post,4547638,SIN_DATO,28
+viaje_post,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,16
+viaje_post,4547638,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,10
+viaje_post,4547638,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,4
+viaje_post,4547638,OTRA_LINEA:56,2
+viaje_post,4572545,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Villegas,51
+viaje_post,4572545,JNAMBA091|91 Villegas|Villegas por Juan Rava: a Villegas,27
+viaje_post,4572545,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Villegas,10
+viaje_post,4572546,JNAMBA091|91 Expreso|Por Autopista 25 de Mayo - AU1: a Correo Central,73
+viaje_post,4572546,JNAMBA091|91 Barrio Sarmiento|Villegas por Barrio Sarmiento (Villa Celina): a Correo Central,2
+viaje_post,4572546,SIN_DATO,1

@@ -1,0 +1,36 @@
+unidad,recorrido,categoria,n
+ping,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,34873
+ping,5267812,SIN_DATO,2455
+ping,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,178
+ping,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,34672
+ping,7380887,SIN_DATO,3201
+ping,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,230
+ping_ini,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,2140
+ping_ini,5267812,SIN_DATO,1114
+ping_ini,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,90
+ping_ini,7380887,SIN_DATO,1551
+ping_ini,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,1549
+ping_ini,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,194
+ping_post,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,32733
+ping_post,5267812,SIN_DATO,1341
+ping_post,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,88
+ping_post,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,33123
+ping_post,7380887,SIN_DATO,1650
+ping_post,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,36
+viaje,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,736
+viaje,5267812,SIN_DATO,19
+viaje,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,1
+viaje,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,741
+viaje,7380887,SIN_DATO,19
+viaje,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,1
+viaje_ini,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,610
+viaje_ini,5267812,SIN_DATO,101
+viaje_ini,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,45
+viaje_ini,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,514
+viaje_ini,7380887,SIN_DATO,124
+viaje_ini,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,123
+viaje_post,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Centro de Transbordo Chacarita,736
+viaje_post,5267812,SIN_DATO,19
+viaje_post,5267812,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,1
+viaje_post,7380887,JNAMBA123|123|Chacarita - Aeropuerto El Palomar: a Aeropuerto El Palomar,740
+viaje_post,7380887,SIN_DATO,21

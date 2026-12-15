@@ -1,0 +1,34 @@
+unidad,recorrido,categoria,n
+ping,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,28083
+ping,16161369,SIN_DATO,4721
+ping,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,1407
+ping,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,29714
+ping,19968824,SIN_DATO,1736
+ping,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,62
+ping_ini,16161369,SIN_DATO,1065
+ping_ini,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,709
+ping_ini,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,144
+ping_ini,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,1779
+ping_ini,19968824,SIN_DATO,254
+ping_ini,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,2
+ping_post,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,27374
+ping_post,16161369,SIN_DATO,3656
+ping_post,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,1263
+ping_post,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,27935
+ping_post,19968824,SIN_DATO,1482
+ping_post,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,60
+viaje,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,419
+viaje,16161369,SIN_DATO,6
+viaje,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,4
+viaje,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,418
+viaje,19968824,SIN_DATO,10
+viaje_ini,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,213
+viaje_ini,16161369,SIN_DATO,140
+viaje_ini,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,76
+viaje_ini,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,397
+viaje_ini,19968824,SIN_DATO,31
+viaje_post,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Barrio Nuevo,419
+viaje_post,16161369,SIN_DATO,6
+viaje_post,16161369,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,4
+viaje_post,19968824,JNAMBA153|153|Barrio Nuevo - Liniers: a Liniers,418
+viaje_post,19968824,SIN_DATO,10

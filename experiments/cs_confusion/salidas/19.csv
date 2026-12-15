@@ -1,0 +1,36 @@
+unidad,recorrido,categoria,n
+ping,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,67401
+ping,4308166,SIN_DATO,1226
+ping,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,135
+ping,4308166,OTRA_LINEA:133,12
+ping,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,68159
+ping,4425961,SIN_DATO,1204
+ping,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,216
+ping_ini,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,2875
+ping_ini,4308166,SIN_DATO,884
+ping_ini,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,89
+ping_ini,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,3308
+ping_ini,4425961,SIN_DATO,425
+ping_ini,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,129
+ping_post,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,64526
+ping_post,4308166,SIN_DATO,342
+ping_post,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,46
+ping_post,4308166,OTRA_LINEA:133,12
+ping_post,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,64851
+ping_post,4425961,SIN_DATO,779
+ping_post,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,87
+viaje,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,887
+viaje,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,3
+viaje,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,872
+viaje,4425961,SIN_DATO,2
+viaje_ini,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,801
+viaje_ini,4308166,SIN_DATO,59
+viaje_ini,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,30
+viaje_ini,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,809
+viaje_ini,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,35
+viaje_ini,4425961,SIN_DATO,30
+viaje_post,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Boulogne,887
+viaje_post,4308166,SIN_DATO,2
+viaje_post,4308166,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,1
+viaje_post,4425961,JNAMBA019|19|Plaza Once - Boulogne: a Plaza Once,871
+viaje_post,4425961,SIN_DATO,3

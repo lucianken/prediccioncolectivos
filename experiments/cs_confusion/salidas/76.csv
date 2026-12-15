@@ -1,0 +1,59 @@
+unidad,recorrido,categoria,n
+ping,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,79347
+ping,2929105,SIN_DATO,3474
+ping,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,3474
+ping,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,1593
+ping,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,132
+ping,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,76417
+ping,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,6199
+ping,2929106,SIN_DATO,2328
+ping,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,962
+ping,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,74
+ping_ini,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,3751
+ping_ini,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,1122
+ping_ini,2929105,SIN_DATO,841
+ping_ini,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,237
+ping_ini,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,104
+ping_ini,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,4174
+ping_ini,2929106,SIN_DATO,699
+ping_ini,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,587
+ping_ini,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,318
+ping_ini,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,40
+ping_post,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,75596
+ping_post,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,3237
+ping_post,2929105,SIN_DATO,2633
+ping_post,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,471
+ping_post,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,28
+ping_post,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,72243
+ping_post,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,5881
+ping_post,2929106,SIN_DATO,1629
+ping_post,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,375
+ping_post,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,34
+viaje,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,1222
+viaje,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,48
+viaje,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,17
+viaje,2929105,SIN_DATO,10
+viaje,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,1
+viaje,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,1227
+viaje,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,98
+viaje,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,16
+viaje,2929106,SIN_DATO,16
+viaje,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,1
+viaje_ini,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,871
+viaje_ini,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,278
+viaje_ini,2929105,SIN_DATO,60
+viaje_ini,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,57
+viaje_ini,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,32
+viaje_ini,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,1053
+viaje_ini,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,133
+viaje_ini,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,85
+viaje_ini,2929106,SIN_DATO,76
+viaje_ini,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,11
+viaje_post,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,1226
+viaje_post,2929105,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Philips,48
+viaje_post,2929105,SIN_DATO,13
+viaje_post,2929105,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,11
+viaje_post,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Rabanal x Saenz,1232
+viaje_post,2929106,JCCABA076|76B|Nueva Pompeya - Saavedra x Ana María Janer: a Rabanal x Saenz,98
+viaje_post,2929106,SIN_DATO,23
+viaje_post,2929106,JCCABA076|76A|Nueva Pompeya - Saavedra x Av. Fco. Férnandez de la Cruz: a Philips,5

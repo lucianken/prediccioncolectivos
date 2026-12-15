@@ -1,0 +1,43 @@
+unidad,recorrido,categoria,n
+ping,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,10498
+ping,16327039,SIN_DATO,2247
+ping,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,261
+ping,16327039,OTRA_LINEA:119,124
+ping,16327039,OTRA_LINEA:45,92
+ping,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,10985
+ping,16327041,SIN_DATO,1086
+ping,16327041,OTRA_LINEA:45,297
+ping,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,29
+ping_ini,16327039,SIN_DATO,1098
+ping_ini,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,240
+ping_ini,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,117
+ping_ini,16327039,OTRA_LINEA:119,101
+ping_ini,16327039,OTRA_LINEA:45,48
+ping_ini,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,736
+ping_ini,16327041,SIN_DATO,710
+ping_ini,16327041,OTRA_LINEA:45,252
+ping_ini,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,28
+ping_post,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,10381
+ping_post,16327039,SIN_DATO,1149
+ping_post,16327039,OTRA_LINEA:45,44
+ping_post,16327039,OTRA_LINEA:119,23
+ping_post,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,21
+ping_post,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,10249
+ping_post,16327041,SIN_DATO,376
+ping_post,16327041,OTRA_LINEA:45,45
+ping_post,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,1
+viaje,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,363
+viaje,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,367
+viaje,16327041,SIN_DATO,1
+viaje_ini,16327039,SIN_DATO,186
+viaje_ini,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,102
+viaje_ini,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,54
+viaje_ini,16327039,OTRA_LINEA:119,13
+viaje_ini,16327039,OTRA_LINEA:45,8
+viaje_ini,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,267
+viaje_ini,16327041,SIN_DATO,49
+viaje_ini,16327041,OTRA_LINEA:45,46
+viaje_ini,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,6
+viaje_post,16327039,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Est. Lanus,363
+viaje_post,16327041,JNAMBA154|154A|Pza. Constitución - Est. Lanus: a Pza. Constitución,367
+viaje_post,16327041,SIN_DATO,1

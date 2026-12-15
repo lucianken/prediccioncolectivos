@@ -1,0 +1,89 @@
+unidad,recorrido,categoria,n
+ping,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,24461
+ping,17639737,OTRA_LINEA:74,5511
+ping,17639737,OTRA_LINEA:177,2524
+ping,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,2346
+ping,17639737,SIN_DATO,2103
+ping,17639737,OTRA_LINEA:51,636
+ping,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,19
+ping,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,6
+ping,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,22674
+ping,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,13972
+ping,6595874,SIN_DATO,1691
+ping,6595874,OTRA_LINEA:74,914
+ping,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,314
+ping,6595874,OTRA_LINEA:177,119
+ping,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,99
+ping,6595874,OTRA_LINEA:51,20
+ping_ini,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,1530
+ping_ini,17639737,OTRA_LINEA:177,826
+ping_ini,17639737,SIN_DATO,250
+ping_ini,17639737,OTRA_LINEA:74,129
+ping_ini,17639737,OTRA_LINEA:51,53
+ping_ini,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,31
+ping_ini,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,1
+ping_ini,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,1235
+ping_ini,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,785
+ping_ini,6595874,SIN_DATO,534
+ping_ini,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,218
+ping_ini,6595874,OTRA_LINEA:74,145
+ping_ini,6595874,OTRA_LINEA:177,60
+ping_ini,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,60
+ping_ini,6595874,OTRA_LINEA:51,9
+ping_post,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,22931
+ping_post,17639737,OTRA_LINEA:74,5382
+ping_post,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,2315
+ping_post,17639737,SIN_DATO,1853
+ping_post,17639737,OTRA_LINEA:177,1698
+ping_post,17639737,OTRA_LINEA:51,583
+ping_post,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,18
+ping_post,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,6
+ping_post,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,21439
+ping_post,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,13187
+ping_post,6595874,SIN_DATO,1157
+ping_post,6595874,OTRA_LINEA:74,769
+ping_post,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,96
+ping_post,6595874,OTRA_LINEA:177,59
+ping_post,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,39
+ping_post,6595874,OTRA_LINEA:51,11
+viaje,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,459
+viaje,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,79
+viaje,17639737,OTRA_LINEA:74,39
+viaje,17639737,OTRA_LINEA:51,5
+viaje,17639737,OTRA_LINEA:177,4
+viaje,17639737,SIN_DATO,4
+viaje,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,2
+viaje,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,381
+viaje,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,246
+viaje,6595874,OTRA_LINEA:74,32
+viaje,6595874,SIN_DATO,10
+viaje,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,6
+viaje,6595874,OTRA_LINEA:177,4
+viaje,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,3
+viaje_ini,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,322
+viaje_ini,17639737,OTRA_LINEA:177,209
+viaje_ini,17639737,OTRA_LINEA:74,28
+viaje_ini,17639737,SIN_DATO,16
+viaje_ini,17639737,OTRA_LINEA:51,9
+viaje_ini,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,8
+viaje_ini,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,311
+viaje_ini,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,206
+viaje_ini,6595874,SIN_DATO,52
+viaje_ini,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,50
+viaje_ini,6595874,OTRA_LINEA:74,30
+viaje_ini,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,17
+viaje_ini,6595874,OTRA_LINEA:177,14
+viaje_ini,6595874,OTRA_LINEA:51,2
+viaje_post,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,459
+viaje_post,17639737,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,79
+viaje_post,17639737,OTRA_LINEA:74,41
+viaje_post,17639737,SIN_DATO,6
+viaje_post,17639737,OTRA_LINEA:51,5
+viaje_post,17639737,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,2
+viaje_post,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - San Vicente,380
+viaje_post,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Est. Fcio. Varela,246
+viaje_post,6595874,OTRA_LINEA:74,37
+viaje_post,6595874,SIN_DATO,13
+viaje_post,6595874,OTRA_LINEA:177,4
+viaje_post,6595874,JNAMBA079|79A|A - Pza. Constitución - San Vicente: A - Pza. Constitución,1
+viaje_post,6595874,JNAMBA079|79B|Pza. Constitucion - Est. Fcio. Varela: Pza. Constitución,1

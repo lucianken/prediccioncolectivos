@@ -1,0 +1,89 @@
+unidad,recorrido,categoria,n
+ping,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,11142
+ping,19336739,SIN_DATO,1722
+ping,19336739,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,1035
+ping,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,2
+ping,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,10292
+ping,19336740,SIN_DATO,1388
+ping,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,14
+ping,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,96916
+ping,370664,SIN_DATO,9295
+ping,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,3910
+ping,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,399
+ping,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,31
+ping,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,88928
+ping,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,11473
+ping,370813,SIN_DATO,8876
+ping,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,347
+ping,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,130
+ping_ini,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,544
+ping_ini,19336739,SIN_DATO,411
+ping_ini,19336739,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,42
+ping_ini,19336740,SIN_DATO,449
+ping_ini,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,444
+ping_ini,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,4
+ping_ini,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,8754
+ping_ini,370664,SIN_DATO,1451
+ping_ini,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,262
+ping_ini,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,177
+ping_ini,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,30
+ping_ini,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,7790
+ping_ini,370813,SIN_DATO,1655
+ping_ini,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,806
+ping_ini,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,22
+ping_post,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,10598
+ping_post,19336739,SIN_DATO,1311
+ping_post,19336739,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,993
+ping_post,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,2
+ping_post,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,9848
+ping_post,19336740,SIN_DATO,939
+ping_post,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,10
+ping_post,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,88162
+ping_post,370664,SIN_DATO,7844
+ping_post,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,3648
+ping_post,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,222
+ping_post,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,1
+ping_post,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,81138
+ping_post,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,10667
+ping_post,370813,SIN_DATO,7221
+ping_post,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,325
+ping_post,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,130
+viaje,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,234
+viaje,19336739,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,18
+viaje,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,225
+viaje,19336740,SIN_DATO,1
+viaje,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,2303
+viaje,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,121
+viaje,370664,SIN_DATO,39
+viaje,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,3
+viaje,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,2045
+viaje,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,245
+viaje,370813,SIN_DATO,47
+viaje,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,3
+viaje_ini,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,173
+viaje_ini,19336739,SIN_DATO,63
+viaje_ini,19336739,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,16
+viaje_ini,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,132
+viaje_ini,19336740,SIN_DATO,92
+viaje_ini,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,2
+viaje_ini,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,2172
+viaje_ini,370664,SIN_DATO,166
+viaje_ini,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,77
+viaje_ini,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,39
+viaje_ini,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,12
+viaje_ini,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,1901
+viaje_ini,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,225
+viaje_ini,370813,SIN_DATO,207
+viaje_ini,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,7
+viaje_post,19336739,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,234
+viaje_post,19336739,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,18
+viaje_post,19336740,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,225
+viaje_post,19336740,SIN_DATO,1
+viaje_post,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,2303
+viaje_post,370664,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Palermo,121
+viaje_post,370664,SIN_DATO,40
+viaje_post,370664,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,2
+viaje_post,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Barracas,2043
+viaje_post,370813,JCCABA012|12B|Pza. Constitución - Pza. Falucho: a Constitución,245
+viaje_post,370813,SIN_DATO,51
+viaje_post,370813,JCCABA012|12A|Pte. Pueyrredón - Pza. Falucho: a Palermo,1

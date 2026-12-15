@@ -1,0 +1,102 @@
+unidad,recorrido,categoria,n
+ping,13945386,JNAMBA152|152|La Boca - Olivos: a Olivos,816
+ping,13945386,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a Olivos,760
+ping,13945386,SIN_DATO,122
+ping,13945386,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,25
+ping,13945386,JNAMBA152|152|La Boca - Olivos: a La Boca,3
+ping,13945387,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a La Boca,3146
+ping,13945387,JNAMBA152|152|La Boca - Olivos: a La Boca,1272
+ping,13945387,SIN_DATO,175
+ping,13945387,JNAMBA152|152|La Boca - Olivos: a Olivos,47
+ping,13945387,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,2
+ping,2499200,JNAMBA152|152|La Boca - Olivos: a La Boca,174709
+ping,2499200,SIN_DATO,7649
+ping,2499200,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,1050
+ping,2499200,JNAMBA152|152|La Boca - Olivos: a Olivos,893
+ping,2499200,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,7
+ping,2499214,JNAMBA152|152|La Boca - Olivos: a Olivos,177507
+ping,2499214,SIN_DATO,13996
+ping,2499214,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,3543
+ping,2499214,JNAMBA152|152|La Boca - Olivos: a La Boca,769
+ping,2499214,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,27
+ping_ini,13945386,SIN_DATO,84
+ping_ini,13945386,JNAMBA152|152|La Boca - Olivos: a Olivos,25
+ping_ini,13945386,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,1
+ping_ini,13945387,SIN_DATO,129
+ping_ini,13945387,JNAMBA152|152|La Boca - Olivos: a La Boca,122
+ping_ini,13945387,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a La Boca,117
+ping_ini,13945387,JNAMBA152|152|La Boca - Olivos: a Olivos,9
+ping_ini,2499200,JNAMBA152|152|La Boca - Olivos: a La Boca,6936
+ping_ini,2499200,SIN_DATO,3671
+ping_ini,2499200,JNAMBA152|152|La Boca - Olivos: a Olivos,758
+ping_ini,2499200,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,39
+ping_ini,2499200,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,4
+ping_ini,2499214,SIN_DATO,8534
+ping_ini,2499214,JNAMBA152|152|La Boca - Olivos: a Olivos,2369
+ping_ini,2499214,JNAMBA152|152|La Boca - Olivos: a La Boca,636
+ping_ini,2499214,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,52
+ping_ini,2499214,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,13
+ping_post,13945386,JNAMBA152|152|La Boca - Olivos: a Olivos,791
+ping_post,13945386,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a Olivos,760
+ping_post,13945386,SIN_DATO,38
+ping_post,13945386,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,24
+ping_post,13945386,JNAMBA152|152|La Boca - Olivos: a La Boca,3
+ping_post,13945387,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a La Boca,3029
+ping_post,13945387,JNAMBA152|152|La Boca - Olivos: a La Boca,1150
+ping_post,13945387,SIN_DATO,46
+ping_post,13945387,JNAMBA152|152|La Boca - Olivos: a Olivos,38
+ping_post,13945387,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,2
+ping_post,2499200,JNAMBA152|152|La Boca - Olivos: a La Boca,167773
+ping_post,2499200,SIN_DATO,3978
+ping_post,2499200,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,1011
+ping_post,2499200,JNAMBA152|152|La Boca - Olivos: a Olivos,135
+ping_post,2499200,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,3
+ping_post,2499214,JNAMBA152|152|La Boca - Olivos: a Olivos,175138
+ping_post,2499214,SIN_DATO,5462
+ping_post,2499214,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,3491
+ping_post,2499214,JNAMBA152|152|La Boca - Olivos: a La Boca,133
+ping_post,2499214,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,14
+viaje,13945386,JNAMBA152|152|La Boca - Olivos: a Olivos,13
+viaje,13945386,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a Olivos,11
+viaje,13945386,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,1
+viaje,13945386,SIN_DATO,1
+viaje,13945387,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a La Boca,81
+viaje,13945387,JNAMBA152|152|La Boca - Olivos: a La Boca,8
+viaje,2499200,JNAMBA152|152|La Boca - Olivos: a La Boca,2553
+viaje,2499200,SIN_DATO,27
+viaje,2499200,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,17
+viaje,2499200,JNAMBA152|152|La Boca - Olivos: a Olivos,8
+viaje,2499214,JNAMBA152|152|La Boca - Olivos: a Olivos,2600
+viaje,2499214,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,58
+viaje,2499214,SIN_DATO,27
+viaje,2499214,JNAMBA152|152|La Boca - Olivos: a La Boca,2
+viaje_ini,13945386,SIN_DATO,13
+viaje_ini,13945386,JNAMBA152|152|La Boca - Olivos: a Olivos,12
+viaje_ini,13945386,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,1
+viaje_ini,13945387,JNAMBA152|152|La Boca - Olivos: a La Boca,47
+viaje_ini,13945387,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a La Boca,29
+viaje_ini,13945387,SIN_DATO,9
+viaje_ini,13945387,JNAMBA152|152|La Boca - Olivos: a Olivos,4
+viaje_ini,2499200,JNAMBA152|152|La Boca - Olivos: a La Boca,2100
+viaje_ini,2499200,SIN_DATO,261
+viaje_ini,2499200,JNAMBA152|152|La Boca - Olivos: a Olivos,233
+viaje_ini,2499200,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,10
+viaje_ini,2499200,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,1
+viaje_ini,2499214,SIN_DATO,1345
+viaje_ini,2499214,JNAMBA152|152|La Boca - Olivos: a Olivos,1079
+viaje_ini,2499214,JNAMBA152|152|La Boca - Olivos: a La Boca,235
+viaje_ini,2499214,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,23
+viaje_ini,2499214,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,5
+viaje_post,13945386,JNAMBA152|152|La Boca - Olivos: a Olivos,13
+viaje_post,13945386,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a Olivos,12
+viaje_post,13945386,SIN_DATO,1
+viaje_post,13945387,JNAMBA152|152 Expreso|La Boca - Olivos por Autopista Dr. Arturo U. Illia: a La Boca,81
+viaje_post,13945387,JNAMBA152|152|La Boca - Olivos: a La Boca,8
+viaje_post,2499200,JNAMBA152|152|La Boca - Olivos: a La Boca,2554
+viaje_post,2499200,SIN_DATO,29
+viaje_post,2499200,JNAMBA152|152|La Boca - Estación Mitre: a La Boca,17
+viaje_post,2499200,JNAMBA152|152|La Boca - Olivos: a Olivos,5
+viaje_post,2499214,JNAMBA152|152|La Boca - Olivos: a Olivos,2601
+viaje_post,2499214,JNAMBA152|152|La Boca - Estación Mitre: a Estación Mitre,57
+viaje_post,2499214,SIN_DATO,28
+viaje_post,2499214,JNAMBA152|152|La Boca - Olivos: a La Boca,1

@@ -1,0 +1,161 @@
+unidad,recorrido,categoria,n
+ping,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,5482
+ping,18795761,SIN_DATO,1664
+ping,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,756
+ping,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,668
+ping,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,69
+ping,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,60
+ping,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,4
+ping,18962962,SIN_DATO,1945
+ping,18962962,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,1706
+ping,18962962,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,734
+ping,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,2946
+ping,20249339,SIN_DATO,201
+ping,20249339,OTRA_LINEA:143,42
+ping,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,6
+ping,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,3256
+ping,20249340,SIN_DATO,290
+ping,20249340,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,178
+ping,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,40
+ping,20249340,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,4
+ping,20249340,OTRA_LINEA:143,1
+ping,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,42779
+ping,3011780,SIN_DATO,2449
+ping,3011780,OTRA_LINEA:143,548
+ping,3011780,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,220
+ping,3011780,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,172
+ping,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,148
+ping,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,37397
+ping,3665553,SIN_DATO,3060
+ping,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,1317
+ping,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,152
+ping,3665553,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,91
+ping,3665553,OTRA_LINEA:143,45
+ping,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,15
+ping,3665553,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,6
+ping_ini,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,788
+ping_ini,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,121
+ping_ini,18795761,SIN_DATO,95
+ping_ini,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,81
+ping_ini,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,27
+ping_ini,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,9
+ping_ini,18962962,SIN_DATO,384
+ping_ini,18962962,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,10
+ping_ini,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,121
+ping_ini,20249339,SIN_DATO,48
+ping_ini,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,1
+ping_ini,20249340,SIN_DATO,173
+ping_ini,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,22
+ping_ini,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,16
+ping_ini,20249340,OTRA_LINEA:143,1
+ping_ini,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,2674
+ping_ini,3011780,SIN_DATO,494
+ping_ini,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,99
+ping_ini,3011780,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,18
+ping_ini,3011780,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,14
+ping_ini,3011780,OTRA_LINEA:143,10
+ping_ini,3665553,SIN_DATO,1840
+ping_ini,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,472
+ping_ini,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,256
+ping_ini,3665553,OTRA_LINEA:143,32
+ping_ini,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,3
+ping_ini,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,1
+ping_post,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,4694
+ping_post,18795761,SIN_DATO,1569
+ping_post,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,675
+ping_post,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,547
+ping_post,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,51
+ping_post,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,42
+ping_post,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,4
+ping_post,18962962,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,1696
+ping_post,18962962,SIN_DATO,1561
+ping_post,18962962,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,734
+ping_post,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,2825
+ping_post,20249339,SIN_DATO,153
+ping_post,20249339,OTRA_LINEA:143,42
+ping_post,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,5
+ping_post,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,3240
+ping_post,20249340,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,178
+ping_post,20249340,SIN_DATO,117
+ping_post,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,18
+ping_post,20249340,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,4
+ping_post,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,40105
+ping_post,3011780,SIN_DATO,1955
+ping_post,3011780,OTRA_LINEA:143,538
+ping_post,3011780,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,206
+ping_post,3011780,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,154
+ping_post,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,49
+ping_post,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,37141
+ping_post,3665553,SIN_DATO,1220
+ping_post,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,845
+ping_post,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,151
+ping_post,3665553,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,91
+ping_post,3665553,OTRA_LINEA:143,13
+ping_post,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,12
+ping_post,3665553,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,6
+viaje,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,189
+viaje,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,24
+viaje,18795761,SIN_DATO,13
+viaje,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,7
+viaje,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,5
+viaje,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,2
+viaje,18962962,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,63
+viaje,18962962,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,27
+viaje,18962962,SIN_DATO,1
+viaje,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,42
+viaje,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,49
+viaje,20249340,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,2
+viaje,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,733
+viaje,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,3
+viaje,3011780,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,3
+viaje,3011780,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,3
+viaje,3011780,OTRA_LINEA:143,3
+viaje,3011780,SIN_DATO,2
+viaje,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,596
+viaje,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,3
+viaje_ini,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,165
+viaje_ini,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,32
+viaje_ini,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,21
+viaje_ini,18795761,SIN_DATO,14
+viaje_ini,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,6
+viaje_ini,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,2
+viaje_ini,18962962,SIN_DATO,88
+viaje_ini,18962962,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,3
+viaje_ini,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,31
+viaje_ini,20249339,SIN_DATO,10
+viaje_ini,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,1
+viaje_ini,20249340,SIN_DATO,33
+viaje_ini,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,10
+viaje_ini,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,7
+viaje_ini,20249340,OTRA_LINEA:143,1
+viaje_ini,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,652
+viaje_ini,3011780,SIN_DATO,59
+viaje_ini,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,27
+viaje_ini,3011780,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,3
+viaje_ini,3011780,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,3
+viaje_ini,3011780,OTRA_LINEA:143,3
+viaje_ini,3665553,SIN_DATO,319
+viaje_ini,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,137
+viaje_ini,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,133
+viaje_ini,3665553,OTRA_LINEA:143,8
+viaje_ini,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,1
+viaje_ini,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,1
+viaje_post,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,184
+viaje_post,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,24
+viaje_post,18795761,SIN_DATO,21
+viaje_post,18795761,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,8
+viaje_post,18795761,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,2
+viaje_post,18795761,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,1
+viaje_post,18962962,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,63
+viaje_post,18962962,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,27
+viaje_post,18962962,SIN_DATO,1
+viaje_post,20249339,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,42
+viaje_post,20249340,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,49
+viaje_post,20249340,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: C - Est. Belgrano,2
+viaje_post,3011780,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: a Term. Pte. La Noria,730
+viaje_post,3011780,SIN_DATO,9
+viaje_post,3011780,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: a Term. Pte. La Noria x Pque. de la Ciudad,3
+viaje_post,3011780,JNAMBA114|114C|C - Est. Belgrano - Av. Cnel. Roca y Saladillo: Av. Cnel. Roca y Saladillo,3
+viaje_post,3011780,OTRA_LINEA:143,2
+viaje_post,3665553,JNAMBA114|114A|A - Est. Belgrano - Term. Pte. La Noria: A - Est. Belgrano,596
+viaje_post,3665553,JNAMBA114|114B|B - Est. Belgrano - Term. Pte. La Noria x Pque. de la Ciudad: B - Est. Belgrano,3

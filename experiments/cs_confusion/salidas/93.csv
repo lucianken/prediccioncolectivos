@@ -1,0 +1,134 @@
+unidad,recorrido,categoria,n
+ping,5884894,JNAMBA093|93 Sívori|Por Sívori: a Munro,20254
+ping,5884894,JNAMBA093|93|Por Estación Munro: a Munro,3867
+ping,5884894,SIN_DATO,471
+ping,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,222
+ping,5884894,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,38
+ping,5884894,JNAMBA093|93|Por Estación Munro: a Avellaneda,12
+ping,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,2
+ping,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,10920
+ping,5884896,JNAMBA093|93|Por Estación Munro: a Munro,6365
+ping,5884896,JNAMBA093|93 Sívori|Por Sívori: a Munro,3158
+ping,5884896,SIN_DATO,387
+ping,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,312
+ping,5884896,JNAMBA093|93|Por Estación Munro: a Avellaneda,20
+ping,5884896,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,15
+ping,5887180,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,25597
+ping,5887180,SIN_DATO,557
+ping,5887180,JNAMBA093|93|Por Estación Munro: a Avellaneda,336
+ping,5887180,JNAMBA093|93 Sívori|Por Sívori: a Munro,9
+ping,5887180,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,1
+ping,5887180,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,1
+ping,5887180,JNAMBA093|93|Por Estación Munro: a Munro,1
+ping,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,10363
+ping,5887181,JNAMBA093|93|Por Estación Munro: a Avellaneda,9555
+ping,5887181,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,957
+ping,5887181,SIN_DATO,193
+ping,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,122
+ping,5887181,JNAMBA093|93 Sívori|Por Sívori: a Munro,17
+ping,5887181,JNAMBA093|93|Por Estación Munro: a Munro,3
+ping_ini,5884894,JNAMBA093|93 Sívori|Por Sívori: a Munro,1067
+ping_ini,5884894,JNAMBA093|93|Por Estación Munro: a Munro,189
+ping_ini,5884894,SIN_DATO,45
+ping_ini,5884894,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,31
+ping_ini,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,21
+ping_ini,5884894,JNAMBA093|93|Por Estación Munro: a Avellaneda,7
+ping_ini,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,2
+ping_ini,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,963
+ping_ini,5884896,JNAMBA093|93|Por Estación Munro: a Munro,330
+ping_ini,5884896,JNAMBA093|93 Sívori|Por Sívori: a Munro,213
+ping_ini,5884896,SIN_DATO,44
+ping_ini,5884896,JNAMBA093|93|Por Estación Munro: a Avellaneda,18
+ping_ini,5884896,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,13
+ping_ini,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,7
+ping_ini,5887180,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,1133
+ping_ini,5887180,SIN_DATO,146
+ping_ini,5887180,JNAMBA093|93|Por Estación Munro: a Avellaneda,66
+ping_ini,5887180,JNAMBA093|93 Sívori|Por Sívori: a Munro,5
+ping_ini,5887180,JNAMBA093|93|Por Estación Munro: a Munro,1
+ping_ini,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,702
+ping_ini,5887181,JNAMBA093|93|Por Estación Munro: a Avellaneda,409
+ping_ini,5887181,SIN_DATO,134
+ping_ini,5887181,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,116
+ping_ini,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,97
+ping_ini,5887181,JNAMBA093|93 Sívori|Por Sívori: a Munro,15
+ping_ini,5887181,JNAMBA093|93|Por Estación Munro: a Munro,2
+ping_post,5884894,JNAMBA093|93 Sívori|Por Sívori: a Munro,19187
+ping_post,5884894,JNAMBA093|93|Por Estación Munro: a Munro,3678
+ping_post,5884894,SIN_DATO,426
+ping_post,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,201
+ping_post,5884894,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,7
+ping_post,5884894,JNAMBA093|93|Por Estación Munro: a Avellaneda,5
+ping_post,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,9957
+ping_post,5884896,JNAMBA093|93|Por Estación Munro: a Munro,6035
+ping_post,5884896,JNAMBA093|93 Sívori|Por Sívori: a Munro,2945
+ping_post,5884896,SIN_DATO,343
+ping_post,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,305
+ping_post,5884896,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,2
+ping_post,5884896,JNAMBA093|93|Por Estación Munro: a Avellaneda,2
+ping_post,5887180,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,24464
+ping_post,5887180,SIN_DATO,411
+ping_post,5887180,JNAMBA093|93|Por Estación Munro: a Avellaneda,270
+ping_post,5887180,JNAMBA093|93 Sívori|Por Sívori: a Munro,4
+ping_post,5887180,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,1
+ping_post,5887180,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,1
+ping_post,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,9661
+ping_post,5887181,JNAMBA093|93|Por Estación Munro: a Avellaneda,9146
+ping_post,5887181,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,841
+ping_post,5887181,SIN_DATO,59
+ping_post,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,25
+ping_post,5887181,JNAMBA093|93 Sívori|Por Sívori: a Munro,2
+ping_post,5887181,JNAMBA093|93|Por Estación Munro: a Munro,1
+viaje,5884894,JNAMBA093|93 Sívori|Por Sívori: a Munro,240
+viaje,5884894,JNAMBA093|93|Por Estación Munro: a Munro,46
+viaje,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,4
+viaje,5884894,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,1
+viaje,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,214
+viaje,5884896,JNAMBA093|93|Por Estación Munro: a Munro,76
+viaje,5884896,JNAMBA093|93 Sívori|Por Sívori: a Munro,48
+viaje,5887180,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,292
+viaje,5887180,SIN_DATO,4
+viaje,5887180,JNAMBA093|93|Por Estación Munro: a Avellaneda,3
+viaje,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,205
+viaje,5887181,JNAMBA093|93|Por Estación Munro: a Avellaneda,112
+viaje,5887181,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,19
+viaje,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,2
+viaje_ini,5884894,JNAMBA093|93 Sívori|Por Sívori: a Munro,229
+viaje_ini,5884894,JNAMBA093|93|Por Estación Munro: a Munro,42
+viaje_ini,5884894,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,10
+viaje_ini,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,4
+viaje_ini,5884894,SIN_DATO,3
+viaje_ini,5884894,JNAMBA093|93|Por Estación Munro: a Avellaneda,2
+viaje_ini,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,1
+viaje_ini,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,215
+viaje_ini,5884896,JNAMBA093|93|Por Estación Munro: a Munro,70
+viaje_ini,5884896,JNAMBA093|93 Sívori|Por Sívori: a Munro,43
+viaje_ini,5884896,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,4
+viaje_ini,5884896,JNAMBA093|93|Por Estación Munro: a Avellaneda,3
+viaje_ini,5884896,SIN_DATO,2
+viaje_ini,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,1
+viaje_ini,5887180,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,267
+viaje_ini,5887180,JNAMBA093|93|Por Estación Munro: a Avellaneda,16
+viaje_ini,5887180,SIN_DATO,14
+viaje_ini,5887180,JNAMBA093|93 Sívori|Por Sívori: a Munro,2
+viaje_ini,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,169
+viaje_ini,5887181,JNAMBA093|93|Por Estación Munro: a Avellaneda,96
+viaje_ini,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,29
+viaje_ini,5887181,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,29
+viaje_ini,5887181,SIN_DATO,11
+viaje_ini,5887181,JNAMBA093|93 Sívori|Por Sívori: a Munro,3
+viaje_ini,5887181,JNAMBA093|93|Por Estación Munro: a Munro,1
+viaje_post,5884894,JNAMBA093|93 Sívori|Por Sívori: a Munro,241
+viaje_post,5884894,JNAMBA093|93|Por Estación Munro: a Munro,46
+viaje_post,5884894,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,4
+viaje_post,5884896,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,214
+viaje_post,5884896,JNAMBA093|93|Por Estación Munro: a Munro,76
+viaje_post,5884896,JNAMBA093|93 Sívori|Por Sívori: a Munro,48
+viaje_post,5887180,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,292
+viaje_post,5887180,SIN_DATO,4
+viaje_post,5887180,JNAMBA093|93|Por Estación Munro: a Avellaneda,3
+viaje_post,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Avellaneda,205
+viaje_post,5887181,JNAMBA093|93|Por Estación Munro: a Avellaneda,112
+viaje_post,5887181,JNAMBA093|93 Sívori|Por Sívori: a Avellaneda,19
+viaje_post,5887181,JNAMBA093|93 Chacarita|Avellaneda - Chacarita: a Chacarita,1
+viaje_post,5887181,SIN_DATO,1

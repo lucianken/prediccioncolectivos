@@ -1,0 +1,56 @@
+unidad,recorrido,categoria,n
+ping,4269404,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,63836
+ping,4269404,SIN_DATO,4821
+ping,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,3217
+ping,4269404,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,129
+ping,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,55
+ping,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,40872
+ping,4279300,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,16506
+ping,4279300,SIN_DATO,5021
+ping,4279300,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,246
+ping,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,15
+ping_ini,4269404,SIN_DATO,3422
+ping_ini,4269404,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,1156
+ping_ini,4269404,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,85
+ping_ini,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,77
+ping_ini,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,30
+ping_ini,4279300,SIN_DATO,3157
+ping_ini,4279300,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,1506
+ping_ini,4279300,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,222
+ping_ini,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,211
+ping_ini,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,14
+ping_post,4269404,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,62680
+ping_post,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,3140
+ping_post,4269404,SIN_DATO,1399
+ping_post,4269404,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,44
+ping_post,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,25
+ping_post,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,40661
+ping_post,4279300,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,15000
+ping_post,4279300,SIN_DATO,1864
+ping_post,4279300,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,24
+ping_post,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,1
+viaje,4269404,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,1038
+viaje,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,57
+viaje,4269404,SIN_DATO,4
+viaje,4269404,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,1
+viaje,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,945
+viaje,4279300,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,189
+viaje,4279300,SIN_DATO,12
+viaje,4279300,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,3
+viaje,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,1
+viaje_ini,4269404,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,535
+viaje_ini,4269404,SIN_DATO,477
+viaje_ini,4269404,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,48
+viaje_ini,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,29
+viaje_ini,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,11
+viaje_ini,4279300,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,642
+viaje_ini,4279300,SIN_DATO,337
+viaje_ini,4279300,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,103
+viaje_ini,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,64
+viaje_ini,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,4
+viaje_post,4269404,JCCABA109|109A|Est. Liniers - Correo Central: a Correo Central,1038
+viaje_post,4269404,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: a Correo Central,57
+viaje_post,4269404,SIN_DATO,5
+viaje_post,4279300,JCCABA109|109C|C-Expreso - Est. Liniers - Correo Central: C-Expreso - Est. Liniers,949
+viaje_post,4279300,JCCABA109|109A|Est. Liniers - Correo Central: Est. Liniers,186
+viaje_post,4279300,SIN_DATO,15

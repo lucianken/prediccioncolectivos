@@ -1,0 +1,83 @@
+unidad,recorrido,categoria,n
+ping,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,8806
+ping,19163884,SIN_DATO,4824
+ping,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,1
+ping,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,4297
+ping,19163885,SIN_DATO,3736
+ping,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,2760
+ping,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,56688
+ping,372720,SIN_DATO,10109
+ping,372720,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,634
+ping,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,250
+ping,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,59256
+ping,3983263,SIN_DATO,14447
+ping,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,621
+ping,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Bcas. de Belgrano,228
+ping,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,1
+ping_ini,19163884,SIN_DATO,1804
+ping_ini,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,324
+ping_ini,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,1
+ping_ini,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,1367
+ping_ini,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,417
+ping_ini,19163885,SIN_DATO,210
+ping_ini,372720,SIN_DATO,3960
+ping_ini,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,2549
+ping_ini,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,175
+ping_ini,372720,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,36
+ping_ini,3983263,SIN_DATO,6454
+ping_ini,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,4215
+ping_ini,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,317
+ping_ini,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,1
+ping_post,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,8482
+ping_post,19163884,SIN_DATO,3020
+ping_post,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,3880
+ping_post,19163885,SIN_DATO,3526
+ping_post,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,1393
+ping_post,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,54139
+ping_post,372720,SIN_DATO,6149
+ping_post,372720,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,598
+ping_post,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,75
+ping_post,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,55041
+ping_post,3983263,SIN_DATO,7993
+ping_post,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,304
+ping_post,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Bcas. de Belgrano,228
+viaje,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,438
+viaje,19163884,SIN_DATO,47
+viaje,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,308
+viaje,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,110
+viaje,19163885,SIN_DATO,31
+viaje,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,1365
+viaje,372720,SIN_DATO,129
+viaje,372720,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,24
+viaje,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,8
+viaje,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,2164
+viaje,3983263,SIN_DATO,225
+viaje,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,11
+viaje,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Bcas. de Belgrano,9
+viaje_ini,19163884,SIN_DATO,408
+viaje_ini,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,76
+viaje_ini,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,1
+viaje_ini,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,311
+viaje_ini,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,104
+viaje_ini,19163885,SIN_DATO,34
+viaje_ini,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,991
+viaje_ini,372720,SIN_DATO,431
+viaje_ini,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,88
+viaje_ini,372720,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,16
+viaje_ini,3983263,SIN_DATO,1370
+viaje_ini,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,952
+viaje_ini,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,86
+viaje_ini,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,1
+viaje_post,19163884,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,437
+viaje_post,19163884,SIN_DATO,48
+viaje_post,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,349
+viaje_post,19163885,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,66
+viaje_post,19163885,SIN_DATO,34
+viaje_post,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,1357
+viaje_post,372720,SIN_DATO,141
+viaje_post,372720,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Pza. Miserere,24
+viaje_post,372720,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,4
+viaje_post,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Bcas. de Belgrano,2159
+viaje_post,3983263,SIN_DATO,239
+viaje_post,3983263,JCCABA118|118B|Pza. Miserere - Est. Belgrano: B - Bcas. de Belgrano,9
+viaje_post,3983263,JCCABA118|118A|Pque. Patricios - Est. Belgrano: A - Pque. Patricios,2
