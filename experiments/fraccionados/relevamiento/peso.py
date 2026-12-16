@@ -9,7 +9,8 @@ el coche está entre viajes, el siguiente si arranca en <= 20 min. Masa de fanta
 del numerador; no anunciado: ídem), sin cambiar el resto. Es una cota superior: el efecto medido en las líneas de los
 candidatos principales (`capa1_linea.py`) dice cuánto de esa cota se realiza.
 Salida: salidas/peso.csv (por línea y categoría), salidas/peso_total.csv
-  python -m experiments.fraccionados.relevamiento.peso [--workers 8]
+Desde 2026-12-14 lee `viajes_clase_reclas.parquet` (de `reclasificar.py`) si existe: suma la categoría ramal_subcargada.
+  python "prediccion colectivos/experiments/fraccionados/relevamiento/peso.py" [--workers 8]   (desde la raíz)
 """
 from __future__ import annotations
 
@@ -17,6 +18,10 @@ import argparse
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+
+_PC = Path(__file__).resolve().parents[3]
+if str(_PC) not in sys.path:
+    sys.path.insert(0, str(_PC))
 
 import numpy as np
 import pandas as pd
@@ -26,16 +31,21 @@ from experiments.vara_capa1 import capa1 as C
 
 ROOT = Path(__file__).resolve().parents[3]
 E1 = ROOT / "data/ml/replay/metricas_v2/e1_g1p_10d"
-VC = ROOT / "data/ml/relevamiento/viajes_clase.parquet"
+VC0 = ROOT / "data/ml/relevamiento/viajes_clase.parquet"
+VC = ROOT / "data/ml/relevamiento/viajes_clase_reclas.parquet"   # de reclasificar.py (desde 2026-12-14)
+if not VC.exists():
+    VC = VC0
 OUT = Path(__file__).resolve().parent / "salidas"
 ESPERA_S = 1200.0
-CAT = {"": "encaja", "candidato_giro": "fraccionado", "candidato_fuera_trazado": "ramal_efectivo",
+CAT = {"": "encaja", "subcargada_ramal": "ramal_subcargada", "subcargada_fraccionado": "ramal_subcargada",
+       "candidato_giro": "fraccionado", "candidato_fuera_trazado": "ramal_efectivo",
        "candidato_fuera_variante_local": "variante_local", "correccion_trazado": "correccion_trazado",
        "cambio_set": "cambio_recorrido", "cambio_temporal": "cambio_recorrido", "desvio_obra": "desvio_feria",
        "feria_recurrente": "desvio_feria", "cabecera": "ruido_otros", "esporadico": "ruido_otros", "ruido": "ruido_otros"}
 
 
 def categoria(clase: pd.Series, motivo: pd.Series) -> pd.Series:
+    """Categoría del viaje (`subcargada_*` = ramal faltante en línea subcargada, de `reclasificar.py`)."""
     k = np.where(clase == "candidato", "candidato_" + motivo.replace({"giro": "giro"}), clase)
     return pd.Series(k, index=clase.index).map(CAT).fillna("ruido_otros")
 
@@ -104,11 +114,14 @@ def main():
     base = {m: macro(S, *m) for m in (("fan_n", "fan_d"), ("noan_n", "noan_d"), ("pas_n", "pas_d"))}
     grupos = {"fraccionado": ["fraccionado"], "ramal_efectivo": ["ramal_efectivo"],
               "fraccionado + ramal_efectivo (candidatos)": ["fraccionado", "ramal_efectivo"],
+              "ramal_subcargada": ["ramal_subcargada"],
+              "fraccionado + ramal_efectivo + ramal_subcargada (faltantes)": ["fraccionado", "ramal_efectivo", "ramal_subcargada"],
               "candidatos + variante_local": ["fraccionado", "ramal_efectivo", "variante_local"],
+              "faltantes + variante_local": ["fraccionado", "ramal_efectivo", "ramal_subcargada", "variante_local"],
               "correccion_trazado": ["correccion_trazado"], "cambio_recorrido": ["cambio_recorrido"],
               "desvio_feria": ["desvio_feria"], "ruido_otros": ["ruido_otros"],
-              "todo lo que no encaja": ["fraccionado", "ramal_efectivo", "variante_local", "correccion_trazado",
-                                        "cambio_recorrido", "desvio_feria", "ruido_otros"]}
+              "todo lo que no encaja": ["fraccionado", "ramal_efectivo", "variante_local", "ramal_subcargada",
+                                        "correccion_trazado", "cambio_recorrido", "desvio_feria", "ruido_otros"]}
     tot = S.groupby("cat")[["fan_n", "noan_n", "pas_n"]].sum()
     for nombre, cats in grupos.items():
         fila = {"cargando": nombre}

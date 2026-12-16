@@ -9,14 +9,21 @@ Por candidato (clase `candidato`):
 Orden: por salidas por día hábil (media sobre los días hábiles con datos de la línea, incluidos los días sin eventos).
 «punto compartido»: otras >= 3 líneas tienen un grupo del mismo tipo a <= 500 m (terminal común o causa externa: el método
 no lo distingue).
+Desde 2026-12-14 suma los trazados de `reclasificar.py` (salidas/trazados.csv): `ramal_subcargada` y
+`fraccionado_subcargada` (alternativas en una línea subcargada) y los `candidato` que estaban escondidos en una corrección
+de trazado encadenada (tipo ramal_efectivo / variante_local, origen `reclasificacion_2026-12-14`).
 Salidas: salidas/candidatos.csv, salidas/salvedades.csv
-  python -m experiments.fraccionados.relevamiento.candidatos
+  python "prediccion colectivos/experiments/fraccionados/relevamiento/candidatos.py"   (desde la raíz del proyecto)
 """
 from __future__ import annotations
 
 import json
 import sys
 from pathlib import Path
+
+_PC = Path(__file__).resolve().parents[3]
+if str(_PC) not in sys.path:
+    sys.path.insert(0, str(_PC))
 
 import numpy as np
 import pandas as pd
@@ -61,13 +68,50 @@ def corte(r, km, lado):
     return f"sufijo desde {s.get('name', '?')} ({s['id']}, parada {i[0] + 1} de {len(st)}, km {k[i[0]]:.2f})"
 
 
+def fila_trazado(n, rs) -> dict:
+    """Candidato que sale de `reclasificar.py` (trazado separado de una corrección de trazado) con tramo fuera."""
+    a = [float(x) for x in n.extremo_a.split(",")]
+    b = [float(x) for x in n.extremo_b.split(",")]
+    md = str(n.madre).split(".")[0]
+    tipo = ("ramal_subcargada" if n.decision == "subcargada_ramal"
+            else "ramal_efectivo" if n.escala == "trazado" else "variante_local")
+    return {"linea": n.line, "grupo": f"{n.grupo_origen}/{n.trazado}", "origen": "reclasificacion_2026-12-14",
+            "salidas_habil": n.por_dia_habil, "salidas_sabado": n.por_dia_sabado, "salidas_domingo_feriado": n.por_dia_domingo,
+            "dias": f"{n.dias}/{n.dias_linea}", "habiles": f"{n.habiles}/{n.habiles_linea}", "eventos": n.eventos,
+            "dow_hab_max_%": n.dow_hab_max__, "coches_%_mediana": n.coches___mediana,
+            "parte_del_servicio_%": n.parte_del_servicio__,
+            "pasan_de_largo_por_dia": n.pasan_de_largo_por_dia, "horas_p10_p90": f"{n.hora_p10:.0f}–{n.hora_p90:.0f}",
+            "oficial": n.oficial, "oficial_d_m": np.nan, "oficial_cubre_%": n.oficial_cubre__,
+            "punto_compartido": False, "otras_lineas_500m": np.nan, "tipo": tipo, "punto": f"{n.extremo_a} → {n.extremo_b}",
+            "lugar": f"{parada_cercana(rs, *a)} → {parada_cercana(rs, *b)}", "madre_fin": md, "km_fin": f"sale km {n.km_sale}",
+            "madre_ini": md, "km_ini": f"vuelve km {n.km_vuelve}", "largo_med_m": n.largo_med_m, "perp_max_med_m": n.perp_max_med_m,
+            "alternativas": n.alternativas,
+            "corte_paradas": "trazado propio: paradas de la madre hasta la salida y desde la vuelta; en el tramo nuevo, paradas "
+                             "propias con fuente (no hay en OSM)"}
+
+
 def main():
     T = pd.read_csv(AQUI / "salidas/grupos.csv")
     T["line"] = T.line.astype(str)
     filas = []
-    for r in T[T.clase == "candidato"].itertuples():
+    # trazados de reclasificar.py: giros subcargada (se arman como fraccionado desde su grupo) y tramos fuera
+    TZ = pd.read_csv(AQUI / "salidas/trazados.csv") if (AQUI / "salidas/trazados.csv").exists() else pd.DataFrame()
+    giros_sub = {}
+    if len(TZ):
+        TZ["line"] = TZ.line.astype(str)
+        TZ = TZ.rename(columns=lambda c: c.replace("%", "_"))
+        for n in TZ[TZ.decision.isin(["subcargada_ramal", "candidato"]) & TZ.tipo.eq("fuera")].itertuples():
+            filas.append(fila_trazado(n, ramales(n.line)))
+        giros_sub = {(n.line, int(n.grupo_origen)): (n.trazado, n.alternativas)
+                     for n in TZ[TZ.decision.eq("subcargada_fraccionado")].itertuples()}
+    es_sub = np.array([t == "fraccionado" and (l, g) in giros_sub for t, l, g in zip(T.tipo, T.line, T.grupo)], dtype=bool)
+    sel = T[(T.clase == "candidato") | es_sub]
+    for r in sel.itertuples():
         rs = ramales(r.line)
-        base = {"linea": r.line, "grupo": r.grupo, "salidas_habil": r.por_dia_habil, "salidas_sabado": r.por_dia_sabado,
+        sub = (r.line, r.grupo) in giros_sub and r.tipo == "fraccionado" and r.clase != "candidato"
+        base = {"linea": r.line, "grupo": f"{r.grupo}/{giros_sub[(r.line, r.grupo)][0]}" if sub else str(r.grupo),
+                "origen": "reclasificacion_2026-12-14" if sub else "relevamiento_2026-12-11",
+                "alternativas": giros_sub[(r.line, r.grupo)][1] if sub else "", "salidas_habil": r.por_dia_habil, "salidas_sabado": r.por_dia_sabado,
                 "salidas_domingo_feriado": r.por_dia_domingo, "dias": f"{r.dias}/{r.dias_linea}",
                 "habiles": f"{r.habiles}/{r.habiles_linea}", "eventos": r.eventos}
         d = r._asdict()
@@ -81,7 +125,7 @@ def main():
                      "otras_lineas_500m": T.loc[r.Index, "otras_lineas_500m"]})
         if r.tipo == "fraccionado":
             mf, mi = str(int(r.madre_fin)), str(int(r.madre_ini))
-            base.update({"tipo": "fraccionado", "punto": f"{r.lat:.5f},{r.lon:.5f}",
+            base.update({"tipo": "fraccionado_subcargada" if sub else "fraccionado", "punto": f"{r.lat:.5f},{r.lon:.5f}",
                          "lugar": parada_cercana(rs, r.lat, r.lon), "madre_fin": mf, "km_fin": f"{r.km_fin} de {r.L_madre_fin}",
                          "madre_ini": mi, "km_ini": f"{r.km_ini} de {r.L_madre_ini}",
                          "corte_paradas": f"{mf}: {corte(rs[mf], r.km_fin, 'fin')}; {mi}: {corte(rs[mi], r.km_ini, 'ini')}"})
@@ -98,7 +142,7 @@ def main():
                                           "nuevo, paradas propias con fuente (no hay en OSM)"})
         filas.append(base)
     Cn = pd.DataFrame(filas)
-    orden = {"fraccionado": 0, "ramal_efectivo": 1, "variante_local": 2}
+    orden = {"fraccionado": 0, "ramal_efectivo": 1, "variante_local": 2, "ramal_subcargada": 3, "fraccionado_subcargada": 4}
     Cn = Cn.sort_values(["tipo", "salidas_habil"], key=lambda s: s.map(orden) if s.name == "tipo" else -s)
     Cn.to_csv(OUT / "candidatos.csv", index=False)
     S = T[T.clase.isin(["desvio_obra", "feria_recurrente", "cambio_temporal", "cambio_set", "correccion_trazado"])].copy()
