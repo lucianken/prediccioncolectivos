@@ -97,7 +97,7 @@ Leer antes de proponer o lanzar un experimento. Una línea por medición, agrupa
 - **VIGENTE** · Acuerdo ex post – CuandoSubo de la 39 con los 12 recorridos (39D/E/F, rama `recorridos-39DEF`) · `prior_ramal_cabecera/verdad_39/README.md` (`acuerdo_12.py`, 2026-12-11) · ramal base 0,960 con 6 y con 12 (104 296 usables que empatan); geo3 casi nunca elige un fraccionado (39D 1,0 %); con 39D/E/F como ramales propios 0,859.
 - **VIGENTE** · Vara de la capa 1 de la 39 con verdad de CuandoSubo · `vara_capa1/verdad_cs_39/INFORME.md` (2026-12-11; filas de `ramal_bayes/v2_10d`, g1p, 7 días foto) · 0,35 % de las filas 2–15 cambian de y; F2-cal − A Brier −0,0035 con las dos verdades (diferencia 0,00006); oráculo ex post 2,5 → 2,9 % de fantasma, oráculo CS 2,5 %; la vara ex post sirve en la 39. El error del oráculo está en el 39D (fantasma 16–18 % contra 7 %).
 - **SUPERADO** · Acuerdo ex post – CuandoSubo de la 39 en 3 días (`ramal_persistencia_39`) · 90,7 %, A 74 % · dato viejo, por `verdad_39`.
-- **ABIERTO** · Hora real del ping CABA (`ts` estampado por lote; `CABA_TS_OFFSET_S` = 60 s sin verdad de campo) · ARQUITECTURA §11.6.
+- **ABIERTO** · Hora real del ping CABA (`ts` estampado por lote; `CABA_TS_OFFSET_S` = 30 s desde 2026-12-15, medido en campo por el usuario; antes 60 s sin verdad de campo) · ARQUITECTURA §11.6.
 - **SUPERADO** · `velocidades/` (agosto 2026, velocidad contra límite) · fuera del tema ETA; la feature de tránsito lo reemplaza. `headway_analysis/`, `a3_eval/`: A3, sin informe.
 
 ## 5. Producto y presentación (capa 3)

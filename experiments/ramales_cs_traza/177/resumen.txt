@@ -1,0 +1,6 @@
+Línea 177: recorridos cargados 19567968 (177-1), 19785776 (177-1)
+Ping fuera = a más de 100 m de todos los recorridos cargados.
+
+177B: 817 viajes; pings fuera 18.5 %; viajes con ≥ 20 % de pings fuera 40.1 %; mediana de distancia 4 m, p90 476 m
+177A: 785 viajes; pings fuera 9.6 %; viajes con ≥ 20 % de pings fuera 2.2 %; mediana de distancia 3 m, p90 85 m
+sin dato: 18 viajes; pings fuera 17.3 %; viajes con ≥ 20 % de pings fuera 33.3 %; mediana de distancia 3 m, p90 472 m

@@ -152,7 +152,7 @@ Los números de las corridas previas a la vara no son comparables entre sí: A3 
   - Medición con la vara de producto: `docs_old/vara_titular_2026-12/replay/FILTRO_RAMAL_CS.md`.
 - **Texto de destino en la app (`csDestino`):** `<shortName de CuandoSubo>: <destino>`; la ruta 99A se muestra "106 rojo (ex 99)".
 - **Factor de anuncio** (ETA mostrada = ETA predicha × (1 − a), solo corre el anuncio, no mejora la predicción): a = 0. Sin valor según el usuario (2026-11-16): ajuste fino irrelevante, no se usa (RESULTADOS.md).
-- **Corrección de hora:** `CABA_TS_OFFSET_S` = 60 s en la app; provisorio, sin verdad de campo.
+- **Corrección de hora:** `CABA_TS_OFFSET_S` = 30 s en la app desde 2026-12-15 (proyectoconsola 1ca0e97; antes 60 s), medido en campo por el usuario.
 - **Paridad pipeline/app:** la referencia numpy (`red.path_reference`) verifica el export contra el modelo entrenado; fixture JS contra Python regenerado con `path_v4_l1_s1_r20261215c` (`proyectoconsola/test/fixtures/path_parity.json`, 20 699 casos), dentro de `npm test`.
 - **Volver atrás (modelos anteriores):** `path_v4_l1_s1_r20261126` (sin los 6 recorridos sin `official_ref`), `path_v4_l1_s1` (shapes del entrenamiento), `path_v3_l1_s1` (48 líneas, contrato 2.3) y `path_v2c_l1_s1` (12 líneas, contrato 2.1) quedan en `data/ml/export/` y en `proyectoconsola/public/models/`; volver a `path_v3_l1_s1` exige también reducir `enabledLines` a las 46.
 
@@ -358,7 +358,7 @@ Falta (para quien siga):
    - La define el pipeline y la app la calcula con su historial de 20 min (como `--stops-feature`); máscara si hay menos de 2 pings.
    - Requiere reentrenar y un contrato nuevo.
 6. **Corrección de hora con registros «Pasó» (ex 11.3).** Producto; WIP del usuario, se revisa con ~100 pasos.
-   - `CABA_TS_OFFSET_S` = 60 s es provisorio, sin verdad de campo; funciona bien de forma provisoria.
+   - `CABA_TS_OFFSET_S` = 30 s desde 2026-12-15, medido en campo por el usuario (antes 60 s provisorio). Al usar los pasos, corregir el reloj del teléfono.
    - Cada «Pasó» da la hora real de paso; el replay reconstruye lo que la app anunció en cada minuto previo.
    - Tamaño: ~100 registros para un desfase global (σ ~90 s → ±10 s); unos cientos para un desfase por banda de ETA.
 7. **Drift fuera del período de validación.** Medición, bloqueada hasta tener ≥ 30 días posteriores a la caída de la API (datos desde 2026-11-10/14; revisar ~mediados de diciembre 2026).
